@@ -117,7 +117,7 @@ Next:      Exact clock time when the next status update will be delivered.
 ```
 
 ### Empirical Production Telemetry Example
-*(Grounded in real evaluation runs from our reference compliance engine: [`portfolio/reference-project/evals/run_evals.py`](../portfolio/reference-project/evals/run_evals.py))*
+*(Template illustration: the numbers below are authored placeholders for practicing the notification format; the referenced runner executes regression checks on legacy fixtures and does not produce contractual gates - see [the reference README](../portfolio/reference-project/README.md))*
 
 ```text
 BAD-NEWS NOTIFICATION: Golden Evaluation Milestone Miss
