@@ -39,13 +39,14 @@ Operating inside customer enterprise environments without console or direct data
 - **Empirical CFPB Pipeline Case Study**: Real-world investigation of a 1.45M-record uncurated batch dump flooding a compliance vector search engine, resolved via snapshot replica fallback and automated volume anomaly circuit breakers.
 
 ### 3. [Common Failure Modes & Field Troubleshooting](03-common-failure-modes.md)
-Catalog of 7 battle-tested enterprise failure modes observed across production customer deployments:
+Catalog of five failure-mode families with tell, root cause, containment, and remediation for each:
 - **Data Pipeline Failures**: UTF-8 BOM byte corruption (`\ufeff`), multiline CSV breakage, and upstream schema drift.
 - **API & Rate Limiting Failures**: Token bucket exhaustion, shared reset window thundering herds, and jitterless backoff.
 - **Network & Connectivity Failures**: TCP half-close idle socket hangs behind enterprise NAT firewalls and asymmetric MTU blackholing.
 - **Model & Prompt Regressions**: Upstream tokenizer/format drift, temperature refusal spikes, and JSON schema non-compliance.
 - **Retrieval (RAG) Failures**: "Lost in the middle" context window degradation and out-of-vocabulary embedding recall drops.
 - **Authentication & Security Failures**: Clock skew JWT validation rejections (`nbf`/`exp`) and OAuth2 token refresh race conditions.
+- **Database & Concurrency Failures**: Connection pool starvation under bursty load and deadlock-prone writeback lock ordering.
 - **Database & Concurrency Failures**: PostgreSQL connection pool starvation under streaming LLM holds and deadlocks.
 - **Diagnostic Network & DB Cheat Sheet**: Concrete terminal commands (`curl`, `tcpdump`, `strace`, `jq`, `pg_stat_activity`, `openssl s_client`).
 - **Standard Blameless Post-Mortem Template**: Comprehensive incident documentation standard.
@@ -65,6 +66,8 @@ When responding to an active production alert, consult this rapid-routing matrix
 | **Worker OOM-Killed (Exit Code 137)** | Unbounded batch payload or memory-leaking streaming parser | Terminate runaway ingestion pod; enforce ingress byte/page limits | [Phase 7: Five Whys Payload Breakdown](01-debugging-methodology.md#the-five-whys-root-cause-protocol) |
 | **Silent Character Dropping / JSON Parse Errors** | UTF-8 BOM (`\ufeff`) or multiline delimiter splits | Inspect raw byte stream with `xxd`; switch to strict UTF-8-SIG decoding | [Failure Mode 1: Data and Pipeline Failures](03-common-failure-modes.md#1-data-and-pipeline-failures) |
 | **Idle Sockets Hanging at 15 Minutes** | Stateful firewall dropping idle TCP half-close packets | Enable `SO_KEEPALIVE` with 60s idle intervals and explicit read timeouts | [Failure Mode 3: Applied AI and Model Runtime Failures](03-common-failure-modes.md#3-applied-ai-and-model-runtime-failures) |
+| **401 Bursts Right After Token Issuance** | Clock skew between issuer and validator rejecting valid `nbf`/`exp` | Add validation leeway, sync clocks, monitor offset | [Failure Mode 4: Authentication and Security Failures](03-common-failure-modes.md#4-authentication-and-security-failures) |
+| **Latency Climbing in Steps, Pool Exhaustion** | Connection leak or pool sized for average, not peak | Fail fast on acquisition, inspect `pg_stat_activity` holders | [Failure Mode 5: Database and Concurrency Failures](03-common-failure-modes.md#5-database-and-concurrency-failures) |
 
 ---
 
