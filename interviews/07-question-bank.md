@@ -464,6 +464,25 @@ Defends the eval number, retunes the model on vibes, or treats the complaint as 
 
 ---
 
+### 16. "You inherit five thousand lines of integration code with no tests and the author has left. What is your first week?"
+*Preparation reference: [Alexey Grigorev (field guide)](https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md); dataset record `FDE-TECH-008`*
+
+#### The signal
+Evaluates characterization-before-refactor discipline: turning a rumor into a system with a documented behavior contract and an executable safety net before any improvement.
+
+#### Senior FDE response
+Summarized from the dataset playbook: week one is characterization, not improvement. Day one, run it - entry points, inputs, outputs, logs, the start command written down as discovered, because the missing README starts as a command log. Then the module map and the two or three files where behavior concentrates (in integration code, the adapters). Then risk by reading: every bare except, unbounded retry, and silent-drop path becomes a defect backlog ranked by blast radius, not ugliness. The week ends with the safety net: characterization tests on recorded real inputs asserting today's outputs - even the wrong ones - plus a defect ledger in the run. No refactoring until the net exists, and nothing cleaned up that the customer cannot feel. Friday's deliverable: what it does, what it breaks, and what is not being touched yet.
+
+#### Red flag response
+Starts rewriting the architecture, refactors for elegance before tests exist, or proposes a rewrite with no characterization.
+
+#### Scoring rubric
+- Strong hire: runs it, maps modules, ranks silent-failure paths by blast radius, ships characterization tests before any refactor.
+- Hire: maps and documents sensibly but the week ends with no executable net.
+- No hire: rewrite first, or changes to code whose current behavior is unverified.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
