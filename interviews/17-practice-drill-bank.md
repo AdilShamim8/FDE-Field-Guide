@@ -60,6 +60,12 @@ The rotation's purpose is maintenance, not improvement - improvement comes from 
 - Timeout and budget proof, fifteen minutes - prompt: take any two client calls you have written and enforce a total time budget across them, with the test that proves the budget holds on the slow path. Standard: the test injects slowness and asserts both the partial result and the exceeded-budget behavior. Failure marker: only the happy path is asserted.
 - Log the failure, not the stack, ten minutes - prompt: write the error handler for a failing ingestion that produces a one-line structured record with category, count, and the offending field name, and nothing else. Standard: the log line is actionable by an operator who cannot read code. Failure marker: a traceback reaches the customer's log aggregation.
 
+## Extended scenario and behavioral drills
+
+- The reorg, twenty minutes - persona: a new stakeholder, hostile-neutral, who inherited your project and opens with "walk me through why we are paying for this." Standard: the answer leads with the measured business outcome and the exit options, not the project history; one question about their metrics is asked inside the first two minutes. This drills the sponsor-loss case from the [question bank](07-question-bank.md).
+- The number under audit, ten minutes - persona: an auditor who asks, three times, for the basis of the same figure, each time more politely. Standard: the basis, window, and limitation are restated identically three times; the number does not grow. This drills the honest-uncertainty floor with repetition pressure.
+- The story swap, five minutes per story - prompt: retell your strongest story as a teammate would tell it, with yourself in the third person, then identify what the third-person version gets wrong. Standard: the exercise names at least one claim that was actually the team's, not yours. This is the fastest [I/we calibration](05-behavioral.md) drill in the bank.
+
 ## Related documents
 
 - [Coding and technical rounds](02-coding-and-technical.md) - the round the coding drills rehearse
