@@ -369,6 +369,25 @@ Evaluates full-lifecycle operational ownership, blameless postmortem discipline,
 
 ---
 
+### 11. "Add a French-language lane to an English-evaluated extraction pipeline days before sign-off. What are the risks and your counterproposal?"
+*Preparation reference: [Dr. Sundeep Teki (interview guide)](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026); dataset record `FDE-LLM-004`*
+
+#### The signal
+Evaluates whether the candidate sees evaluation coverage, escalation vocabulary, and defect instrumentation as the hidden iceberg beneath a model-capability question, and whether they can protect a signed-off scope while offering a credible phased alternative.
+
+#### Senior FDE response
+Summarized from the dataset playbook: the model handles French; the pipeline's guarantees do not. The evaluation set, escalation keyword gates, and defect categories are English-only, so a French ticket that misses a priority classification fails silently rather than loudly - quiet degradation surfacing weeks later as a customer escalation. The counterproposal keeps the sign-off exactly as scoped, builds the French lane separately behind a flag with its own few-hundred-ticket labeled evaluation set, a French escalation dictionary, and human-review routing below a confidence threshold, and asks for one thing this week: an introduction to the team lead who can help label. The steering committee gets a roadmap item with a date instead of a silent regression inside a signed-off system.
+
+#### Red flag response
+Routes French traffic through the existing pipeline because the model speaks French, adds the feature to the sign-off scope to please the sponsor, or refuses the expansion on scope grounds without engaging the business driver.
+
+#### Scoring rubric
+- Strong hire: identifies evaluation and escalation coverage as the real risks, protects the signed-off scope, proposes a separately evaluated flagged lane with human routing, and names the labeling dependency.
+- Hire: names the evaluation gap and proposes a phased approach but does not separate the deployment or define low-confidence handling.
+- No hire: treats model multilingual capability as sufficient, or fights the request without a phased alternative.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
