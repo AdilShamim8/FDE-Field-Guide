@@ -77,6 +77,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Calibration | Agreement between predicted probabilities and observed outcome frequencies across a suitable labeled population. | A generated confidence score is not calibrated merely because it is between zero and one. |
 | Abstention | Explicitly declining to decide or act when the system cannot meet the required evidence or authority conditions. | Missing applicable policy evidence routes the local reference to human review. |
 | Prompt injection | Instructions in untrusted content that attempt to redirect a model or its tool use away from the intended task. | Retrieved text is data, not permission to run a command or expose a secret. |
+| PSI | Population stability index: a distribution-shift score between a reference window and a live window. | Alert on rising PSI before quality complaints arrive; investigate the upstream change, not the model. |
+| Golden dataset | A small, curated, versioned set of cases with agreed labels used to gate releases. | Each production miss becomes a new golden case; the set grows from incidents. |
+| Distribution shift | Live input drifting from the data a system was validated on. | A new document type appears in Monday's queue and the classifier's confidence quietly drops. |
+| Traffic shadowing | Sending a copy of live traffic to a candidate system without acting on its output. | Compare shadow routing decisions against production outcomes before promotion. |
+| Smoke test | A minimal end-to-end check that the pipeline still runs at all. | Runs before the golden set; it catches breakage, not quality loss. |
 
 ## Trust and data
 
