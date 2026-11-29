@@ -85,6 +85,17 @@ Work through this list the day before a scheduled screen; each item is a rehears
 - [ ] I have three questions that are not answerable from the company website
 - [ ] I have written down the answers I receive, with dates, so offer-stage conversations can reference them
 
+## Referrals and warm introductions
+
+A referral rarely changes a loop's scoring, but it changes whether you get one, and how fast - and how you ask for it is itself a screen. The workable sequence:
+
+- Earn the specifics first - the person referring you is spending their credibility, so they need one sentence they can defend: which of your artifacts, which engagement, which measured outcome. Send them that sentence rather than asking them to invent one from your resume.
+- Ask the right person - someone who has seen your work, not the most senior person who will reply. A peer-level referral with specifics outperforms a distant one with a title.
+- Make the forward easy - the message they forward should be three sentences you wrote, with the link to the posting and one artifact, so the referring person edits rather than authors.
+- Close the loop either way - a referral who hears nothing for three weeks will not refer again; one update at the outcome, whatever it is, keeps the channel alive for the requisition that reopens.
+
+Warm introductions to FDEs already in the role follow the same shape and are worth one question when you get one: "what surprised you in your first ninety days?" - both because the answer calibrates you and because it is the kind of question that reads as field sense in a screen.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - where screens sit in the full loop and what each later round tests
