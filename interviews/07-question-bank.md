@@ -425,6 +425,8 @@ Points at the runbook or deployment tooling as proof, runs the drill only in a p
 - [Customer Scenario Rounds](04-customer-scenarios.md) - adversarial discovery transcripts and role-plays
 - [System Design Rounds](03-system-design.md) - enterprise VPC blueprints and security perimeters
 - [The Interview Process](01-interview-process.md) - round-by-round hiring timelines
+- [Selection signals and scorecards](10-selection-signals-and-rubrics.md) - the signal taxonomy behind every rubric in this bank
+- [Practice drill bank](17-practice-drill-bank.md) - timed solo drills for the prompts in this bank
 
 ---
 
