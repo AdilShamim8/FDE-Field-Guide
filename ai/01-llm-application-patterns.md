@@ -280,7 +280,7 @@ For tasks confirmed to belong in zone 2, apply a bottom-up selection protocol: s
 | 2 - Mid-Tier | Claude 3.5 Sonnet, GPT-4o, Gemini 1.5 Pro | Document extraction, summarization, hybrid RAG synthesis | $0.50 - $4.00 |
 | 3 - Frontier | Claude 3.5 Sonnet (reasoning), GPT-4o with CoT | Complex multi-document analysis, code generation, novel synthesis | $5.00 - $40.00 |
 
-Routing rule: run the lightweight model first. If confidence < 0.85 or output fails Pydantic validation after two repair iterations, escalate to mid-tier. Reserve frontier models for the genuine tail of tasks that mid-tier cannot handle. In the Vaayu Pumps Field Service Command Centre, this routing policy reduced LLM inference costs by approximately 60% versus routing all complaints directly to frontier models (observed from SDD v1.0, September 2026).
+Routing rule: run the lightweight model first. If confidence < 0.85 or output fails Pydantic validation after two repair iterations, escalate to mid-tier. Reserve frontier models for the genuine tail of tasks that mid-tier cannot handle. The routing rule is a recommended pattern, not a measured result: a previously cited Vaayu Pumps saving of approximately 60% is withdrawn as unmeasured, following the [case-study claims review](../case-studies/05-enterprise-manufacturing-vaayu-pumps.md).
 
 ## 6. Pattern Selection Decision Framework
 
