@@ -150,7 +150,7 @@ Cross-reference our verified RBAC boundary enforcement in [`portfolio/reference-
 
 ## 5. Worked Empirical Scenario: The Monday Morning CFPB Pipeline Drift
 
-*This scenario is based on real-world enterprise deployments ingesting the public **Consumer Financial Protection Bureau (CFPB) Consumer Complaint Database** (see dataset provenance in [`portfolio/reference-project/evals/DATASET_PROVENANCE.md`](../portfolio/reference-project/evals/DATASET_PROVENANCE.md)).*
+*This scenario is authored practice material: the bank, volumes, and timeline are invented for rehearsal. The only real artifact is the public **Consumer Financial Protection Bureau (CFPB) Consumer Complaint Database** feeding the reference project's five-record sample (see [dataset provenance](../portfolio/reference-project/evals/DATASET_PROVENANCE.md)); no Fortune 100 deployment is documented in this repository.*
 
 ### Situation
 A Fortune 100 retail bank deployed an automated FDE compliance search assistant indexing regulatory complaint narratives. Three weeks post-launch, at 09:15 EST on Monday morning, the bank's Senior Compliance Director reported a critical quality failure:
