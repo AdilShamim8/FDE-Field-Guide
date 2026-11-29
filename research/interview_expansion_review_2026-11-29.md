@@ -18,6 +18,10 @@ Every step was committed and pushed individually to `main`. Before each push the
 
 The dataset's predictive validity remains unmeasured, the interviewer-side guide is an authored framework rather than an observed process, and the work-in-progress items on durable state, authenticated identity, and independently labeled evaluation data are untouched by this expansion. International market coverage and engagement pricing remain open expansion topics.
 
+## Second wave addendum - 2026-11-29
+
+A second pass on the same day addressed the cancelled-check pattern in continuous integration and extended the interview collection. The workflow's `cancel-in-progress` concurrency setting was cancelling in-flight verification on every rapid sequential push, and the GitHub Pages build was being superseded the same way; the setting was removed so verification runs complete, and pushes are now paced against the pages build. Content added in this wave: chapter 19 on loop logistics, five fill-in templates under `interviews/templates/`, sixteen further dataset records (37 to 53), four more question-bank playbooks, two learning routes (QA engineer, data analyst), fifteen glossary terms (76 to 91), an interviewer probe bank, extended drills and transcripts, secret-rotation and migration failure modes, backup verification automation, and a worked translation example. The same evidence rules apply: authored practice material, no company attributions in `tested_at`, and no new executable code beyond the workflow edit.
+
 ## Related documents
 
 - [Interview collection](../interviews/README.md) - the expanded section
