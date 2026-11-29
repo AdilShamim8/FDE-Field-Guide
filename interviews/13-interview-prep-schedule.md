@@ -23,6 +23,25 @@ Also confirm logistics with your recruiter in week one: which rounds, in what or
 - Day 5 - pick the three weakest stories from the inventory and pressure-test each with a follow-up chain: what did you personally decide, how was that number measured, what happened after handover. Rewrite each story where the chain breaks.
 - Weekend - read [customer scenarios](04-customer-scenarios.md) end to end once, without rehearsing. Familiarity first, rehearsal later.
 
+## Week 2: technical depth and system design
+
+- Day 8 - third timed exercise; add a written constraint list before coding and a closing production-debt narration. Compare against the [coding rubric](02-coding-and-technical.md).
+- Day 9 - system design rehearsal one: run one prompt from [system design](03-system-design.md) alone, on paper, in forty-five minutes, speaking the ten constraint probes aloud.
+- Day 10 - design rehearsal two with a peer acting as interviewer; their only job is to interrupt with "who operates this" and "what happens when it fails at night" whenever you skip those.
+- Day 11 - capacity arithmetic drill: vector memory, token throughput, and queue sizing from the worked examples in [system design](03-system-design.md), done on paper until reproducible without notes.
+- Day 12 - take-home triage if your loop has one: read [take-homes](06-take-homes.md), pick the brief closest to your loop, and write the one-page plan you would submit before writing any code.
+- Day 13 - story inventory second pass: cut to six stories, add one number with a stated measurement basis to each, and rehearse two of them aloud against a timer.
+- Weekend - full mock coding round under loop conditions: camera on, shared editor, sixty minutes, recording kept.
+
+## Week 3: scenarios, stories, and the first full mock
+
+- Day 15 - scenario rehearsal one: run one scenario from [customer scenarios](04-customer-scenarios.md) with a peer playing the persona and keeping the hidden goals secret until the debrief.
+- Day 16 - scenario rehearsal two, different scenario; this time record it and audit for defensive speech patterns - interruptions, filler, explaining before acknowledging.
+- Day 17 - behavioral mock: a peer drills one story for twenty minutes with follow-up chains from [behavioral rounds](05-behavioral.md). Two stories per session is enough; depth beats coverage.
+- Day 18 - question bank sweep: read [the question bank](07-question-bank.md) in full; for any question you cannot start an answer to in ten seconds, write a one-line skeleton, not a script.
+- Day 19 - first full mock loop: screen, coding, scenario, behavioral, back to back, ninety seconds between rounds. This is the single most valuable day in the schedule; do not skip it.
+- Weekend - recover deliberately, then review the mock recording and update the self-assessment scores. Adjust week four accordingly.
+
 ## Related documents
 
 - [The interview process](01-interview-process.md) - the loop the schedule rehearses
