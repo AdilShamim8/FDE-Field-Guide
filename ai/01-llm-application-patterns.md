@@ -321,7 +321,7 @@ flowchart TD
 
 ---
 
-## 6. Pre-Flight AI Application Checklist
+## 7. Pre-Flight AI Application Checklist
 
 Before launching any LLM-powered application in customer production, verify every control:
 
