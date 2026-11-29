@@ -95,6 +95,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | PII | Personally identifiable information: information that identifies a person or can be linked to a person in context; applicable definitions vary. | Review permitted fields and retention; removing a name does not prove anonymity. |
 | Provenance | Evidence of where an artifact originated, including source identity, acquisition, and relevant rights. | Preserve the source URL, capture date, and response hash without claiming the hash authenticates the author. |
 | Lineage | The recorded path from source data through transformations to a derived artifact or decision. | Explain the restricted source-to-SQL field projection and retain its digest. |
+| BAA | Business associate agreement: the HIPAA contract under which a vendor may handle protected health information. | Signed before any PHI reaches the pipeline, not after the pilot succeeds. |
+| ZDR | Zero data retention: a provider commitment not to persist request or response content. | Distinguish logging for abuse monitoring from training use; ask for the retention boundary in writing. |
+| CMEK | Customer-managed encryption key: storage encrypted with a key the customer controls and can revoke. | Revocation breaks availability by design; document who can rotate and when. |
+| FedRAMP | The US federal authorization program for cloud services. | Determines which deployment topologies are even eligible for the customer. |
+| DSAR | Data subject access request: an individual's demand for their personal data. | An assistant's stored prompts and outputs may be in scope; plan retrieval before the request arrives. |
 
 ## Operations and handover
 
