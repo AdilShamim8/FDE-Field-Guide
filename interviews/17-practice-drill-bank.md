@@ -54,6 +54,12 @@ For candidates maintaining readiness rather than preparing for a scheduled loop,
 
 The rotation's purpose is maintenance, not improvement - improvement comes from the mock loop and the fixes it produces. Treat the rotation like a [regression suite](../portfolio/reference-project/evals/run_evals.py): it exists to catch decay, and its log is the evidence you show yourself that readiness is real rather than remembered.
 
+## Extended coding drills
+
+- Streaming parse, twenty-five minutes - prompt: convert a file-based parser you wrote into a generator that yields records and defers without loading the whole input, keeping the defect ledger accurate at the boundary. Standard: memory stays flat on a large synthetic input, and the ledger's totals match a full-file run. Failure marker: totals drift between the two runs - the ledger is counting something other than records.
+- Timeout and budget proof, fifteen minutes - prompt: take any two client calls you have written and enforce a total time budget across them, with the test that proves the budget holds on the slow path. Standard: the test injects slowness and asserts both the partial result and the exceeded-budget behavior. Failure marker: only the happy path is asserted.
+- Log the failure, not the stack, ten minutes - prompt: write the error handler for a failing ingestion that produces a one-line structured record with category, count, and the offending field name, and nothing else. Standard: the log line is actionable by an operator who cannot read code. Failure marker: a traceback reaches the customer's log aggregation.
+
 ## Related documents
 
 - [Coding and technical rounds](02-coding-and-technical.md) - the round the coding drills rehearse
