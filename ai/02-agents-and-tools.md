@@ -324,7 +324,7 @@ Capture anonymized production agent traces (user input, model reasoning, tool in
 
 When a single agent loop cannot handle the full complexity of an enterprise workflow, the standard production pattern is a supervised multi-agent pipeline: a coordinator (supervisor) agent decomposes the user request and delegates to specialized sub-agents, each with a bounded tool scope.
 
-The Vaayu Pumps Field Service Command Centre (TDD v1.0, September 2026) implements the following four-agent pipeline, representative of real enterprise manufacturing AI:
+The following four-agent pipeline is an authored design sketch informed by the withdrawn Vaayu Pumps material; it is not a verified manufacturing deployment:
 
 ```mermaid
 flowchart TD
@@ -363,7 +363,7 @@ Three memory types serve different purposes:
 | Semantic - retrieval index | Vector database (pgvector, Qdrant) | Equipment manuals, SOPs, company policies | Until superseded |
 | Procedural - correction log | Relational DB | Technician feedback, outcome corrections, model fine-tune signals | Indefinite |
 
-The correction loop: when a human operator overrides an agent decision (e.g., reassigns a technician the model routed incorrectly), that override is written to the procedural store with its context. The next retrieval pass for similar inputs includes the correction, improving routing without a model retraining cycle. In the Vaayu Pumps deployment, this correction feedback cycle reduced first-time-fix-rate errors by 23% over 90 days (observed from SDD v1.0, September 2026).
+The correction loop: when a human operator overrides an agent decision (e.g., reassigns a technician the model routed incorrectly), that override is written to the procedural store with its context. The next retrieval pass for similar inputs includes the correction, improving routing without a model retraining cycle. A previously cited 23% first-time-fix improvement from the Vaayu material is withdrawn as unmeasured; the correction-loop mechanism above remains a recommended pattern.
 
 ## 8. Pre-Flight Agent Readiness Checklist
 
