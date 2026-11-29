@@ -9,7 +9,7 @@ Evidence and implementation review: 2026-10-09; beginner curriculum and selected
 - New to programming: start with [setup and first run](learning-paths/foundations/00-setup-and-first-run.md), then follow the [six foundations lessons](learning-paths/foundations/README.md): Python and real JSON, SQL, HTTP, retrieval, and evaluation.
 - New to the role: read [what an FDE does](role/01-what-is-an-fde.md) and use the [beginner path](learning-paths/beginner-to-fde.md) or [background route selector](learning-paths/README.md).
 - Already shipping software: use the [expert practicum](learning-paths/expert-fde-practicum.md) to demonstrate source lineage, holdout discipline, authority boundaries, recovery, economics, and handover.
-- Preparing for interviews: start with the [interview guide](interviews/README.md) and [runnable exercises](interviews/code/). Practice rubrics are not authenticated company transcripts.
+- Preparing for interviews: start with the [interview guide](interviews/README.md) and [runnable exercises](interviews/code/). The 2026-11-29 expansion adds ten selection-focused chapters - screens, signals and scorecards, interviewer-side loop design, mock transcripts, a preparation schedule, company research, offers, follow-up and rejection analysis, drills, and a story worksheet - plus sixteen authored practice records. Practice rubrics are not authenticated company transcripts.
 - Checking market claims: read the [market methodology](job-market/dataset/README.md) before using counts or salary reports.
 - Developing the reference: follow the [ETISE README](portfolio/reference-project/README.md), including its missing production controls.
 
@@ -42,7 +42,7 @@ The earlier [market summary](job-market/dataset/fde_market_data.json) is histori
 - [Case studies](case-studies/README.md) - sourced material and clearly identified design exercises
 - [Job market](job-market/README.md) - dated observations and interpretation limits
 - [Learning paths](learning-paths/README.md) - background-specific routes and expert work products
-- [Interviews](interviews/README.md) - preparation, rubrics, and code
+- [Interviews](interviews/README.md) - preparation, selection signals, rubrics, transcripts, and code
 - [Portfolio](portfolio/README.md) - project selection and evidence presentation
 - [Resources](resources/README.md) - further tools, literature, and communities
 
