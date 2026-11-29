@@ -1,6 +1,6 @@
 # Interview preparation
 
-Practice engineering decisions, customer discovery, and clear explanations of work you can defend. Reviewed 2026-10-09. This collection contains authored practice questions and rubrics informed by published guides; it is not a set of authenticated company interview transcripts. Previously asserted hiring conversion rates had no traceable measurement and are withdrawn. The 2026-11-29 expansion adds chapters 9 through 18 - screens, selection signals and scorecards, interviewer-side loop design, mock transcripts, a preparation schedule, company research, offer evaluation, follow-up and rejection analysis, a drill bank, and a story worksheet - authored practice material on the same terms.
+Practice engineering decisions, customer discovery, and clear explanations of work you can defend. Reviewed 2026-10-09. This collection contains authored practice questions and rubrics informed by published guides; it is not a set of authenticated company interview transcripts. Previously asserted hiring conversion rates had no traceable measurement and are withdrawn. The 2026-11-29 expansions add chapters 9 through 19 - screens, selection signals and scorecards, interviewer-side loop design, mock transcripts, a preparation schedule, company research, offer evaluation, follow-up and rejection analysis, a drill bank, a story worksheet, and loop logistics - plus fill-in [templates](templates/README.md), all authored practice material on the same terms.
 
 ## Reading order
 
