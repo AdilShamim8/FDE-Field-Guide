@@ -42,6 +42,29 @@ Also confirm logistics with your recruiter in week one: which rounds, in what or
 - Day 19 - first full mock loop: screen, coding, scenario, behavioral, back to back, ninety seconds between rounds. This is the single most valuable day in the schedule; do not skip it.
 - Weekend - recover deliberately, then review the mock recording and update the self-assessment scores. Adjust week four accordingly.
 
+## Week 4: polish and logistics
+
+- Day 22 - fix the weakest moment from the mock loop with a targeted rehearsal of exactly that exchange, not a general rerun.
+- Day 23 - company research block: reread the posting, team pages, and product docs, and write your question list per round.
+- Day 24 - compensation research from [dated sources](../job-market/02-compensation.md); write your range and its basis on one card you can state in one sentence.
+- Day 25 - story inventory final pass: six stories, each surviving the follow-up chain, each with the prevention beat intact. Stop adding stories after this day.
+- Day 26 - logistics: confirm times, links, equipment, and the take-home submission mechanics if any; test the camera, microphone, and editor you will actually use.
+- Weekend - rest. Preparation after this point has negative returns; confidence maintenance, not cramming, is the job.
+
+## The final 72 hours
+
+- Two days out - reread your own materials, not new ones: the self-assessment, your question lists, the story inventory skeletons. New material this late mostly adds anxiety.
+- One day out - one light timed exercise at half intensity to keep the narration habit warm; then stop. Prepare the physical or remote setup: water, notebook and pen, backup link, phone number of the recruiter for connection failures.
+- The evening before - lay out the day-of schedule with times, run the [day-of checklist](#the-day-of-playbook), and sleep at a normal hour. Sleep is a performance input, not a reward.
+
+## The day-of playbook
+
+- Ninety minutes before - eat something ordinary, walk for ten minutes, and read your one-page summaries. Do not open the question bank.
+- Thirty minutes before - set up the room or the call: camera at eye level, door closed, notifications off, water in reach, notebook open to a page titled with the round's name and its signals, copied from [selection signals](10-selection-signals-and-rubrics.md).
+- During each round - treat every question as an evidence opportunity rather than a test: narrate constraints, label estimates, ask the clarifying question. When a round goes badly, write one line about it and move to the next; rounds are scored independently, and carrying a bad round into the next one is the only unforced error the schedule cannot prevent.
+- Between rounds - five quiet minutes, water, and one page of notes on what the last round actually probed; committee verification probes often repeat across rounds, and a repeated probe tells you what to make concrete in the next one.
+- After the loop - write the same-day debrief before dinner: which rounds happened, what each probed, what you said you would send as follow-up material, and the questions you asked. Memory of an interview decays within hours.
+
 ## Related documents
 
 - [The interview process](01-interview-process.md) - the loop the schedule rehearses
