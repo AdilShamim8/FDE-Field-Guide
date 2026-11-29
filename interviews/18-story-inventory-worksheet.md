@@ -27,6 +27,31 @@ Fill each slot from your own work; where a slot has no real story, write the gap
 7. Failure you caused - a defect or decision that was yours. Prompt: what did it cost, and what invariant now prevents it?
 8. Cross-boundary translation - a moment you explained a technical limit to a non-technical audience. Prompt: what was the customer's operational risk framing, not your technical one?
 
+## Calibration table
+
+Score each drafted story once against five checks. A story that fails any check is a draft, not inventory:
+
+| Check | Passes when | Fails when |
+|---|---|---|
+| Personal agency | Every action beat starts with what you did | The story is a chronology of what the team did |
+| Measured or labeled result | The number has a stated basis or is labeled an estimate | Numbers float free of measurement |
+| Prevention beat | Something permanent changed - a test, a contract, a runbook | The story ends at the fix |
+| Constraint reality | A real constraint made it hard - freeze, hostile party, legacy box | The story is a routine delivery narrated heroically |
+| Follow-up survival | The chain holds for four probes | The second question breaks it |
+
+Stories that fail the same check twice point at a skill gap, not a writing gap: no prevention beat anywhere means systematization is the habit to build on the next project, and unmeasured results everywhere means measurement is. The [learning paths](../learning-paths/README.md) exist for exactly this transition; a story bank is also a diagnosis.
+
+## The pressure-test protocol
+
+Before a story enters the final six, run it against four probes, the same ones interviewers use, from [behavioral rounds](05-behavioral.md) and the [behavioral transcript](12-mock-interview-transcripts.md):
+
+1. "What did you personally decide?" - the story must contain a decision, not just participation.
+2. "How was that number measured?" - the basis, stated calmly, with the word estimate where it belongs.
+3. "What happened after handover?" - sixty-day-later reality, including "I do not know, I left before that" when true, followed by what you changed to make the answer knowable.
+4. "What would you do differently?" - one specific change, not a lesson-learned generality.
+
+Rehearse the surviving six aloud, timed, recorded. Then stop adding stories. An inventory of six stories that each survive four probes outperforms an inventory of twenty that might not survive one, because rounds drill rather than sample, and depth is what gets scored.
+
 ## Related documents
 
 - [Behavioral rounds](05-behavioral.md) - the STAR+P structure and follow-up probes this worksheet feeds
