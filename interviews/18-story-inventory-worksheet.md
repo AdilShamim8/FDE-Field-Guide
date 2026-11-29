@@ -52,6 +52,17 @@ Before a story enters the final six, run it against four probes, the same ones i
 
 Rehearse the surviving six aloud, timed, recorded. Then stop adding stories. An inventory of six stories that each survive four probes outperforms an inventory of twenty that might not survive one, because rounds drill rather than sample, and depth is what gets scored.
 
+## Story bank maintenance
+
+A story bank decays: numbers lose their basis, prevention beats lose their owners, and the strongest story gets polished into a performance that collapses under one new follow-up. Maintenance is a monthly pass, not a rewrite:
+
+- Refresh the numbers - re-derive each measured result from its source once a quarter; a story whose basis cannot be re-derived gets the number removed or relabeled as an estimate.
+- Check the owners - the prevention beat names who owns the change now; when that person changes roles, update the story, because "the on-call rotation owns it" is an answer that survives and "Sarah owns it" is one that ages.
+- Rotate the rehearsal - the six stories each get one recorded rehearsal per quarter; the story you have told most often is the one most due, because polish drifts toward performance.
+- Add the new material - each new engagement should contribute one story candidate to the inventory within two weeks of its incident; delayed capture loses the constraint details that make stories credible.
+
+The [weekly drill log](templates/weekly-drill-log-template.md) tracks the axis; this pass tracks the artifacts. Two hours a month keeps a six-story bank interview-ready indefinitely, which is cheaper than rebuilding it under a scheduled loop.
+
 ## Related documents
 
 - [Behavioral rounds](05-behavioral.md) - the STAR+P structure and follow-up probes this worksheet feeds
