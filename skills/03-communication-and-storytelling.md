@@ -41,6 +41,17 @@ A demo is a decision instrument, not a performance. The framework below restores
 
 Rehearsal discipline: run the full five acts against the reference project's commands before any audience, and time each act. If act three cannot be made to fail on demand, the demo is not ready, because the first question after any demo is "what happens when it breaks".
 
+## Write the one-page decision record
+
+The technical decision record (TDR) is the written artifact that lets a reviewer challenge your engineering judgment without you in the room. The full six-field anatomy and worked examples live in [trade-offs and decision records](../system-design/03-trade-offs-and-decision-records.md); this section covers the writing discipline that makes one readable.
+
+- One page, five parts - context, decision, negative consequences, rejected alternatives, and the revisit trigger. A record that omits consequences reads as advocacy; one that omits rejected alternatives cannot be audited.
+- Write the negative consequences first - they are the part you will be tempted to soften, and they are the part reviewers trust. "This adds a second deployment surface the customer must patch" earns more credibility than any benefit paragraph.
+- Date it and name the owner - a decision without a revisit trigger and a post-handover owner is a rule, not a decision; the [handover chapter](../customer/01-engagement-lifecycle.md) explains who inherits it.
+- Link the executable - a decision record about retrieval that does not link the retrieval implementation and its tests is a claim about intent; see the [reference project's ADR](../portfolio/reference-project/docs/ADR-001.md) for the shape this repository uses.
+
+We recommend writing the decision record before the demo, not after: the demo's act-four scorecard and the record's alternatives section then agree by construction rather than by editing.
+
 ## Related documents
 
 - [Specification exercise](../customer/02-requirements-to-spec.md) - acceptance inputs and current contracts
