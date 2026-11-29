@@ -27,7 +27,7 @@ flowchart TD
     end
 
     subgraph Layer4 ["4. Verified Codebase Assets"]
-        R1["interviews/code/ (23 Passing Unit Tests)\nportfolio/reference-project/ (ETISE Production Engine)\njob-market/dataset/ (146 Scraped Telemetry Records)"]
+        R1["interviews/code/ (runnable exercises with tests)\nportfolio/reference-project/ (bounded teaching reference)\njob-market/dataset/ (dated market snapshot with validator)"]
     end
 
     Layer2 -->|Provides Architectural Principles To| Layer1
