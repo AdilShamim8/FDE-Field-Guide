@@ -445,6 +445,25 @@ Signs with a mental asterisk, signs because refusal feels career-limiting, or re
 
 ---
 
+### 15. "Your eval says 94% accuracy; the customer says it is wrong constantly. Reconcile before touching the model."
+*Preparation reference: [Alexey Grigorev (field guide)](https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md); dataset record `FDE-TECH-009`*
+
+#### The signal
+Evaluates whether the candidate treats a metric-experience conflict as a sampling and definition puzzle rather than a model problem, and whether they can convert anecdotes into a labeled slice before any fix.
+
+#### Senior FDE response
+Summarized from the dataset playbook: both numbers can be true. First make "constantly" concrete - the last twenty cases the customer saw as wrong. Then three reconciliation questions. Coverage: does the eval sample their hard cases at all, since 94% aggregate can coexist with 60% on the visible hard tail. Definition: does the metric grade what they grade - exact category match versus escalation correctness are two scoring systems sharing one truth. Drift: is their traffic the evaluated traffic - new ticket types make the eval a measurement of the past. The hour's output is not a model change: twenty cases labeled, the score recomputed on that slice, and the gap named in their language - "on your hard cases we are at 70%, and they are 30% of your volume; here is the plan." Then the fix follows the diagnosis. Never defend the 94% to the customer - a metric argument is a trust argument, and it is lost even when won.
+
+#### Red flag response
+Defends the eval number, retunes the model on vibes, or treats the complaint as anecdote rather than a sampling clue.
+
+#### Scoring rubric
+- Strong hire: pulls the twenty cases, recomputes on the slice, names coverage/definition/drift, then re-weights the metric with their cases.
+- Hire: investigates honestly but never labels the anecdote slice.
+- No hire: metric defense or model changes without diagnosis.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
