@@ -52,6 +52,17 @@ The technical decision record (TDR) is the written artifact that lets a reviewer
 
 We recommend writing the decision record before the demo, not after: the demo's act-four scorecard and the record's alternatives section then agree by construction rather than by editing.
 
+## Explain probabilistic systems without overclaiming
+
+Operators of deterministic software expect guarantees, and a quoted percentage will be heard as one. The rule this section restores from the earlier version: replace abstract accuracy percentages with case volumes and pair every probabilistic claim with its deterministic fallback.
+
+- Convert percentages to volumes - "95% accurate" becomes "of the next thousand tickets, about fifty will need a human; here is the review queue that catches them". Volumes are checkable by the audience's own arithmetic; percentages are not.
+- State the fallback before the number - what happens on the miss: routed to review, refused, or flagged. A system whose failures are contained can be trusted at any accuracy; one whose failures are silent cannot be trusted at any accuracy.
+- Never promise zero - zero hallucination, zero PII leakage, zero downtime are claims no deployed system's operator can verify, and the customer's auditor will ask for the measurement. Say what is measured, per [evaluation and testing](../ai/03-evaluation-and-testing.md), and what remains unmeasured.
+- Expect the question twice - the same stakeholder usually re-asks the accuracy question in the steering committee. The second answer must match the first, which is why the first one should have been a volume and a fallback rather than a number you will have to walk back.
+
+The de-escalation scripts for the moment a customer hears "the system was wrong" live in [managing expectations](../customer/04-managing-expectations.md); the writing here is the preventive half of the same skill.
+
 ## Related documents
 
 - [Specification exercise](../customer/02-requirements-to-spec.md) - acceptance inputs and current contracts
