@@ -63,6 +63,15 @@ Operators of deterministic software expect guarantees, and a quoted percentage w
 
 The de-escalation scripts for the moment a customer hears "the system was wrong" live in [managing expectations](../customer/04-managing-expectations.md); the writing here is the preventive half of the same skill.
 
+## A worked translation example
+
+The translation habit is easiest to see in one before-and-after pair, authored for practice. The engineering observation: retrieval latency at p95 grew from 800 milliseconds to 2.1 seconds after the corpus doubled.
+
+- Translation without discipline - "We are seeing p95 latency degradation due to corpus growth; we are evaluating chunking and reranking strategies to bring it back in line." (Jargon intact, no consequence, no owner, no decision.)
+- Translation with discipline - "The slowest quarter of searches now take about two seconds, roughly double last quarter, because the document library has doubled. Concretely: a reviewer waiting on results loses about one minute per hour, and the queue depth grows at peak. Two options by Friday: pre-filter retrieval to the customer's own documents, which cuts the corpus ten-fold and costs a scope limit we should anyway want; or add a second-stage reranker, which restores speed for most queries and adds a component to operate. I recommend the first, and I will bring measured p95 for both options to Thursday's review." (One number with its basis, the consequence in the audience's units, two options with costs, a named recommendation and a date.)
+
+The second version is one paragraph, took no longer to write than the first, and differs only in that every sentence survives the follow-up "how do you know?" - which is the actual test the translation habit exists to pass.
+
 ## Related documents
 
 - [Specification exercise](../customer/02-requirements-to-spec.md) - acceptance inputs and current contracts
