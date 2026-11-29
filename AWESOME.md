@@ -160,6 +160,9 @@ The three source documents (83 pages total) are stored locally in `forward-deplo
 ### Datasets and evidence status
 
 - [interviews/dataset/](interviews/dataset/README.md) — 37 authored practice records, 10-pass structure verification, JSON schema
+- [Selection signals and scorecards](interviews/10-selection-signals-and-rubrics.md) — how loops convert round performance into decisions, with a candidate self-assessment
+- [Mock interview transcripts](interviews/12-mock-interview-transcripts.md) — an authored full loop from screen to debrief
+- [Preparation schedule](interviews/13-interview-prep-schedule.md) — four weeks, day by day, ending in a day-of playbook
 - [job-market/dataset/](job-market/dataset/README.md) — dated market snapshot (212 cumulative matching IDs) with validator and declared limits
 
 ---
