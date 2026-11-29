@@ -664,5 +664,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-005",
+    "stage": "Coding & Practical Integration",
+    "question": "You are handed a two-hundred-line integration snippet for review. Where do you look first for security defects, and what are the three most common ones you find?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Code review triage; security defect pattern recognition in integration code; prioritizing secrets, data exposure, and error handling over style",
+    "senior_response_playbook": "I look at the data flows before the logic: where credentials come from, what gets logged, and what leaves the process. The three defects I find most in this shape of code are hardcoded or environment-echoed secrets - a token in source, a key printed in a startup banner; sensitive data in logs - full payloads or PII logged at info level, which outlives the system's security review; and error handling that leaks - stack traces or upstream response bodies returned verbatim to callers, turning every upstream hiccup into an information disclosure. After those, I check the boundary validation: whether input from the customer's system is validated before it reaches a parser with known failure modes, and whether outbound calls enforce timeouts, because a missing timeout is a reliability defect with a security-shaped blast radius. Style and structure come last; a well-organized file that logs PII is worse than a messy one that does not.",
+    "red_flag_response": "Reviews the code top to bottom commenting on naming and structure, finds nothing security-relevant, or states that security is the security team's job and outside the review's scope.",
+    "scoring_rubric": {
+      "strong_hire": "Triages data flows first, names concrete defect classes with where each hides, and treats missing timeouts and boundary validation as review findings.",
+      "hire": "Finds the classic secrets and logging issues when prompted but reviews sequentially rather than triaging by risk.",
+      "no_hire": "Reviews style first, finds no security defects in code that contains them, or defers security entirely."
+    },
+    "primary_source": {
+      "author": "Dr. Sanjay Kumar PhD",
+      "title": "Top 25 Forward Deployed Engineer (FDE) Interview Questions and Answers",
+      "url": "https://skphd.medium.com/top-25-forward-deployed-engineer-fde-interview-questions-and-answers-ad9ac4a6ad7f",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-SYS-005",
+    "stage": "System Design & Architecture",
+    "question": "The customer's operations team is two generalists who refuse to run Kubernetes. Redesign your deployment so they can operate it without you.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Operator-fit architecture; boring technology selection under staffing constraints; designing for the actual maintainers rather than the ideal ones",
+    "senior_response_playbook": "I take the refusal as the requirement it is: the system's operators are part of the specification, and two generalists are the maintenance budget. The redesign replaces every component that needs a specialist with one that does not. Container orchestration becomes a single systemd-managed service on one or two VMs, upgraded with a documented one-command script and rolled back by switching a symlink, because rollback complexity is what actually pages people at night. The queue becomes the database they already run, used as a work table with a status column, rather than a message broker. Secrets live in their existing credential store with a documented rotation day, not a new vault. Monitoring is their existing dashboard with five metrics I choose deliberately, because two people can watch five metrics and act on them. Every choice is recorded in a decision record with the trade-off stated: we are giving up horizontal scale and some deployment sophistication, and for their workload - which I verify with numbers before designing - that trade is correct. The design is finished when their team can execute the upgrade and rollback from the runbook without me in the room, and I prove that with a drill, not a claim.",
+    "red_flag_response": "Insists on Kubernetes with managed control plane anyway, designs for a hypothetical future team, or hides operational complexity behind automation the customer cannot debug.",
+    "scoring_rubric": {
+      "strong_hire": "Rebuilds around the two-generalist constraint with rollback tested by drill; uses their existing database and monitoring; documents trade-offs as decisions with numbers.",
+      "hire": "Drops Kubernetes for simpler primitives but leaves specialist-shaped pieces - a broker, a bespoke vault - in the design without operator drills.",
+      "no_hire": "Keeps the operator-intensive design, argues the team will adapt, or automates complexity the customer cannot inspect."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-LLM-004",
+    "stage": "LLM & Applied AI Engineering",
+    "question": "You are asked to add a French-language lane to an extraction pipeline whose evaluation set and escalation rules are English-only, days before a steering-committee sign-off. What are the risks and your counterproposal?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Evaluation coverage as the hidden iceberg in language expansion; distinguishing model capability from pipeline guarantee; phasing proposals that protect signed-off scope",
+    "senior_response_playbook": "The risk is not that the model cannot process French - it can - but that everything around the model is English-only: the evaluation set, so quality regressions in French are invisible; the escalation vocabulary, so a French ticket that should escalate fails the keyword gate silently; and the defect ledger's categories, so French failure modes land uncategorized. The failure signature is quiet degradation, not an outage: three weeks later a missed priority classification surfaces as a customer escalation, and nobody connects it to the lane we added without instrumentation. My counterproposal keeps the sign-off exactly as scoped - the English lane, unchanged - and builds the French lane as a separate, flagged deployment with its own labeled evaluation set of a few hundred real tickets, a French escalation dictionary, and human-review routing for anything below a confidence threshold. That gives the steering committee a real roadmap item with a date instead of a silent regression inside a signed-off system, and it needs one thing from the customer this week: an introduction to the team lead who can help label.",
+    "red_flag_response": "Routes French traffic through the existing pipeline because the model speaks French, adds the feature to the sign-off scope to please the sponsor, or refuses the expansion outright without a phased alternative.",
+    "scoring_rubric": {
+      "strong_hire": "Identifies evaluation and escalation coverage as the real risks, protects the signed-off scope, and proposes a separately evaluated and flagged lane with human routing and a labeling dependency named.",
+      "hire": "Names the evaluation gap and proposes a phased approach but does not separate the deployment or define what happens to low-confidence French inputs.",
+      "no_hire": "Treats model multilingual capability as sufficient, or fights the request on scope grounds without engaging the business driver."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DEBUG-004",
+    "stage": "Live Debugging",
+    "question": "The customer asks for proof that the rollback path works before they approve go-live. What do you actually run, and what counts as proof?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Rehearsed recovery as a deliverable; distinguishing a documented rollback from a demonstrated one; defining proof operationally before running it",
+    "senior_response_playbook": "I answer with a drill, because a rollback that has never been executed is a hypothesis, and go-live is the wrong time to test it. First I define proof with the customer, since proof is their word: for most customers it is a timed demonstration - the system under simulated production load, the rollback triggered by the actual mechanism that would trigger it in an incident, the recovery time measured against the number they care about, and data integrity verified by a reconciliation check after cutover back. Then I run it in their environment, not mine: the drill uses their network, their credentials, their monitoring, because the rollback's failure modes are environmental. The drill produces two artifacts: a timed log of what happened, and the diffs of anything the drill itself corrected in the runbook, because the first drill always finds steps that are wrong or ordered badly. What counts as proof is the second run - clean, within the agreed time, executed by their operator following the runbook without me driving. If the rollback cannot meet their recovery objective, that is a go-live decision, and it belongs on the table before launch, not after.",
+    "red_flag_response": "Points at the runbook or the deployment tooling as proof, runs the drill only in a personal environment, or treats the request as an affront to the team's engineering standards.",
+    "scoring_rubric": {
+      "strong_hire": "Defines proof with the customer first, drills in their environment with the real trigger mechanism, and counts the operator-led clean second run as evidence.",
+      "hire": "Runs a genuine drill but in the wrong environment or without agreeing what proof means, leaving the success criteria implicit.",
+      "no_hire": "Offers documentation as proof, refuses the drill, or has the rollback executed by the vendor's own engineer and calls it validated."
+    },
+    "primary_source": {
+      "author": "Startup.jobs",
+      "title": "Forward Deployed Engineer Interview Questions",
+      "url": "https://startup.jobs/interview-questions/forward-deployed-engineer",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
