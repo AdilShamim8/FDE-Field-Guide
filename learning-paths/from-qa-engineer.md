@@ -17,6 +17,25 @@ You already think in failure modes, which is the discipline most career changers
 - Shipping ownership - deploying, monitoring, and carrying the pager for your own code, per the [engagement lifecycle](../customer/01-engagement-lifecycle.md)
 - Production debugging without a repro kit - triage from logs and metrics rather than a defect report, per [debugging methodology](../troubleshooting/01-debugging-methodology.md)
 
+## Projects to build
+
+- Tested triage service - build the [ticket triage reference](../portfolio/reference-project/README.md) or equivalent, but differentiate on the evaluation artifacts: a labeled set with an adjudication log, a defect ledger, and a drill that proves the rollback - the parts you would demand from anyone else, written by you
+- Test-first thin slice - one [project brief](../portfolio/02-project-ideas.md) built where the golden set is written before the service, with the sampling date stamped on every score; this makes your QA identity the portfolio's spine rather than a footnote
+- Incident story conversion - take three production escapes you filed as defects and rewrite them as [STAR+P stories](../interviews/05-behavioral.md) with the prevention beat; QA engineers' defect histories convert to ownership stories with unusual ease
+
+## Suggested path and timeline
+
+1. [Foundations](foundations/README.md) end to end, including the SQL and HTTP lessons - roughly four to six weeks part-time.
+2. The tested triage service with its evaluation artifacts - four weeks.
+3. [Customer scenario rehearsal](../interviews/04-customer-scenarios.md) with doubled weight - your risk is defending quality gates as process rather than as customer protection, so practice the framing where the gate is their insurance.
+4. The [interview preparation schedule](../interviews/13-interview-prep-schedule.md) with the story inventory started from your defect history.
+
+Count ten to fourteen weeks part-time. The [expert practicum](expert-fde-practicum.md) remains the depth check for any route; its evaluation and recovery gates are where you will move fastest.
+
+## Your advantage
+
+You are credible about failure. In a customer room, the engineer who says "here is exactly how this breaks, here is what it costs, and here is the control that catches it" is the one trusted with the rollout plan - and that sentence is a QA engineer's native language. Lead with it.
+
 ## Related documents
 
 - [Foundations course](foundations/README.md) - the delivery-depth on-ramp
