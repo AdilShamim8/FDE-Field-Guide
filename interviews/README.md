@@ -21,6 +21,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 15. [Offer evaluation](15-offer-evaluation.md) - offer anatomy, verification questions, and negotiation practice
 16. [Follow-up and rejection analysis](16-followup-and-rejection-analysis.md) - same-day debriefs, follow-up cadence, and the rejection worksheet
 17. [Practice drill bank](17-practice-drill-bank.md) - timed solo drills per round with self-scoring standards
+18. [Story inventory worksheet](18-story-inventory-worksheet.md) - eight story slots, calibration, and the follow-up pressure test
 
 ## Dataset and checks
 
