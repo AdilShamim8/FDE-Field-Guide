@@ -134,7 +134,7 @@ Where:
 
 $$\text{Net P\&L Benefit} = \left(V_{\text{monthly}} \times \text{Cost}_{\text{Human}}\right) - \text{TCO}_{\text{Monthly}}$$
 
-*Production Case Example (ETISE Reference Deployment)*:
+*Modeled illustration, not a production case: the figures below are authored assumptions for practicing the arithmetic; the local reference has no measured ticket volumes, latencies, or cost data (see the [reference project's boundary](../portfolio/reference-project/README.md))*:
 - Monthly Volume ($V$): 50,000 customer support tickets.
 - Baseline Human Cost: $\$4.80$ per ticket triage (human labor: 6 minutes @ $\$48/\text{hr}$). Total monthly human baseline: **$\$240,000.00$**.
 - System Cost:
