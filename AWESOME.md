@@ -163,6 +163,8 @@ The three source documents (83 pages total) are stored locally in `forward-deplo
 - [Selection signals and scorecards](interviews/10-selection-signals-and-rubrics.md) — how loops convert round performance into decisions, with a candidate self-assessment
 - [Mock interview transcripts](interviews/12-mock-interview-transcripts.md) — an authored full loop from screen to debrief
 - [Preparation schedule](interviews/13-interview-prep-schedule.md) — four weeks, day by day, ending in a day-of playbook
+- [Interview templates](interviews/templates/README.md) — fill-in debrief, scorecard, story, follow-up, and drill-log worksheets
+- [Loop logistics](interviews/19-onsite-and-remote-loop-logistics.md) — remote setup, onsite travel, and between-round recovery
 - [job-market/dataset/](job-market/dataset/README.md) — dated market snapshot (212 cumulative matching IDs) with validator and declared limits
 
 ---
