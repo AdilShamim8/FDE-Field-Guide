@@ -107,9 +107,9 @@ The engineering patterns documented across this pillar are implemented as fully 
 | :--- | :--- | :--- |
 | **Self-Healing Structured Extractor** | [`interviews/code/structured_extractor.py`](../interviews/code/structured_extractor.py) | [`interviews/code/test_structured_extractor.py`](../interviews/code/test_structured_extractor.py) (3 tests passed) |
 | **Deterministic Document Chunker** | [`interviews/code/chunker.py`](../interviews/code/chunker.py) | [`interviews/code/test_chunker.py`](../interviews/code/test_chunker.py) (3 tests passed) |
-| **Enterprise Decision Agent (ETISE)** | [`portfolio/reference-project/src/engine/agent.py`](../portfolio/reference-project/src/engine/agent.py) | [`portfolio/reference-project/tests/test_server.py`](../portfolio/reference-project/tests/test_server.py) (7 tests passed) |
-| **Hybrid Knowledge Search (BM25 + Vector)** | [`portfolio/reference-project/src/pipeline/ingestion.py`](../portfolio/reference-project/src/pipeline/ingestion.py) | [`portfolio/reference-project/tests/test_server.py`](../portfolio/reference-project/tests/test_server.py) (100% RBAC filtering) |
-| **Automated Golden Evaluation Harness** | [`portfolio/reference-project/evals/run_evals.py`](../portfolio/reference-project/evals/run_evals.py) | 25 Enterprise Test Cases (100% citation grounding, p50: 0.17ms) |
+| **Enterprise Decision Agent (ETISE)** | [`portfolio/reference-project/src/engine/agent.py`](../portfolio/reference-project/src/engine/agent.py) | [`portfolio/reference-project/tests/test_server.py`](../portfolio/reference-project/tests/test_server.py) (boundary and regression tests) |
+| **Knowledge Search (feature hashing and token overlap)** | [`portfolio/reference-project/src/pipeline/ingestion.py`](../portfolio/reference-project/src/pipeline/ingestion.py) | [`portfolio/reference-project/tests/test_server.py`](../portfolio/reference-project/tests/test_server.py) (role-header filtering boundary tests) |
+| **Automated Regression Harness** | [`portfolio/reference-project/evals/run_evals.py`](../portfolio/reference-project/evals/run_evals.py) | 25 legacy regression fixtures with unverified origins (routing, document, and citation gates) |
 
 ---
 
