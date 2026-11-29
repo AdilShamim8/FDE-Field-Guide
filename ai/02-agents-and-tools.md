@@ -382,7 +382,7 @@ Before deploying an agentic workflow into customer production, verify every cont
 
 ---
 
-## 8. Failure Scenarios & Operational Runbooks
+## 9. Failure Scenarios & Operational Runbooks
 
 | Agent Incident | Root Cause | Immediate Mitigation Protocol |
 | :--- | :--- | :--- |
