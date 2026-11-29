@@ -52,6 +52,18 @@ Complete this the evening before any deadline, in writing, with dates:
 
 The last item is not soft - offer regret in field roles concentrates almost entirely in the structure component, and naming the fear usually identifies the row of the worksheet that needs one more verification question before signing.
 
+## The compensation research workflow
+
+Research before the first screen, in one sitting, with the output on one card. The workflow keeps every number attached to its source and date, which is what makes the range defensible in conversation:
+
+1. Start from dated aggregates - the [compensation chapter](../job-market/02-compensation.md) with its sources, noting the window each number was collected in; a band from a year-old scrape is a starting hypothesis, not a fact.
+2. Narrow by level language - map the posting's seniority phrasing to the band; "senior" and "staff" differ by more than the word, and level is the largest single variable.
+3. Adjust for the structure component - travel percentage and on-call rotation are priced in cash at some employers and in burnout at others; write the adjustment down rather than feeling it.
+4. Add the employer's own published range where one exists - postings in some jurisdictions require it, and the overlap with your research band is the honest target zone.
+5. Write the card - one range, one sentence of basis per component, and the walk-away number you decided in advance; a walk-away decided during a negotiation is not a decision, it is a mood.
+
+The card's discipline mirrors the interview's: a number with a stated basis survives the follow-up question, and the follow-up question always comes.
+
 ## Related documents
 
 - [Compensation](../job-market/02-compensation.md) - dated multi-source pay evidence, equity vehicles, and the negotiation playbook this chapter practices
