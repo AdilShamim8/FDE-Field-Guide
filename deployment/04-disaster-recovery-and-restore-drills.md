@@ -45,6 +45,17 @@ The first two weeks after cutover are their own operating mode. Plan them as exp
 - Hold a fifteen-minute daily review with the operator for the first week, then twice weekly; end each one with the question "what would make you comfortable without us".
 - Exit by criteria, not by calendar: the operator has executed one real drill unaided, the defect-ledger rate has been stable for five business days, and the open incident list is empty or owned. Write the exit note and hand the pager formally - the [handover triad](../customer/01-engagement-lifecycle.md) describes the full protocol.
 
+## Backup verification automation
+
+A backup that is not periodically verified is an assumption with storage costs. Automation turns the [restore drill](#the-restore-drill) from a quarterly event into a continuously measured property:
+
+- Scheduled restore - a job that restores the latest backup into an isolated environment on a schedule, timestamps the result, and reports restore duration against the RTO. Duration trending upward is an early warning that the data volume has outgrown the recovery path.
+- Integrity probes - post-restore checks that go deeper than success: record counts reconciled against the source at backup time, sampled row checksums, and one application-level query the business recognizes. A restore that completes with silent partial data is more dangerous than a restore that fails.
+- Alert on absence, not just failure - a backup that stops being taken is the more common failure mode; the monitor alerts when no new verified backup exists within its schedule window, which is a clock check, not a job check.
+- Report retention - every automated verification writes one line to a durable log: timestamp, backup id, duration, integrity result. The log is what the readiness review reads, and it is the artifact an auditor means by "evidence of recovery capability".
+
+We recommend keeping the quarterly operator-led drill even with automation in place, because automation verifies the backup while the drill verifies the people - and the [handover gate](../customer/01-engagement-lifecycle.md) is a people property.
+
 ## Related documents
 
 - [Production readiness checklist](03-production-readiness-checklist.md) - the launch gate this chapter deepens
