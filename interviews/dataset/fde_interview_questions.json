@@ -764,5 +764,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-CUST-004",
+    "stage": "Customer Simulation & Role-play",
+    "question": "The sponsor asks for the same scope addition a third time, each time friendlier than the last. What is your third answer?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Boundary holding under repeated friendly pressure; consistency of the scope position; converting repetition into a formal decision rather than attrition",
+    "senior_response_playbook": "My third answer is the same as my first, said warmly, because friendliness is the pressure here - the ask is unchanged, so the position is unchanged, and consistency is the signal being scored. But I change the venue: three verbal rounds means the decision process is broken, not the answer. So I convert it to writing. I restate the ask in one line, the reason it does not fit the current phase - with the consequence, not just the principle: the new dependency has no evaluation coverage, and it would move the go-live date - and then I offer the two legitimate paths: a change request that trades something out or moves the date, decided by the steering committee, or inclusion in the next phase with a spike starting the week after launch. Then I ask the sponsor which they want me to draft. That last question matters: it keeps the relationship collaborative while making the cost of the ask explicit, and it ends the loop - a third friendly round cannot happen when the answer is a drafted decision awaiting a signature.",
+    "red_flag_response": "Concedes the addition because the third ask felt like consensus, hardens into refusal tone that damages the relationship, or keeps deflecting verbally without ever making the cost or the process explicit.",
+    "scoring_rubric": {
+      "strong_hire": "Holds the position with warmth, converts the repeated ask into a written change request with two legitimate paths, and hands the drafting decision back to the sponsor.",
+      "hire": "Stays consistent on the substance but answers the third round the same as the first, leaving the process broken and the loop open.",
+      "no_hire": "Concedes under friendly repetition, turns cold or combative, or escalates over the sponsor's head."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-BEH-003",
+    "stage": "Behavioral & Ownership",
+    "question": "Describe a permanent change you made after an incident, and who owns that change now.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "The prevention beat with ownership transfer; distinguishing personal fixes from durable system changes; verifying the fix survives the person who made it",
+    "senior_response_playbook": "The story I would tell: after an upstream schema change broke a nightly job, the fix was quick, but the permanent change was adding a contract test - the last thirty days of the real upstream export, replayed against the parser every night, so format drift fails in CI hours after it happens instead of in production at two in the morning. The test lives in the shared repo, the on-call rotation owns it, and the runbook's first diagnostic step tells whoever is paged to read the contract test output first. Ownership transfer was deliberate: I wrote the first version, walked the on-call engineer through a red run, and only then removed myself from the alert path - the fix is not durable if it pages me forever. The verification that it survived me: six months later a real format change tripped it, the on-call handled it from the runbook, and I heard about it in a weekly summary, which is exactly where I want to hear about incidents from systems I have left.",
+    "red_flag_response": "Names a change that is really a personal habit or documentation nobody maintains, cannot say who owns it now, or the story's fix still routes through the candidate personally.",
+    "scoring_rubric": {
+      "strong_hire": "Names a system-level change with a real owner, describes the transfer of ownership explicitly, and has evidence the change fired correctly after they stepped away.",
+      "hire": "Describes a genuine durable change but ownership is vague - the team, unattributed - or there is no post-departure verification.",
+      "no_hire": "The prevention is a document, a vow, or a personal practice; ownership never left the candidate; or no incident-to-change chain exists."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-007",
+    "stage": "Discovery & Decomposition",
+    "question": "An engagement ends in six weeks. What does your handover plan contain, and when do you start executing it?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Handover-first planning; treating handover as a scheduled deliverable with artifacts and drills rather than a final-week scramble; defining post-departure ownership",
+    "senior_response_playbook": "I start executing the handover plan on day one, because handover is a property of how the work is done, not a final-week document. The plan itself has five parts with dates. First, the artifact set: the runbook, the decision records, the evaluation set and its adjudication history, and the access map of who holds which credential. Second, the operator capability line: the specific operations - deploy, rollback, escalate, retrain - that their team must be able to execute unaided, which becomes the drill schedule for weeks three through five. Third, ownership transfer: each recurring duty gets a named person and a transition date, and the pager rotation changes before I leave, not after. Fourth, the residual-risk register: what is unfinished, what is fragile, and what I would watch first, written honestly because a clean-looking handover that hides fragility fails within a month. Fifth, the departure gate: the final week is their team running the system with me reachable but not driving, which is the same drill-based proof I apply to rollbacks. If the six weeks compress, the artifact set and the drills are the last things I cut - never the pager handover date.",
+    "red_flag_response": "Describes a final-week documentation sprint, hands over artifacts without capability drills, or plans to remain reachable indefinitely instead of transferring the pager.",
+    "scoring_rubric": {
+      "strong_hire": "Starts handover execution at engagement start, schedules operator drills, names per-duty owners with transfer dates, and ends with a week of customer-led operation.",
+      "hire": "Has a real plan with artifacts and owners but starts it late or omits the drills that prove capability.",
+      "no_hire": "Handover is a document written in the final week; no drills; the candidate remains the silent owner after departure."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-BEH-004",
+    "stage": "Behavioral & Ownership",
+    "question": "Why do you want to be deployed to customers rather than build the platform? Expect a follow-up: why not stay on your current track?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Motivation credibility grounded in specific experience; concrete contrast between current track and field work; evidence the preference is tested rather than romantic",
+    "senior_response_playbook": "My answer has to come from a specific moment, because the generic version - customer impact, cutting-edge models - survives zero follow-ups. The shape I would use: an incident or project where the interesting problem turned out to be at the boundary. For me it was an integration where the model was fine and everything hard was environmental: the export arrived in three encodings, the stakeholder trusted a dashboard that was wrong, and the fix that mattered was a contract test and a conversation, not a model change. That is the work I want more of, and the field is where it lives. The follow-up answer has to be equally concrete about what the current track lacks: feedback that is immediate and unfiltered - the operator either uses what I built the next morning or routes around it - and problems I cannot reproduce in a clean environment. And it needs the tested-preference note: I have worked customer-adjacent for long enough to know the travel and the ambiguity are real costs, and I am choosing them with eyes open, which is a different statement than wanting them.",
+    "red_flag_response": "Answers with passion for AI or frontier models, describes the customer work romantically without costs, or cannot articulate what the current track specifically lacks.",
+    "scoring_rubric": {
+      "strong_hire": "Grounds the motivation in a specific boundary problem, contrasts concretely with the current track's feedback loop, and names the real costs as accepted choices.",
+      "hire": "Gives a credible preference with some specifics but the contrast with the current track stays abstract.",
+      "no_hire": "Passion language, model-listing, or a romanticized field picture that ignores travel, ambiguity, and pager reality."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
