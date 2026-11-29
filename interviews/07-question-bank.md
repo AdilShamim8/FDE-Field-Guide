@@ -388,6 +388,25 @@ Routes French traffic through the existing pipeline because the model speaks Fre
 
 ---
 
+### 12. "The customer asks for proof the rollback path works before go-live. What do you actually run, and what counts as proof?"
+*Preparation reference: [Startup.jobs (interview questions)](https://startup.jobs/interview-questions/forward-deployed-engineer); dataset record `FDE-DEBUG-004`*
+
+#### The signal
+Evaluates whether the candidate treats recovery as a demonstrated property rather than a documented one, defines proof operationally with the customer before running anything, and can design a drill whose results are honest enough to block a go-live.
+
+#### Senior FDE response
+Summarized from the dataset playbook: a rollback that has never been executed is a hypothesis, and go-live is the wrong time to test one. First define proof with the customer - typically a timed demonstration under simulated load, triggered by the mechanism a real incident would use, with recovery time measured against their number and data integrity checked by reconciliation after cutover. Run it in their environment with their credentials and monitoring, because the failure modes are environmental. The first drill produces a timed log plus the runbook diffs it uncovers - first drills always find wrong or badly ordered steps. Proof is the second run: clean, within the agreed time, executed by their operator following the runbook without the candidate driving. If the rollback cannot meet the recovery objective, that is a go-live decision that belongs on the table before launch.
+
+#### Red flag response
+Points at the runbook or deployment tooling as proof, runs the drill only in a personal environment, or treats the request as an affront to engineering standards.
+
+#### Scoring rubric
+- Strong hire: defines proof with the customer first, drills in their environment with the real trigger, and counts the operator-led clean second run as evidence.
+- Hire: runs a genuine drill but in the wrong environment or without agreed success criteria.
+- No hire: offers documentation as proof, refuses the drill, or validates only via the vendor's own engineer.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
