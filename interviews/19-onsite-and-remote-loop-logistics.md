@@ -16,6 +16,28 @@ Remote rounds fail through the environment, so control it in advance:
 
 The last remote rule is behavioral: look at the camera when making points and at the shared screen when working on it. Interviewers score presence, and on video, presence is a pointing decision you make dozens of times an hour.
 
+## Onsite logistics
+
+An onsite loop is a travel event wrapped around an interview. Plan the wrapper as deliberately as the rounds:
+
+- Arrival - travel the evening before when the loop starts in the morning; arrive at the building thirty minutes early and enter ten minutes early, which leaves a margin for badge issues without time to build anxiety in the lobby. Write the recruiter's number and the interview coordinator's name on paper.
+- What to bring - a notebook with the day's structure, a printed copy of your questions per round (one page each), water, and a laptop only if invited to use one. Leave everything else; luggage handling between rounds is a tax.
+- Dress - match the company's actual dress norm plus half a step; ask the recruiter explicitly. Overdressing signals the same misread as underdressing.
+- The physical whiteboard - if design rounds use one, practice standing and drawing before the loop: boxes, arrows, and legible labels at arm height, from left to right, at a size readable from three meters. Your diagrams should narrate the constraint questions you ask while drawing, which is the same narration habit the [design chapter](03-system-design.md) trains.
+
+Two onsite-specific risks worth planning against. First, the schedule change: onsite loops shuffle interviewers and sometimes drop a round; treat the shuffle as neutral and keep your per-round question pages in your notebook, not in your head. Second, the lunch round: if meals are part of the loop, they are usually scored as communication - order something ordinary that survives conversation, and keep half your attention on the engineers eating with you.
+
+## Between rounds and composure
+
+The between-round protocol is where onsite candidates leak points:
+
+- Five minutes of walking - stand up, leave the room if you can, and move; sitting through a six-round day in one chair accumulates fatigue the later rounds pay for.
+- One line per round - write a single sentence about the round you just finished: its topic and the one probe you want to make concrete if it returns. Nothing longer; the notebook is a pressure valve, not a diary.
+- Reset ritual - water, two slow breaths, and the next round's question page on top. The deliberate slowness is the point; it occupies the gap where replaying the previous round's mistakes would otherwise go.
+- The bad round rule - one bad round gets exactly one written sentence and zero spoken ones. Rounds are scored independently; narrating your failures between rounds hands the next interviewer a first impression of shaken confidence.
+
+For anxiety, the drills beat the advice: rehearsing under [recorded timed conditions](17-practice-drill-bank.md) converts unknown terrors into known costs. On the day, the most reliable composure tool is preparation you can point to - the story bank, the drills logged, the schedule completed - because it replaces "can I do this" with "I have done this".
+
 ## Related documents
 
 - [Preparation schedule](13-interview-prep-schedule.md) - the day-of playbook this chapter houses
