@@ -56,11 +56,11 @@ Your system must interact with at least one external data source or API with rea
 The application must execute reliably inside a containerized environment (`Dockerfile` and `docker-compose.yml`) with automated restart policies, structured JSON logging, and `/health` and `/metrics` endpoints. A localhost Jupyter Notebook or a screenshot of a terminal is not a deployment.
 
 ### 4. Empirical Evaluation with Verifiable Numbers
-Build an automated evaluation runner before writing application logic, agree on a quality threshold, and report precision, recall, and failure distributions. Do not use synthetic AI prompts. In our reference project ([`portfolio/reference-project/`](reference-project/)), we curate test cases directly from verified public sources:
-- **CFPB Consumer Complaint Database** (U.S. Federal Government agency)
-- **Hugging Face Bitext Customer Support Dataset** (26,872 verified interactions)
-- **Enterprise Cloud SLAs** (AWS, Stripe, Datadog)
-- Complete sourcing documented in [`reference-project/evals/DATASET_PROVENANCE.md`](reference-project/evals/DATASET_PROVENANCE.md).
+Build an automated evaluation runner before writing application logic, agree on a quality threshold, and report precision, recall, and failure distributions. Do not use synthetic AI prompts. In our reference project ([`portfolio/reference-project/`](reference-project/)), the evaluation material is deliberately bounded, with provenance documented in [`DATASET_PROVENANCE.md`](reference-project/evals/DATASET_PROVENANCE.md):
+- **CFPB Consumer Complaint Database** - five real categorical metadata records retained as an ingestion and lineage sample, carrying no outcome labels
+- **Bitext Customer Support Dataset** - excluded from real-world evidence because the publisher describes it as hybrid synthetic
+- **Apex policy corpus** - authored sample text, not verified vendor SLAs
+- **25 legacy cases** - regression fixtures with unverified origins, not quality evidence
 
 ### 5. Measurable Customer Outcomes
 Define your success metric before building, and measure it post-implementation. Valid metrics include:
@@ -134,8 +134,8 @@ Senior practitioner masterclasses converge on five archetype systems that provid
 We provide a complete, production-grade reference implementation of Archetype 2 in [`portfolio/reference-project/`](reference-project/):
 - **FastAPI Core Service**: REST endpoints for ticket processing, health, and operator review.
 - **Defensive Boundary Processing**: Pydantic schema validation, payload hash deduplication, and exception queue routing.
-- **Hybrid Grounding Engine**: BM25 sparse keyword search combined with dense cosine vector similarity over enterprise SLAs and compliance handbooks.
-- **Enterprise Eval Suite**: Automated 25-case evaluation runner ([`evals/run_evals.py`](reference-project/evals/run_evals.py)) verified against CFPB and Bitext data.
+- **Grounding Engine**: deterministic feature hashing and token overlap with exact-quote membership; no BM25 and no learned embeddings.
+- **Regression Suite**: 25-case runner ([`evals/run_evals.py`](reference-project/evals/run_evals.py)) gating routing, required documents, and exact citations on legacy fixtures with unverified origins.
 - **Complete Test Suite**: Comprehensive pytest suite ([`tests/test_server.py`](reference-project/tests/test_server.py)) running in under 0.5s.
 
 ---
@@ -163,7 +163,7 @@ Before building, verify the **Constraint Simulation Checklist**:
 - [Project Ideas](02-project-ideas.md) - twelve enterprise briefs engineered around these six principles
 - [Presenting Projects](03-presenting-projects.md) - how to present depth to reviewers and hiring managers
 - [Reference Project README](reference-project/README.md) - complete runnable implementation
-- [Reference Dataset Provenance](reference-project/evals/DATASET_PROVENANCE.md) - verified CFPB & Bitext dataset catalog
+- [Reference Dataset Provenance](reference-project/evals/DATASET_PROVENANCE.md) - dataset contracts, exclusions, and coverage limits
 - [Market Overview](../job-market/01-market-overview.md) - empirical job market analysis and compensation benchmarks
 
 ---
