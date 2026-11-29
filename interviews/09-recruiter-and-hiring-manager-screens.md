@@ -1,0 +1,40 @@
+# Recruiter and hiring manager screens
+
+Evidence status, reviewed 2026-11-29: questions, filters, and response shapes below are authored preparation material informed by published practitioner guides. They are not company screening policies or transcripts of real calls. Confirm the actual loop, travel expectations, and compensation bands with your recruiter before quoting anything from this file.
+
+This file is for candidates scheduling the first conversations of a Forward Deployed Engineer loop. You get the filters screens actually apply, practice questions with response shapes for the recruiter and hiring manager calls, guidance for the compensation and travel questions that end otherwise strong candidacies, and a preparation checklist. The screen is a cheap gate before an expensive loop, so the failure mode here is mismatch, not difficulty.
+
+## What the screens decide
+
+Screens remove mismatches cheaply. A full loop costs a company many interviewer hours across coding, design, and customer-scenario rounds; a screen costs thirty minutes. The screener is therefore looking for reasons to stop, not reasons to hire. Three filters recur across published practitioner accounts of FDE hiring (pattern, not law):
+
+- Role realism - whether you understand that the job is customer-embedded delivery with travel, ambiguity, and on-call consequences, not a backend role with occasional demos. Candidates who describe the job as "building AI products" or "working with cutting-edge models" without mentioning customers signal a mismatch.
+- Logistics alignment - travel appetite, compensation range, notice period, and competing processes. Any one of these being far off the role's reality ends the process politely and quickly.
+- Motivation credibility - whether your reason for the role survives one follow-up question. Recruiters and hiring managers probe this because FDE attrition is expensive: an FDE who leaves after six months can leave a customer engagement stranded.
+
+Treat the screen as a two-way filter. You are also collecting information: real travel percentage, team structure, who carries the pager after handover, and how the loop is structured. The questions you ask in a screen are a weak early signal of the same field judgment the later rounds test.
+
+## Recruiter screen questions
+
+Recruiter screens are short, scripted, and logistics-heavy. Answer in your own words; the response shapes below describe structure, not scripts. Each entry lists the question, the filter behind it, and a response shape that passes the filter.
+
+- "Walk me through your background." - filter: can you summarize customer-facing delivery in ninety seconds. Response shape: one sentence on what you build, two or three sentences on the customer boundary of your most relevant work (who used it, what constraint it operated under, what happened after handover), one sentence on why that leads you to this role. Practicing this answer out loud until it fits in ninety seconds is the single highest-leverage screen preparation.
+- "Why do you want to be a Forward Deployed Engineer?" - filter: motivation credibility. Response shape: a specific observation from your own work about why deployment is where the hard problems are, plus what you want to learn at the customer boundary. Avoid "passion for AI" framings; they do not differentiate you and they invite a follow-up you cannot answer concretely. See the motivation playbook in [behavioral rounds](05-behavioral.md) for the full structure.
+- "This role involves travel to customer sites. What is your expectation?" - filter: role realism. Response shape: state the range you can actually sustain, for example "up to thirty percent works for me; I have done quarterly week-long onsites for the last two years", and one question back about the actual pattern for this team. Inventing enthusiasm for seventy percent travel you cannot sustain sets up a failure months later that costs both sides far more than a declined offer.
+- "What are your compensation expectations?" - filter: budget alignment. Response shape: defer the number once, then engage honestly; see the compensation section below.
+- "What is your timeline? Are you interviewing elsewhere?" - filter: process logistics. Response shape: honest notice period and an honest summary of other processes, without using other offers as leverage this early. Recruiters update loops for strong candidates with short timelines; they end loops for candidates who misrepresent timelines and get caught in a reference or background stage.
+
+A note on format: recruiter screens are often the place where an accent, video quality, or connection matters least and preparation matters most. The person on the other end talks to hundreds of candidates a month; crisp, honest, structured answers are rare and stand out.
+
+## Related documents
+
+- [Interview process](01-interview-process.md) - where screens sit in the full loop and what each later round tests
+- [Behavioral rounds](05-behavioral.md) - the motivation and ownership story structures the hiring manager screen previews
+- [Question bank](07-question-bank.md) - round-by-round practice prompts with signals
+- [Compensation evidence](../job-market/02-compensation.md) - dated multi-source pay bands to research before the screen
+- [Getting hired](../job-market/03-getting-hired.md) - title search strategy and positioning by background
+
+## Further reading
+
+- [Anthropic FDE job description](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) - published responsibilities and requirements to mirror in your summary
+- [Nehal Vyas interview guide](https://fde.hinehal.com/blogs/fde-interview-questions) - practitioner account of what screens and early rounds filter for
