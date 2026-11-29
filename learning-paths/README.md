@@ -18,6 +18,7 @@ Continue with [beginner to FDE](beginner-to-fde.md) for the longer progression t
 | Data pipelines and SQL | [Data engineer](from-data-engineer.md) | Interactive applications and customer scoping |
 | Technical demos and pre-sales | [Solutions engineer](from-solutions-engineer.md) | Implementation ownership and recovery |
 | Advisory work and stakeholder management | [Consultant](from-consultant.md) | Reviewed code and hands-on diagnosis |
+| Production reliability and on-call | [SRE / platform engineer](from-sre-platform-engineer.md) | Customer discovery and scoped delivery |
 | Reliable delivery already demonstrated | [Expert practicum](expert-fde-practicum.md) | Independent evaluation, authority, durable recovery, economics, and handover |
 
 The background chapters retain historical source windows and recommendations. Salary reports, old skill percentages, and old title samples are not newly measured employer requirements. Read the [market methodology](../job-market/dataset/README.md) before using those figures.
