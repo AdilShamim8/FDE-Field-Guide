@@ -426,6 +426,25 @@ Relies on the prompt alone, grants write tools for convenience, or trusts model 
 
 ---
 
+### 14. "A senior stakeholder asks you to sign a compliance attestation you have not verified. Respond."
+*Preparation reference: [Nehal Vyas (interview guide)](https://fde.hinehal.com/blogs/fde-interview-questions); dataset record `FDE-CUST-006`*
+
+#### The signal
+Evaluates ethical boundary holding under authority pressure, the instinct to solve the real deadline in the same breath as the refusal, and escalation through allies and options rather than confrontation.
+
+#### Senior FDE response
+Summarized from the dataset playbook: the broad attestation is a no, and the deadline is solvable, delivered together so the no lands as protection. The boundary, stated plainly: the signature is the one artifact whose entire value is that it means what it says - if it does not, a Monday problem becomes a career problem for both parties. The deadline, immediately: what can be verified before Monday (rollback drill log, access review output, defect-ledger rate), what cannot, and a scope-limited attestation draft that says exactly that - which auditors accept more often than people fear. If pressure persists, escalate with the account lead and the customer's own compliance officer as allies, options in hand: with them and options, not against the stakeholder.
+
+#### Red flag response
+Signs with a mental asterisk, signs because refusal feels career-limiting, or refuses so rigidly the deadline problem is never addressed.
+
+#### Scoring rubric
+- Strong hire: refuses with a stated reason, offers scope-limited verification before the deadline, drafts honest language, escalates with allies and options.
+- Hire: holds the boundary and helps but leaves the deadline to the customer.
+- No hire: signs the attestation, or disengages from the problem.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
