@@ -12,6 +12,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 6. [Take-homes](06-take-homes.md) - proposed deliverables and acceptance checks
 7. [Question bank](07-question-bank.md) - synthesized prompts and suggested responses
 8. [Coding solutions](08-coding-solutions.md) - runnable exercises and their limits
+9. [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - first-call filters, response shapes, and logistics
 
 ## Dataset and checks
 
