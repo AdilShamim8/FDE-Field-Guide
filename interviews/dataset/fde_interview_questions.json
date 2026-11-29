@@ -964,5 +964,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-009",
+    "stage": "Discovery & Decomposition",
+    "question": "Six weeks into a pilot, the numbers say the workflow is not improving. How do you decide whether to kill the pilot, and who decides?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Killing pilots without sunk-cost bias; separating a measurement problem from a solution problem; making the stop decision a customer decision with criteria set in advance",
+    "senior_response_playbook": "The kill decision was designed at the start, not improvised now: the pilot brief stated what improvement would count, by when, and who owns the stop call. So first I check whether the numbers are measuring the right thing - a workflow can look flat because the metric counts volume that the automation routes elsewhere, or because the pilot group changed mid-stream. If the measurement holds, I separate two diagnoses: the solution works but adoption is broken (operators bypass it, and that is fixable in weeks), or the solution does not move the bottleneck at all, and that is a stop. I bring the sponsor the readout either way: the stated metric, the adoption data, the diagnosis, and a recommendation - continue with one bounded fix, or stop with a clean handover of artifacts. My recommendation is strong and dated; the decision is theirs, because a pilot the vendor quietly keeps alive is how customers learn not to trust our readouts. What I never do is redefine success after the fact to rescue the pilot.",
+    "red_flag_response": "Redefines the success metric mid-pilot to declare victory, silently extends the timeline without a decision, or kills the pilot unilaterally without a sponsor readout.",
+    "scoring_rubric": {
+      "strong_hire": "Uses criteria set at the start, checks measurement validity first, separates adoption failure from solution failure, and hands the sponsor a dated decision with a recommendation.",
+      "hire": "Diagnoses honestly and involves the sponsor but has no pre-agreed kill criteria, leaving the decision ad hoc.",
+      "no_hire": "Rescues the pilot by moving the goalposts, or lets sunk cost drive an extension nobody decided."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-007",
+    "stage": "Coding & Practical Integration",
+    "question": "Your suite passes locally and the same code fails in the customer's pre-production environment. Walk through ruling out environment versus code.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Environment-difference triage discipline; enumerating divergence classes before changing code; reproducing the customer failure deterministically",
+    "senior_response_playbook": "I assume the difference is in the environment until proven otherwise, because the code is identical and the failure is not. I enumerate the divergence classes in order of frequency: dependency versions - I ask for their pip freeze or lockfile, not a verbal assurance; configuration - environment variables and feature flags that differ, which I read from their runtime, not from my notes; data - their pre-prod data shape, encodings, and volume, which I profile before touching logic; and platform - OS, locale, and clock settings that change parsing and time math. The first concrete step is reproducing their failure deterministically in an environment matching theirs - their container image, their env, a sample of their data. Once reproduced, the fix targets a named divergence and I add the missing test that would have caught it locally, usually by parameterizing the environment assumption. What I never do is patch code against a failure I cannot reproduce, because that is how you ship a second bug to explain the first.",
+    "red_flag_response": "Changes code blind against an unreproduced failure, asks the customer to make their environment match yours, or dismisses the failure as an environment issue without naming the divergence.",
+    "scoring_rubric": {
+      "strong_hire": "Enumerates dependency, config, data, and platform divergence in order, reproduces in their image with their data, and closes with a parameterized test.",
+      "hire": "Checks versions and configuration sensibly but never reproduces the failure before patching.",
+      "no_hire": "Patches blind, or pushes the environment problem back onto the customer to solve."
+    },
+    "primary_source": {
+      "author": "YagyanshB",
+      "title": "Google Forward Deployed Engineering Interview Prep Guide",
+      "url": "https://github.com/YagyanshB/google-fde-interview-guide",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-SYS-007",
+    "stage": "System Design & Architecture",
+    "question": "A customer demands 99.99% availability in the contract for a system whose users are internal operators on business hours. What do you negotiate and what do you design?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "SLA negotiation against real usage patterns; converting a contractual demand into an error-budget conversation; designing for the actual availability need",
+    "senior_response_playbook": "First I take the number seriously and find out what it prices: 99.99% is about fifty-two minutes of downtime a year, which for a business-hours internal tool is a strange budget - it spends engineering on midnights. So I negotiate by making the need concrete: what happens, in business terms, when the tool is down for an hour at 14:00 on a Tuesday? If the answer is an acceptable degradation - operators fall back to the manual queue - then 99.95% during business hours with a defined degraded mode is the honest target, and I show the fallback design that makes the smaller number survivable. What I design either way: a health model that distinguishes degraded from down, a rollback path measured in minutes, and a published status page so the customer's operators see the same truth we do. I also state what 99.99% would cost them if they truly need it - multi-region redundancy, and the operational maturity to run it - because sometimes seeing the price changes the demand, and when it does not, we build it for real rather than sign for it and hope.",
+    "red_flag_response": "Signs the 99.99% term because the customer asked, designs single-region anyway, or dismisses the demand without quantifying what availability actually buys them.",
+    "scoring_rubric": {
+      "strong_hire": "Prices the number in downtime minutes and business impact, negotiates an honest business-hours SLA with a designed degraded mode, and states the real cost if they keep the demand.",
+      "hire": "Pushes back with reasonable arguments but offers no concrete alternative target or fallback design.",
+      "no_hire": "Signs whatever is asked, or refuses the conversation as sales interference."
+    },
+    "primary_source": {
+      "author": "Dr. Sanjay Kumar PhD",
+      "title": "Top 25 Forward Deployed Engineer (FDE) Interview Questions and Answers",
+      "url": "https://skphd.medium.com/top-25-forward-deployed-engineer-fde-interview-questions-and-answers-ad9ac4a6ad7f",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-LLM-005",
+    "stage": "LLM & Applied AI Engineering",
+    "question": "A provider's model update quietly changed output formatting and broke your parser. The customer is asking why ingestion stopped. What happened, and how do you prevent it?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Provider-drift resilience; pinning and contract testing model outputs; designing parsers that fail loudly at the boundary",
+    "senior_response_playbook": "What happened is a boundary we owned and did not guard: model output is an external dependency with no semver, and the provider's minor update changed formatting details - quoting, whitespace, enum casing - that our parser treated as contract. The immediate fix is containment: route to the previous pinned model version if the provider still offers it, or normalize the new format behind the same interface, and replay the failed batch from the queue, because ingestion stopping is a durability failure too - nothing should have been lost while the parser argued. Then the honest customer answer: our integration assumed a stable output contract, the provider changed it, and here is the fix shipping today and the guard shipping this week. The guard is a contract test in the regression suite - a frozen set of real prompts and their expected parse results, run against the current model version on a schedule - so format drift fails in CI, not in production. Long term I add a version stamp to every batch record so the day the provider retires the pinned version, we know exactly which outputs changed.",
+    "red_flag_response": "Blames the provider to the customer without owning the guard, unpins and hopes, or hardcodes a workaround with no contract test so the next drift breaks production again.",
+    "scoring_rubric": {
+      "strong_hire": "Owns the unguarded boundary, pins or normalizes for containment, replays lost input, and adds scheduled contract tests plus batch version stamps.",
+      "hire": "Fixes the parser and adds tests but the incident answer routes blame to the provider.",
+      "no_hire": "No pinning, no contract test, and the customer conversation is an excuse."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
