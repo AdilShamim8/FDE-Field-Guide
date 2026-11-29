@@ -2,9 +2,9 @@
 
 For software engineers, data engineers, AI practitioners, and technical consultants preparing to transition into Forward Deployed Engineering (FDE). 
 
-The Forward Deployed Engineer hiring bar is among the most selective in enterprise technology. Across our empirical dataset of 146 deduplicated 2026 enterprise FDE job postings, **0.0% are entry-level or junior positions**. In tier-1 hiring funnels (Anthropic, OpenAI, Palantir, Databricks), fewer than **3% of applicant resumes pass initial screening**, approximately **1% advance to on-site loops**, and only **~0.2% receive offers**.
+The Forward Deployed Engineer hiring bar is among the most selective in enterprise technology. Across our empirical dataset of 146 deduplicated 2026 enterprise FDE job postings, **0.0% are entry-level or junior positions**. Funnel pass rates at specific employers are not measured in this repository's data: the posting sample records vacancies, not application outcomes. Treat circulating screening, on-site, and offer percentages as unverified unless they carry a stated method.
 
-The primary reason qualified engineers get rejected at the resume screen is not a lack of technical ability. It is **resume architectural mismatch**: over 80% of candidates submit traditional backend software resumes emphasizing internal algorithmic trivia, microservice scaling, or toy LangChain demos—completely omitting evidence of **customer-embedded delivery, boundary constraints, quantitative evaluation, and production incident survival**.
+The primary reason qualified engineers get rejected at the resume screen is not a lack of technical ability. It is **resume architectural mismatch**: many candidates submit traditional backend software resumes emphasizing internal algorithmic trivia, microservice scaling, or toy LangChain demos—completely omitting evidence of **customer-embedded delivery, boundary constraints, quantitative evaluation, and production incident survival**.
 
 This manual bridges the gap between market demand and offer conversion, providing empirical resume bullet transformations, archetype positioning playbooks, recruiter screening scripts, portfolio standards, and an automated Python candidate readiness evaluator.
 
