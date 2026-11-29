@@ -46,6 +46,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | OpenTelemetry | A vendor-neutral standard for traces, metrics, and logs with consistent field names. | Emit span names and attributes a customer's existing dashboard can query without a new agent. |
 | mTLS | Mutual TLS: client and server both present certificates before the channel is trusted. | A webhook receiver that rejects callers without a recognized client certificate. |
 | Webhook | An outbound HTTP callback a system sends when an event occurs, usually at-least-once. | Deduplicate by payload hash and key; a retry is not an error. |
+| SFTP | SSH file transfer: batch file exchange over an encrypted channel with key-based auth. | The nightly export drop an integration polls; key rotation belongs in the runbook. |
+| Bastion host | A hardened jump server that is the only inbound route into a private network. | Debug from the bastion, not around it; log every session. |
+| Sidecar | A helper process deployed alongside the main service to handle a cross-cutting concern. | A proxy sidecar that enforces timeouts so the main code cannot forget them. |
+| Circuit breaker | A client that stops calling a failing dependency after an error threshold and probes for recovery. | Open the breaker on the flaky vendor API so the queue drains instead of stacking latency. |
+| API gateway | A front door that routes, authenticates, and rate-limits calls to backend services. | Reuse the customer's existing gateway rather than shipping a second entry point into their estate. |
 
 ## AI and retrieval
 
