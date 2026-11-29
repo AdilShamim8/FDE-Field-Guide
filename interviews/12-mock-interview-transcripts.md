@@ -74,6 +74,32 @@ The close asks for a concrete introduction with a date, which is the strongest e
 
 What this transcript demonstrates: validation before trade-off, the hidden iceberg (evaluation coverage, not model capability) unpacked in the customer's terms, scope protection framed as delivery protection, and a dated next step. Where candidates lose this round: saying yes to the ask because the model "speaks French", or refusing on scope-creep grounds without engaging the business driver.
 
+## Transcript 4: the behavioral deep-dive
+
+Situation: a fifty-minute round with a deployment lead. The candidate offers an incident story. What to watch: the follow-up probes doing the real scoring, the I/we calibration, and the prevention beat.
+
+- Interviewer: "You mentioned an overnight batch failure at the bank partner. Take me through it."
+
+- Candidate: "Their export format changed on a Thursday - they added a column and switched decimal commas in some rows. Our validator rejected the whole batch, reconciliation blocked Friday morning. I joined the bridge at six, reproduced the failure locally with their sample file in about twenty minutes, shipped a lenient-parse fix behind a flag by seven-thirty, and the batch completed before their market open. We estimated about six figures of delayed settlements avoided."
+
+- Interviewer: "You said 'we estimated'. Who estimated, and how?"
+
+- Candidate: "I did, with their ops lead - it was days-of-delay times their average daily settlement volume from their own dashboard, so it is an estimate with a stated basis, not a measured figure. I would call it an order-of-magnitude number, not a precise one."
+
+The follow-up is the scoring moment. Interviewers probe numbers precisely because invented precision is a floor signal for [honest uncertainty](10-selection-signals-and-rubrics.md); this answer survives it.
+
+- Interviewer: "The validator rejected the batch - whose code was that?"
+
+- Candidate: "Mine. I wrote the strict validator six months earlier, and the strictness was the right call for silent-corruption risk, but I had no contract test against their historical format changes, so a format change surfaced as a production failure instead of a lab failure. That is on me, and it is what I changed after."
+
+- Interviewer: "What did you change?"
+
+- Candidate: "Two things. A schema-contract test that runs their last thirty days of real exports nightly - I pull it from their SFTP drop, so when their format drifts, the test breaks in CI hours after their change, not at two in the morning. And the validator now emits a one-row defect sample to the alert instead of a bare rejection, so whoever is on the bridge starts with evidence. The team owns the test now; I wrote the first version and the runbook."
+
+The story ends with a permanent change and an accurate ownership split: the fix and the contract test are "I", the ongoing ownership is "the team". The five-beat structure (situation, tension, personal actions, measured result, prevention) is the [STAR+P](05-behavioral.md) shape.
+
+What this transcript demonstrates: measured claims with a stated basis, personal ownership of the failure without self-flagellation, a prevention beat that changes the system rather than the person, and precise I/we attribution. Where candidates lose this round: numbers that grow under follow-up, blame routed to the partner's format change, and stories that end at the fix with nothing permanent after it.
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
