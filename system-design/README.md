@@ -8,6 +8,14 @@ Reviewed 2026-10-09. Design around the customer's identity, network, data, opera
 2. [Reference architectures](02-reference-architectures.md) - proposed document, retrieval, automation, and batch shapes
 3. [Trade-offs and decision records](03-trade-offs-and-decision-records.md) - alternatives, consequences, revisit triggers, and the observed evidence-free dispatch decision
 
+## Chapter synopses
+
+- [Architecture for customer systems](01-architecture-for-customer-systems.md) - the constraint matrix (cloud estate, identity, data gravity, compliance, ops maturity, change freezes), four invariants (graceful degradation, idempotency, blast-radius isolation, boring technology), and the 02:00 AM pager test for any design.
+- [Reference architectures](02-reference-architectures.md) - three invariants (adapt do not adopt, footprint decides placement, inherit the boring operational spine) and four shapes: document intelligence, VPC-enclave retrieval, human-gated automation, and batch enrichment, with a selection matrix.
+- [Trade-offs and decision records](03-trade-offs-and-decision-records.md) - the six-field decision-record anatomy, seven canonical trade-offs with tipping points, and the reviewed evidence-free dispatch decision showing how a real defect becomes a documented decision.
+
+Read one through before designing, and keep the decision-record template open while you work; the chapters are sequenced so the invariants arrive before the blueprints.
+
 ## What the reference establishes
 
 [ETISE](../portfolio/reference-project/README.md) is a deterministic local teaching service with feature-hash/token-overlap retrieval, sample-policy exact quote checks, default role filtering, bounded replay state, and review. It has no LLM, learned embeddings, BM25, RRF, authenticated role middleware, immutable audit ledger, durable queue, or private-cloud deployment. Its tests prove selected failure boundaries inside one process.
