@@ -464,5 +464,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-10-09",
     "attribution_scope": "tested_at and verified_date are historical unverified declarations; responses and rubrics are authored practice material"
+  },
+  {
+    "id": "FDE-DISC-005",
+    "stage": "Discovery & Decomposition",
+    "question": "Your first call with a customer sponsor is tomorrow morning. What do you prepare, and what do you deliberately not promise on that call?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Preparation discipline before first customer contact; separating listening commitments from solution commitments; resisting premature scoping under sponsor enthusiasm",
+    "senior_response_playbook": "I prepare three artifacts the night before and none of them is a solution sketch. First, a one-page stakeholder map from public and account information: who sponsors, who operates, who can veto. Second, a question list ordered by what unblocks data access, since access is the usual critical path. Third, a listening plan: the first call should end with me able to describe their workflow in their own words. What I deliberately do not promise: a timeline, a technology, or a scope. The only commitments I make on a first call are process commitments - who I will talk to next, what I will read, and when I will come back with what I heard. If the sponsor pushes for a date, I give a date for the discovery readout, never for a deployment.",
+    "red_flag_response": "Promises a working pilot by a fixed date on the first call, names a specific model or platform before seeing the data, or arrives with a prebuilt demo to show instead of questions to ask.",
+    "scoring_rubric": {
+      "strong_hire": "Arrives with stakeholder and access questions; commits only to process and a discovery readout date; restates the workflow in the customer's words before proposing anything.",
+      "hire": "Prepares good questions and avoids major promises, but lets a timeline or technology slip into the first conversation under pressure.",
+      "no_hire": "Treats the first call as a pitch; commits to scope, stack, or dates with no discovery artifact planned."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-004",
+    "stage": "Coding & Practical Integration",
+    "question": "Your live-coding solution works on the sample data. The interviewer asks what you would harden before it touches a real customer export. What is your answer?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Hardening instincts beyond the happy path; knowing the gap between demo-grade and production-grade code; articulating hardening as an ordered plan rather than a checklist recital",
+    "senior_response_playbook": "I answer with an ordered hardening plan, because the order is the judgment. First, boundary behavior: the sample exercises none of the failure modes a real export contains - mixed encodings, partial rows, and mid-batch changes - so I add a defect ledger with bounded categories and prove no record silently disappears. Second, resource shape: the sample is one thousand rows and the customer's export is a million, so the parse must stream instead of loading the file. Third, operational visibility: the ledger should be appendable per batch and alertable, because a defect spike is an early signal, not a report to read later. I close by naming what I would not harden in this pass - the CLI, the output formatting - and why, so the answer demonstrates prioritization rather than completeness anxiety.",
+    "red_flag_response": "Recites generic hardening words - logging, retries, tests - with no order, no resource arithmetic, and no connection to the actual gap between the sample and the real export.",
+    "scoring_rubric": {
+      "strong_hire": "Orders hardening by failure likelihood, streams for the real row count, and turns the ledger into an alertable operational signal; explicitly deprioritizes cosmetic work.",
+      "hire": "Names real hardening items tied to the sample-versus-production gap but presents them unordered or incomplete on resource arithmetic.",
+      "no_hire": "Answers with a memorized best-practices list; cannot say what specifically changes between the demo and the customer environment."
+    },
+    "primary_source": {
+      "author": "YagyanshB",
+      "title": "Google Forward Deployed Engineering Interview Prep Guide",
+      "url": "https://github.com/YagyanshB/google-fde-interview-guide",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-SYS-004",
+    "stage": "System Design & Architecture",
+    "question": "Design the monitoring and observability for a deployment whose customer forbids any telemetry leaving their network. What can you still see, and how?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Observability design under egress constraints; in-boundary telemetry architectures; honest statement of what blind spots remain when telemetry cannot leave",
+    "senior_response_playbook": "I start by accepting the constraint as a first-class design input, not an obstacle to route around. The architecture keeps collection, storage, and alerting inside the customer boundary: structured logs to their existing log system, metrics to their monitoring stack, and alert routing through their on-call tooling - their SMTP, their Slack, their pager system. My dashboards are exported as configuration, not hosted, so I can ship the definitions without receiving the data. What I can still see on my side is deliberately minimal and agreed in writing: a heartbeat with no payload, and version stamps on scheduled jobs. Then I state the blind spots honestly: I cannot see their query mix, so regressions surface through their support channel first, and my response SLA for diagnosing remotely degrades. I propose a periodic exported bundle of aggregate counters, reviewed with their security team, as the negotiated middle ground - and I put the residual blind spot in the runbook so it is documented, not discovered in an incident.",
+    "red_flag_response": "Proposes tunneling telemetry out anyway, treats the constraint as negotiable security theater, or designs nothing and simply accepts blindness without documenting the consequence.",
+    "scoring_rubric": {
+      "strong_hire": "Keeps collection and alerting in-boundary using the customer's own tooling; exports dashboard configuration rather than data; negotiates an aggregate bundle and documents residual blind spots.",
+      "hire": "Designs in-boundary telemetry correctly but leaves the blind-spot analysis and the negotiation path unstated.",
+      "no_hire": "Routes telemetry out against the stated constraint, or accepts the constraint silently with no in-boundary design and no documented blind spots."
+    },
+    "primary_source": {
+      "author": "Dr. Sanjay Kumar PhD",
+      "title": "Top 25 Forward Deployed Engineer (FDE) Interview Questions and Answers",
+      "url": "https://skphd.medium.com/top-25-forward-deployed-engineer-fde-interview-questions-and-answers-ad9ac4a6ad7f",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-LLM-003",
+    "stage": "LLM & Applied AI Engineering",
+    "question": "The customer's evaluation set is twenty hand-labeled examples. They ask whether that proves the model is good enough to deploy. What do you say?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Statistical honesty about small evaluation sets; distinguishing regression checks from quality claims; proposing a path that respects both the customer's timeline and measurement validity",
+    "senior_response_playbook": "I say no, with the reason and the path forward, because overclaiming on twenty labels is how deployed systems fail quietly. Twenty examples can prove the system is not obviously broken - they work as a regression check that the pipeline still routes, retrieves, and cites. They cannot support a quality claim like accuracy above some threshold, because the confidence interval on twenty samples is wider than the decision the customer is making. The honest framing: we have a smoke test, not a measurement. Then the path: define what decision the number feeds - go-live, autonomy level, staffing of the review queue - and size the labeled set to that decision. Usually a few hundred labels with a documented adjudication process is the realistic minimum, and I propose building it during the assisted phase: every human review during that period becomes a labeled example, so the measurement grows out of operation instead of blocking it.",
+    "red_flag_response": "Quotes a percentage from the twenty examples as if it were a measurement, or dismisses the concern by saying the model is state of the art and the vendor benchmarks speak for themselves.",
+    "scoring_rubric": {
+      "strong_hire": "Separates regression checking from quality measurement, explains the statistical reason in plain language, and grows the labeled set from assisted-phase reviews without blocking go-live.",
+      "hire": "States that twenty examples is insufficient and asks for more labels, but offers no mechanism to obtain them or no distinction between regression and quality.",
+      "no_hire": "Treats a twenty-example pass rate as deployment-grade accuracy, or hides the small sample behind vendor marketing claims."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
