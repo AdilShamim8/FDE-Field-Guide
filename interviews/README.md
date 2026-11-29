@@ -17,6 +17,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 11. [Designing FDE loops](11-designing-fde-interview-loops.md) - interviewer-side round design, calibration, and debrief protocol
 12. [Mock interview transcripts](12-mock-interview-transcripts.md) - an authored full loop with annotated exchanges and a debrief
 13. [Preparation schedule](13-interview-prep-schedule.md) - a four-week day-by-day plan with a day-of playbook
+14. [Company and role research](14-company-and-role-research.md) - reading postings, employer research passes, and red flags
 
 ## Dataset and checks
 
