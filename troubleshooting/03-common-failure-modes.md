@@ -244,6 +244,17 @@ Every high-severity incident must produce an auditable post-mortem document with
 **Permanent Remediation**: Single-writer or batching for hot rows (one worker drains a queue and writes in one transaction), optimistic concurrency with version columns where applicable, and a deadlock regression test that runs the two orderings concurrently and asserts one completes. Record the chosen lock order in a decision record so the next integration does not re-invent it differently.
 
 
+### Failure 4.3: Secret Rotation and Certificate Expiry
+
+**Tell**: Everything works until a specific date, then fails everywhere at once; logs show authentication failures against one dependency while others succeed; the failure started at midnight UTC on a round-numbered day, or exactly 90/180/365 days after a go-live.
+
+**Root Cause**: Credentials have lifetimes, and systems treat them as permanent. Certificate expiry is the classic (the 90-day and 1-year cliffs), but rotated API keys, refreshed OAuth client secrets, and expiring SaaS tokens produce the same signature: a total, synchronized failure of one integration on a date nobody put in the runbook.
+
+**Immediate Containment**: Restore from the old credential if it still validates (many rotations keep both live briefly); otherwise re-issue and redeploy the credential through the documented path - which exists, or does not, and both answers are information. Check secondary blast radius: pipelines that failed mid-flight need a replay, because jobs that started before the credential died may have half-completed.
+
+**Permanent Remediation**: An expiry inventory - one list of every credential, its lifetime, its rotation date, and its owner - reviewed monthly; automated rotation through the workload identity wherever the platform supports it; and an alert that fires 30 days before every expiry, which is the entire fix for the most embarrassing failure class in this guide. Drills follow the [restore drill pattern](../deployment/04-disaster-recovery-and-restore-drills.md): a rotation that has never run will fail on the incident night.
+
+
 ## Related Documents
 
 - [Debugging Methodology](01-debugging-methodology.md) - the 7-step incident response process
