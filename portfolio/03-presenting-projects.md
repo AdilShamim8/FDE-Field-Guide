@@ -38,6 +38,42 @@ Run [regression evaluation](reference-project/evals/run_evals.py) and display ev
 
 The [five CFPB records](reference-project/evals/real_data/cfpb_metadata_2026-10-09.json) are actual categorical metadata received today, without narratives or ETISE outcome labels. The old 25-case file has unverified origins. Bitext is publisher-described hybrid synthetic and excluded from real-only evidence. Public availability does not grant unrestricted reuse; read the [provenance contract](reference-project/evals/DATASET_PROVENANCE.md).
 
+## A worked write-up example
+
+The skeleton below shows the shape of a project write-up a reviewer can audit; the content is a template with placeholder structure, not a claim about any real project. Fill every bracket with your own measured facts, and delete any section whose number you cannot source - a shorter honest write-up outperforms a longer padded one.
+
+```markdown
+# Ticket triage assistant
+
+One paragraph: the problem, the operator it serves, and the boundary of the claim.
+Example shape: "Classifies inbound support tickets and drafts responses for
+review. Serves a queue of about N tickets per day. The assistant never
+auto-sends; every draft goes to a human reviewer."
+
+## What it does
+- Ingests CSV/JSON exports with a defect ledger (no silent drops)
+- Classifies into N agreed categories with confidence routing
+- Routes below-threshold items to a review queue
+
+## Evidence
+- Evaluation: N labeled cases (describe labeling and adjudication)
+- Category accuracy X% with the basis; refusal rate Y%
+- Latency: p50/p95 measured at the service boundary under load Z
+
+## What it does not do
+- No authentication; single-tenant; restart clears state
+- No production SLA; the regression set is not a holdout
+
+## Running it
+- Exact commands: install, test, run, evaluate
+- One failure demo command and its expected output
+
+## Decisions
+- Link to the decision record with alternatives and consequences
+```
+
+Reviewers read the "What it does not do" section first, because it is the credibility test: candidates who state boundaries precisely are believed everywhere else in the document. The [reference project's README](reference-project/README.md) and [dataset provenance](reference-project/evals/DATASET_PROVENANCE.md) are the working examples this skeleton abstracts.
+
 ## Related documents
 
 - [Reference project](reference-project/README.md) - runnable implementation and limits
