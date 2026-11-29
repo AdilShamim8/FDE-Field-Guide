@@ -11,7 +11,7 @@ Across our empirical dataset of 146 deduplicated 2026 FDE job postings, AI engin
 - **Foundation Model Architecture**: **43.0%** of postings.
 - **AI Agents & Tool-Use**: **42.0%** of postings.
 
-Furthermore, a landmark study by MIT NANDA (*The GenAI Divide: State of AI in Business 2025*, reported in *Fortune*, August 2025) revealed that **roughly 95% of enterprise Generative AI pilots delivered zero measurable P&L impact**. The root cause was that organizations evaluated their systems on qualitative "vibes" rather than defining "good" as a concrete, defensible number. This pillar establishes the engineering discipline required to deliver auditable, reliable, and high-ROI AI systems into enterprise customer estates.
+Furthermore, a landmark study by MIT NANDA (*The GenAI Divide: State of AI in Business 2025*, reported in *Fortune*, August 2025) reported that **roughly 95% of enterprise Generative AI pilots delivered zero measurable P&L impact** (publisher-reported figure relayed via Fortune, August 2025; this repository did not independently retrieve the study - see the retrieval note in the [reading list](../resources/02-reading.md)). The root cause was that organizations evaluated their systems on qualitative "vibes" rather than defining "good" as a concrete, defensible number. This pillar establishes the engineering discipline required to deliver auditable, reliable, and high-ROI AI systems into enterprise customer estates.
 
 ---
 
