@@ -1164,5 +1164,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-008",
+    "stage": "Coding & Practical Integration",
+    "question": "You inherit five thousand lines of integration code with no tests, no README, and the author has left. What is your first week?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Legacy triage discipline; characterization before refactoring; establishing a safety net that makes later change cheap",
+    "senior_response_playbook": "Week one is characterization, not improvement - the goal is to turn the code from a rumor into a system with a documented behavior contract. Day one, I run it: entry points, inputs, outputs, logs, and the one command that starts it, written down as I discover it, because the README I am missing starts as my own command log. Then the shape: I sketch the module map - what calls what, where state lives, which files the deploy actually touches - and mark the two or three files where behavior concentrates, which in integration code is usually the adapters. Then the risk: I list every external dependency and every silent failure path I can find by reading - the bare excepts, the unbounded retries, the places a dropped record would vanish - and that list becomes the defect backlog ranked by blast radius, not by ugliness. The end of the week produces the safety net: characterization tests on the main path - give it recorded real inputs, assert the outputs it produces today, even the wrong ones - plus a defect ledger wired into the run. No refactoring until the net exists, and nothing 'cleaned up' that a customer cannot feel. By Friday I can say what it does, what it breaks, and what I am not touching yet, which is what 'owning' inherited code actually means.",
+    "red_flag_response": "Starts rewriting the architecture in week one, refactors for elegance before tests exist, or declares the code hopeless and proposes a rewrite with no characterization.",
+    "scoring_rubric": {
+      "strong_hire": "Runs it, maps modules, ranks silent-failure paths by blast radius, and ships characterization tests on recorded inputs before any refactor.",
+      "hire": "Maps and documents sensibly but the week ends with no executable safety net.",
+      "no_hire": "Rewrites first, or ships changes to code whose current behavior is unverified."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-SYS-008",
+    "stage": "System Design & Architecture",
+    "question": "Design where secrets live across a fleet of ten customer deployments, each in a separate account or environment.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Fleet-wide secrets architecture; rotation and revocation per estate; the audit story that ties issuance to identity",
+    "senior_response_playbook": "The design principle first: each deployment's secrets live inside that customer's boundary, in their secret manager, because the moment one vendor-held bucket serves ten estates, a single compromise is a fleet compromise and the customer's auditors know it. So per estate: the secrets manager they already run - parameter store, key vault, whatever the account natively has - holding database credentials, API keys, and certificates, with access granted to the workload's identity and nothing else - instance role, workload identity, no shared users. My side holds configuration, not secrets: the deployment tooling carries a bootstrap token per estate, scoped to deploy and rotate only, revocable the day an engagement ends, and the revocation list is part of the offboarding runbook rather than a memory exercise. Rotation: per-estate schedule driven by their policy, automated through the workload identity, with the rotation event logged to their audit trail and a drill once a quarter - a rotation that has never run is a rotation that will fail on the incident night. The audit story ties it together: every issuance, access, and rotation is attributable to an identity in the customer's own logs, so 'who could read what, and when' is a query, not an archaeology project. The failure mode I design against explicitly: convenience - the pull toward a shared vendor-held store is real, and it is the one thing this architecture must keep saying no to.",
+    "red_flag_response": "Centralizes all customer secrets in one vendor-held store for convenience, shares credentials across deployments, or has no rotation drill or revocation runbook.",
+    "scoring_rubric": {
+      "strong_hire": "Secrets stay per-estate in the customer's manager, access bound to workload identity, per-estate rotation with drills, revocable bootstrap tokens, and an attributable audit trail.",
+      "hire": "Correct placement but rotation is documented rather than drilled, or bootstrap tokens lack a revocation runbook.",
+      "no_hire": "One shared store across estates, shared credentials, or no rotation story at all."
+    },
+    "primary_source": {
+      "author": "Dr. Sanjay Kumar PhD",
+      "title": "Top 25 Forward Deployed Engineer (FDE) Interview Questions and Answers",
+      "url": "https://skphd.medium.com/top-25-forward-deployed-engineer-fde-interview-questions-and-answers-ad9ac4a6ad7f",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-LLM-006",
+    "stage": "LLM & Applied AI Engineering",
+    "question": "Your assistant reads customer support emails and drafts replies. Design the prompt-injection defense for a system whose input is literally attacker-controlled.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Threat-modeling untrusted input in LLM pipelines; layered injection defenses with least-privilege tools; designing for assumption of compromise",
+    "senior_response_playbook": "The threat model first: every email is hostile text, and injection means the attacker's words run with my tools' privileges - so the defense is not making the model smarter, it is shrinking what instructions can do. Layer one is structural: the email is data, never instructions - the prompt template hard-codes the task and treats the email as quoted material inside a delimited block, and the model is told that instructions inside that block are content to analyze, which sets the default but cannot be the whole defense, since models follow well-crafted embedded instructions anyway. Layer two is privilege: the drafting assistant gets read access to the ticket, the customer record, and nothing else - no tools that write, no tools that fetch arbitrary URLs, no send capability, because the human reviewer is the send control. Layer three is detection: every draft is scanned for known injection signatures - roleplay framing, hidden instructions, urgent override language - and anomalies route to human review rather than the queue, with the detection rules versioned and the miss rate measured on an adversarial eval set that grows from every real attempt we catch. Layer four is the review design: the operator sees the source email beside the draft, so a draft that 'helpfully' requests account changes visibly contradicts its origin. And the meta rule: any successful injection that gets through becomes a permanent eval case - the defense is a process, not a wall.",
+    "red_flag_response": "Relies on the prompt alone to resist injection, gives the drafting assistant write tools 'for convenience', or trusts the model's judgment as the only control.",
+    "scoring_rubric": {
+      "strong_hire": "Treats input as data, least-privilege tools with human send control, signature scanning routed to review, adversarial eval set that grows from real attempts.",
+      "hire": "Structural and privilege layers present but detection and the growing eval set are missing.",
+      "no_hire": "Prompt-level instructions as the sole defense, or privileged tools on an untrusted-input path."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DEBUG-006",
+    "stage": "Live Debugging",
+    "question": "The customer says 'it's slow' and can say nothing else. Walk through your first hour.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Converting a vague complaint into a measurable one; instrumentation-first diagnosis; separating user-perceived latency from system latency",
+    "senior_response_playbook": "Step one is making 'slow' measurable without arguing about it: which action, since when, compared to what - the same workflow last month, a colleague's experience, or just an expectation. I ask for one concrete instance - the ticket id, the screen, roughly when - because one reproduced slowness is worth a hundred impressions. Then I look at what the system already knows: the latency metrics on the service boundary for that window, split by endpoint and percentile, because 'slow' usually means p99 grew while the median stood still - a few requests waiting on something specific. If the boundary shows nothing, the journey does: I time the path the user actually experiences, which includes their network, the app frontend, and the vendor's browser - and I compare a local run to their run, because a five-second gap that appears only from their office is a network or proxy story, not a compute story. Hypotheses by frequency at this point: a queue backing up behind a slow external call, connection pool starvation at peak, a missing index that only bites on their data volume, or an antivirus middlebox on their side. I keep a ranked list, and each measurement eliminates one entry. The hour ends with either the bottleneck named with numbers, or a reproduction I can measure in a controlled environment - never with 'we looked into it and it seems fine', which is the answer that guarantees round two.",
+    "red_flag_response": "Asks the customer to define 'slow' before doing anything, runs performance tuning on guesses, or reports back that the system looks fine from the vendor side.",
+    "scoring_rubric": {
+      "strong_hire": "Gets one concrete instance, reads boundary percentiles first, times the user-visible path including their network, and ends with a named bottleneck or a measurable reproduction.",
+      "hire": "Measures the right things but ends the hour without a named bottleneck or reproduction.",
+      "no_hire": "Tuning by intuition, or dismissing the complaint because vendor-side metrics look fine."
+    },
+    "primary_source": {
+      "author": "Startup.jobs",
+      "title": "Forward Deployed Engineer Interview Questions",
+      "url": "https://startup.jobs/interview-questions/forward-deployed-engineer",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
