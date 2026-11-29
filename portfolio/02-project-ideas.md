@@ -27,13 +27,13 @@ To eliminate synthetic shortcuts, every brief includes recommended **verified pu
 ### 1. Support-Ticket Triage for Mid-Size SaaS (Reference Implementation)
 
 > [!NOTE]
-> **Complete Reference Project Available**: We have fully implemented this brief in [`portfolio/reference-project/`](reference-project/) with FastAPI, hybrid BM25 + dense search, golden evaluation harnesses, and an operations runbook.
+> **Reference Implementation Available**: [`portfolio/reference-project/`](reference-project/) implements a bounded version of this brief with FastAPI, deterministic feature-hash retrieval, a regression harness on legacy fixtures, and an operations runbook; it is a teaching reference, not a production deployment.
 
 - **The Customer Brief**: *"Our support queue is a firehose and everything lands in one unprioritized pile. We need incoming tickets classified automatically, urgent SLA-breach tickets escalated instantly, and draft answers prepared from our compliance and SLA handbooks."*
 - **The Ambiguity**: Nobody has defined the severity taxonomy or routing classes; nobody has stated what happens when model confidence is low ($<0.85$); nobody has designed the operator feedback loop.
 - **Empirical Dataset**:
   - [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/) (U.S. Federal Government agency)
-  - [Hugging Face Bitext Customer Support Dataset](https://huggingface.co/datasets/bitext/customer-support-llm-dataset) (26,872 multi-channel enterprise tickets)
+  - [Hugging Face Bitext Customer Support Dataset](https://huggingface.co/datasets/bitext/customer-support-llm-dataset) (publisher describes it as hybrid synthetic; excluded from the reference project's real-world evidence)
   - Cloud Service Level Agreements (AWS, Stripe, Datadog)
   - Complete catalog documented in [`reference-project/evals/DATASET_PROVENANCE.md`](reference-project/evals/DATASET_PROVENANCE.md).
 - **Skills Demonstrated**: Pydantic schema validation, hybrid retrieval, confidence gating, human-in-the-loop exception queues, automated golden evals.
