@@ -142,6 +142,16 @@ The candidate was wrong in the submission and right in the review, which is a st
 
 What this transcript demonstrates: decisions defended with sources, own defects conceded instantly with the fix and its missing verification named, and no ritual disagreement. Where candidates lose this round: defending every choice as optimal, or conceding without understanding - both read as unreliable under pressure.
 
+## Running the transcripts with a peer
+
+The transcripts convert from reading to rehearsal with one peer and three rules:
+
+- The peer reads only the interviewer lines and holds the persona for the whole exchange - breaking character to debate mid-drill destroys the measurement, so debriefs happen only after the round ends.
+- The peer scores evidence, not impressions, using the [mock loop scorecard template](templates/mock-loop-scorecard-template.md); adjectives are banned, quotes are required.
+- The debrief runs in one direction - the candidate hears the two weakest exchanges quoted verbatim, plus the one fix, and then the round is over; replaying the whole recording in the room is how peers stop volunteering.
+
+A peer who will play hostile personas for twenty minutes is worth more than a question list; the [behavioral chapter's](05-behavioral.md) reverse-interviewing questions are how candidates find them in the first place.
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
