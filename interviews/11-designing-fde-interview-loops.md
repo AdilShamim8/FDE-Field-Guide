@@ -20,6 +20,28 @@ We recommend five principles, each traceable to a failure it prevents:
 - Use the same scenarios you actually deploy into - scenario rounds built from your real engagement patterns (audit pressure, ops handover refusal, scope creep before a steering committee) measure transfer directly. Invented logic puzzles measure nothing but novelty tolerance.
 - Write the rubric before the first candidate - scoring criteria invented during a debrief are post-hoc justifications. The practice rubrics in this collection ([customer scenarios](04-customer-scenarios.md), [take-homes](06-take-homes.md)) are starting points to adapt, not standards to certify.
 
+## Designing each round
+
+Four rounds cover the standard loop. Each entry gives the round's job, a timebox that works, probes that produce signal, and probes that produce noise.
+
+- Coding round (45-60 minutes, shared editor) - job: score defensive engineering depth and narration quality. Strong probes: parse a malformed export and report defect counts; add a retry with backoff to a client; extend a small service with a validation boundary. Noise to avoid: algorithmic puzzles with a single memorized answer, take-home-scale problems compressed into a live hour, and any problem whose difficulty is trivia (library call signatures, editor speed). Score what the [coding chapter](02-coding-and-technical.md) scores: constraint narration before typing, happy path then hardening, executed tests, and an honest account of remaining production debt.
+- System design round (45-60 minutes, whiteboard or doc) - job: score deployment realism and trade-off articulation. Strong prompts are constrained: a two-person ops team, a zero-egress requirement, an audit deadline, a legacy system of record. The [design chapter](03-system-design.md) provides the candidate-side cadence; the interviewer's job is to score constraint discovery before architecture and to push one layer deep (permission inheritance, rollback story, capacity arithmetic) rather than breadth-first box-drawing. Scale theater is a no-hire signal, and so is a candidate who never asks who operates the system.
+- Customer scenario round (45-60 minutes, role-play) - job: score composure, discovery instinct, and boundary discipline under a hostile persona. Use one scenario with escalating pressure rather than three shallow ones, and hold the persona: interruption, deadline pressure, a request to bypass a control. Score against the six dimensions in [customer scenarios](04-customer-scenarios.md); the strongest single signal is a candidate who becomes more structured as pressure rises. Noise to avoid: personal-stress theater that measures resilience to rudeness rather than to stakeholder pressure, and scenarios requiring knowledge of the interviewer's own product stack.
+- Behavioral round (45-60 minutes, one or two interviewers) - job: score ownership, agency, and honest uncertainty. Pick one story and drill multi-turn follow-ups until you can see what the candidate personally decided - the [behavioral chapter](05-behavioral.md) describes the probes. Watch the prevention beat: engineers who end stories with the permanent change they made are demonstrating the habit that keeps customer systems healthy after handover.
+
+## Calibration and the debrief
+
+Independent scoring before discussion is the whole defense against anchoring. Scorecards are filled per round, privately, before any debrief conversation, and each scorecard entry cites observed evidence (what the candidate said or did) rather than adjectives. "Struggled" is not evidence; "agreed to the go-live date twice before recalling the security review" is.
+
+Run the debrief as evidence review, not advocacy:
+
+1. Each interviewer reads their scores and evidence, in round order, uninterrupted.
+2. Discrepancies between rounds on the same axis are investigated first - if the coding round and the take-home disagree on engineering depth, one measurement is wrong, and finding which one is more important than averaging them.
+3. The decision rule applies last: floor check on every axis, then strong hire / hire / no hire. The band structure in [take-homes](06-take-homes.md) is a workable model for converting round evidence into an outcome.
+4. Record the decision and its evidence the same day. Memory of an interview decays fast, and the record is what a future calibration session compares against.
+
+Calibrate the loop itself on a cadence: review the last cohort of decisions, look for rounds that never changed an outcome (candidates passed or failed them predictably from other rounds), and either fix those rounds or remove them. A round that adds no decision value costs candidates time and the company signal.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - the candidate-side view of the standard loop and its stages
