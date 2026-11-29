@@ -15,6 +15,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 9. [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - first-call filters, response shapes, and logistics
 10. [Selection signals and scorecards](10-selection-signals-and-rubrics.md) - how loops convert round performance into decisions, and a self-assessment
 11. [Designing FDE loops](11-designing-fde-interview-loops.md) - interviewer-side round design, calibration, and debrief protocol
+12. [Mock interview transcripts](12-mock-interview-transcripts.md) - an authored full loop with annotated exchanges and a debrief
 
 ## Dataset and checks
 
