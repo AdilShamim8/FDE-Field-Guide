@@ -85,6 +85,25 @@ Following the data-first methodology of [alexeygrigorev/ai-engineering-field-gui
 
 ---
 
+### 8. Screening and Loop Navigation
+
+- **Your first call with a customer sponsor is tomorrow. What do you prepare, and what do you deliberately not promise?** - *signal: preparation discipline; process commitments only; no premature scoping* `[Source: Nehal Vyas]`
+- **The engagement has drifted twenty percent beyond the agreed scope. When do you raise it, and with what artifact?** - *signal: change discipline; a quantified change memo with two options and a decision request* `[Source: Om Bharatiya]`
+- **An engagement ends in six weeks. What does your handover plan contain, and when do you start executing it?** - *signal: handover-first planning; drills, owners, and a departure gate* `[Source: Om Bharatiya]`
+- **A stakeholder says nothing during your walkthrough, then raises one objection at the end. What is your next move?** - *signal: surfacing silent objections; question-first response; one-on-one follow-up* `[Source: Nehal Vyas]`
+- **The sponsor asks for the same scope addition a third time, friendlier each time. What is your third answer?** - *signal: boundary consistency under friendly repetition; converting the ask into a written decision* `[Source: Nehal Vyas]`
+- **A pipeline works from your laptop and fails from the customer's network. Walk through your first thirty minutes.** - *signal: environment triage order; DNS, TLS, proxy, payload before code* `[Source: Startup.jobs]`
+- **The customer asks for proof the rollback path works before approving go-live. What do you run, and what counts as proof?** - *signal: drills in the customer environment; operator-led second run as evidence* `[Source: Startup.jobs]`
+- **The customer's evaluation set is twenty hand-labeled examples. Do you say that proves the system is deployable?** - *signal: small-sample honesty; regression check versus quality claim; growing labels from assisted-phase reviews* `[Source: Alexey Grigorev]`
+- **Where do you look first for security defects in a two-hundred-line integration snippet?** - *signal: data-flow triage; secrets, logged PII, and error-path leaks before style* `[Source: Dr. Sanjay Kumar PhD]`
+- **Their ops team is two generalists who refuse Kubernetes. Redesign the deployment for them.** - *signal: operator-fit architecture; boring technology; rollback tested by drill* `[Source: Om Bharatiya]`
+- **Add a French-language lane to an English-evaluated extraction pipeline before sign-off. What are the risks?** - *signal: evaluation coverage as the iceberg; separate flagged lane with human routing* `[Source: Dr. Sundeep Teki]`
+- **Tell me about a number you quoted that got challenged. How did you defend or correct it?** - *signal: measurement honesty; basis first, correction second, defense never* `[Source: Dr. Sundeep Teki]`
+- **Describe a permanent change you made after an incident, and who owns that change now.** - *signal: the prevention beat with transferred ownership and post-departure verification* `[Source: Alexey Grigorev]`
+- **Why deployed rather than platform - and why not stay on your current track?** - *signal: tested preference grounded in a specific boundary problem with costs named* `[Source: Dr. Sundeep Teki]`
+
+---
+
 ## Deep Response Playbooks for High-Signal Probes
 
 The ten questions below are practice probes. Each has a suggested signal, an authored response, a contrasting response, and a proposed rubric. Predictive validity and employer adoption have not been measured.
