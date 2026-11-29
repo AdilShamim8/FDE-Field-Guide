@@ -23,6 +23,16 @@ Send one per interviewer, the same day, short - three sentences. A note adds sig
 
 What to avoid: restating your qualifications, asking for a status update, multiple paragraphs, and any note sent later than the next morning. Notes are read as a writing sample and a reliability sample at once - the field version of this skill is the [status update](../skills/03-communication-and-storytelling.md), and interviewers know it.
 
+## The waiting period
+
+Recruiters state timelines that slip, and candidates interpret silence as signal. Hold the cadence to three rules:
+
+- Ask for the timeline at the end of the loop, in the debrief notes, and treat the stated date as the first legitimate follow-up moment - not before.
+- Follow up once after the stated date passes, with one short message that includes a reason - a competing deadline, a planned travel decision, a start-date constraint. Reasons convert a chase into an update; the [compensation chapter](../job-market/02-compensation.md) covers how competing processes are communicated honestly at this stage.
+- After two follow-ups with no substantive reply, allocate your attention elsewhere by default; a process that has gone quiet for weeks is usually blocked on something that has nothing to do with your performance, and no amount of polling changes it.
+
+While waiting, do preparation that survives any outcome: run one drill from the practice bank each week, keep the story inventory warm, and log any new process in the same notebook as the debriefs so that patterns across loops become visible. Interviewing is a measurement process with noise; the notebook is how you separate your signal from the noise over more than one loop.
+
 ## Related documents
 
 - [Preparation schedule](13-interview-prep-schedule.md) - the day-of playbook that ends in the same-day debrief
