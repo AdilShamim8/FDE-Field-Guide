@@ -29,6 +29,18 @@ Use the [reference project's commands](../portfolio/reference-project/README.md)
 
 For a real customer pilot, present an independently labeled holdout, review workload, latency measured at the service boundary, total cost per accepted outcome, and a tested recovery plan. These artifacts remain required work; the local reference cannot stand in for them.
 
+## The live demo framework
+
+A demo is a decision instrument, not a performance. The framework below restores the five-act structure the previous version of this chapter described, rewritten around what the local reference can actually prove; it replaces the withdrawn version whose guarantees exceeded any demo's evidence.
+
+- Act one, the quantified context - thirty seconds stating the operator problem in their numbers, sourced from discovery: ticket volume, review time, error cost. No numbers, no demo; unquantified context invites the audience to supply their own.
+- Act two, ground-truth ingestion - two minutes running the pipeline on real or clearly labeled sample data, live, from the command the customer would run. Pre-loaded results are a slide, not a demo.
+- Act three, the failure maneuver - three minutes breaking it on purpose: a malformed record, a duplicate submission, a denied role. Show the defect ledger and the refusal behavior. This act is the credibility core; audiences trust systems they have watched fail safely.
+- Act four, the scorecard - two minutes running the evaluation harness and showing its evidence-status field next to its score, per [presenting projects](../portfolio/03-presenting-projects.md). A score presented without its boundary is a claim the audience will discount.
+- Act five, the explicit ask - one minute naming the decision you want: proceed to a pilot, grant data access, schedule the security review. Demos that end without an ask end without a decision.
+
+Rehearsal discipline: run the full five acts against the reference project's commands before any audience, and time each act. If act three cannot be made to fail on demand, the demo is not ready, because the first question after any demo is "what happens when it breaks".
+
 ## Related documents
 
 - [Specification exercise](../customer/02-requirements-to-spec.md) - acceptance inputs and current contracts
