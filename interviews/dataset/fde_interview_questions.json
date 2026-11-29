@@ -1064,5 +1064,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DEBUG-005",
+    "stage": "Live Debugging",
+    "question": "The same canary check has triggered rollback twice this week. The rollback works fine. What is actually wrong, and what do you do about it?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Recognizing flapping as a threshold and workload problem rather than a code problem; tuning rollback triggers with data; distinguishing healthy sensitivity from noise",
+    "senior_response_playbook": "A rollback that works is the system doing its job; a rollback that fires twice a week on the same check is a mis-calibrated alarm, and treating it as routine is how teams learn to ignore it - which is the real outage waiting. First I characterize the two incidents: same metric, same direction, and crucially, what the canary population was doing at that moment - a batch job, a low-traffic night, a Monday spike. Most flapping checks are threshold problems: a fixed absolute threshold that a normal traffic trough dips below, or a latency check measured against a baseline the workload routinely violates at that hour. Then I decide with data: plot the metric for the last thirty days with the trigger threshold overlaid; if ordinary traffic crosses it, the check is wrong, and I retune it - as a deviation-from-baseline check, or gated by minimum sample size, or quiet during the known batch window, with each quieting documented as an exception with an owner. If the data shows the threshold is fine and the dips are real regressions, then the code is the problem and the rollback is telling the truth twice. The meta-answer is the one I lead with: a flapping rollback is a paging-policy incident about the alarm, and I fix alarms the week they start flapping.",
+    "red_flag_response": "Celebrates the rollback working and moves on, silences the check indefinitely, or widens the threshold blindly without plotting the metric history.",
+    "scoring_rubric": {
+      "strong_hire": "Names it a mis-calibrated alarm, plots thirty days of the metric against the threshold, retunes with deviation-based or sample-gated triggers, and documents any quiet window as an owned exception.",
+      "hire": "Investigates the threshold with data but leaves flapping risk or undocumented silencing in place.",
+      "no_hire": "Treats repeated rollbacks as the system being safe, or disables the check without analysis."
+    },
+    "primary_source": {
+      "author": "Startup.jobs",
+      "title": "Forward Deployed Engineer Interview Questions",
+      "url": "https://startup.jobs/interview-questions/forward-deployed-engineer",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-CUST-006",
+    "stage": "Customer Simulation & Role-play",
+    "question": "A senior customer stakeholder asks you to sign a compliance attestation you have not actually verified, because 'the audit is Monday and we all know the controls work.' Respond.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Ethical boundary holding under authority pressure; refusing the false attestation while solving the real deadline; escalating with options rather than confrontation",
+    "senior_response_playbook": "The attestation is a no, and the deadline is solvable, and I do both in the same breath so the no lands as protection rather than obstruction. First the boundary, said plainly: I cannot sign for controls I have not verified, because that signature is the one artifact in this engagement whose entire value is that it means what it says - and if it ever does not, it converts a Monday problem into a career problem for both of us. Then I move to the deadline immediately, because standing on principle while the audit burns is just a slower way of failing them: here is what can be verified before Monday - the rollback drill log, the access review output, the defect-ledger rate - which I can run and document in the time we have; here is what cannot be verified this week, honestly listed; and here is the draft attestation language that says exactly that, scope-limited to what we verified, which auditors accept far more often than people fear. If the pressure continues, I escalate the same way I resolve anything: with my account lead and the customer's own compliance officer as allies, and options in hand, not a confrontation. I do not sign the broad version, I do not soften the language to near-assertion, and I do not go quiet about it afterward either.",
+    "red_flag_response": "Signs with a mental asterisk, signs because refusal feels career-limiting, or refuses so rigidly that the deadline problem is never addressed and the relationship sours.",
+    "scoring_rubric": {
+      "strong_hire": "Refuses the unverified attestation with a stated reason, immediately offers scope-limited verification before the deadline, drafts honest language, and escalates with allies and options if pressure persists.",
+      "hire": "Holds the boundary and offers help but leaves the deadline to the customer, or hesitates long enough that pressure escalates.",
+      "no_hire": "Signs the attestation, or treats the ask as the customer's problem and disengages."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-BEH-005",
+    "stage": "Behavioral & Ownership",
+    "question": "Tell me about a time you disagreed with your own team's direction on a customer engagement. What did you do, and how did it end?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Constructive internal dissent; separating technical disagreement from execution alignment; escalating through evidence rather than authority",
+    "senior_response_playbook": "The story I would tell: my team planned to meet a customer's reporting requirement by extending the shared reporting module, and I believed the right call was a scoped export at the customer boundary - the module was on other customers' critical paths and the extension risked their latency. I disagreed the way I would want to be disagreed with: I wrote one page - the two options, the risk to the other customers with their current p95 numbers, the delivery dates for each - and asked for thirty minutes at planning, not a corridor campaign. The team chose the export, which was the point: the decision changed because the evidence did, not because I won a volume contest. The ending matters: the export shipped on time, and I volunteered to own the integration debt it created so the cheaper-for-us option did not quietly dump cost on the next engineer. What I took from it, and what I would say if asked: disagreement without a written alternative is just noise, and disagreement that survives the decision becoming a team decision is insubordination - the time to argue was planning, and the time to build was after.",
+    "red_flag_response": "Cannot produce a real disagreement, tells a story where the team was simply wrong and the candidate was right, or admits to relitigating the decision after it was made.",
+    "scoring_rubric": {
+      "strong_hire": "Dissent through a written one-page trade-off at the right forum, accepts the outcome, and owns the consequences of the chosen path.",
+      "hire": "Disagrees constructively but the story ends at the decision with no follow-through on consequences.",
+      "no_hire": "No real example, corridor politics, or continued resistance after the decision."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-010",
+    "stage": "Discovery & Decomposition",
+    "question": "Estimate the cost of the first ninety days of an engagement. What are the line items, and which one always surprises people?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Engagement economics fluency; enumeration of real cost categories; knowing where estimates fail and pricing that in",
+    "senior_response_playbook": "I price six lines, and the surprise is never the engineering hours. One: engineering time - the build itself, which is the line everyone estimates. Two: discovery and data access - security reviews, DPAs, and the calendar time of other people's approvals, which is the line that actually sets the start date and is almost free to fix early, expensive to discover late. Three: evaluation cost - labeling, adjudication, and the golden set, which teams budget at zero and pay twice. Four: integration surface - their middleware, their test environments, their sandbox refresh cycles, each with an owner whose calendar is a cost. Five: operator time - the hours their people spend on drills, reviews, and handover training; it is their payroll, but an engagement that spends it carelessly spends its own goodwill. Six: the hypercare and on-call overlap - two weeks of post-launch attention that has to be scheduled before it is needed. The surprise for most people is line two: calendar time on approvals is the cost that does not compress when you add engineers, so I front-load it - access requests filed in week one - and I state that in every estimate: the number is not a promise, it is a priced plan, and the binding constraint is usually somebody else's meeting.",
+    "red_flag_response": "Quotes only engineering hours, gives a single number with no line items, or treats access and evaluation as someone else's problem.",
+    "scoring_rubric": {
+      "strong_hire": "Enumerates all six lines, names approval calendar time as the incompressible surprise, and front-loads access work in week one.",
+      "hire": "Covers engineering, data access, and evaluation but misses operator time or hypercare.",
+      "no_hire": "A number without categories, or surprise expressed as blame when the estimate slips."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
