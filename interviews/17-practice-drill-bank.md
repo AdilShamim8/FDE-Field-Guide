@@ -36,6 +36,24 @@ Run these with a peer if available and a recording if not. The persona must stay
 - The silent stakeholder, fifteen minutes - persona: an ops lead who says almost nothing beyond "we will see" while you walk through a handover plan. Standard: at least four distinct questions asked before any plan is asserted, and the drill ends with the stakeholder's single real objection surfaced. Silence is the most common real-world stakeholder behavior and the least practiced one.
 - The number under fire, ten minutes - persona: an executive who challenges a figure you quoted twice, with "are you sure?" and then "that seems low." Standard: the figure's basis is restated calmly both times, with its measurement boundary; the number does not grow under pressure. This drills the honest-uncertainty floor from [selection signals](10-selection-signals-and-rubrics.md).
 
+## Behavioral drills
+
+- Follow-up chain, ten minutes per story - prompt: take one story from your inventory and answer, aloud, the chain: what did you personally decide, how was that number measured, what happened after handover, and what would you do differently. Standard: every link has an answer, and at least one answer is "I do not know, here is how I would find out." A story that survives the chain is interview-ready; one that does not is still a draft. The chain structure comes from [behavioral rounds](05-behavioral.md).
+- The we-audit, five minutes - prompt: retell a team win using "I" exactly where you personally acted and "we" everywhere else, recorded. Standard: listening back, every "I" is a decision or an artifact, not an emotion. The I/we calibration is scored in every behavioral round and is the cheapest habit to drill.
+- Sixty-second why, five minutes - prompt: answer "why forward deployed engineering" in sixty seconds, from a specific incident in your own experience, then answer the follow-up "why not stay in your current track" in thirty. Standard: no generic passion language; the second answer names what the current track lacks that this one has.
+
+## A weekly rotation
+
+For candidates maintaining readiness rather than preparing for a scheduled loop, one rotation per week keeps every signal warm in under three hours:
+
+- One coding drill (rotating through the four), twenty minutes.
+- One design drill, forty-five minutes.
+- One scenario drill, twenty minutes.
+- One behavioral drill on a rotating story, ten minutes.
+- Five minutes logging scores and one fix.
+
+The rotation's purpose is maintenance, not improvement - improvement comes from the mock loop and the fixes it produces. Treat the rotation like a [regression suite](../portfolio/reference-project/evals/run_evals.py): it exists to catch decay, and its log is the evidence you show yourself that readiness is real rather than remembered.
+
 ## Related documents
 
 - [Coding and technical rounds](02-coding-and-technical.md) - the round the coding drills rehearse
