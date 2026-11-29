@@ -1,6 +1,6 @@
 # FDE Project Selection Masterclass: Five Enterprise Archetypes and Reviewer Rubrics
 
-This guide provides an authoritative, practitioner-grounded framework for selecting, architecting, and packaging portfolio projects that pass senior Forward Deployed Engineer hiring loops at frontier AI labs and enterprise software firms. It incorporates the framework from the FDE Academy Masterclass, analyzes the five core enterprise project archetypes, details verified public empirical datasets, provides a candidate background sequencing roadmap, and establishes the exact **five-pillar code review rubric** senior hiring managers use during portfolio walkthrough rounds.
+This guide provides an authoritative, practitioner-grounded framework for selecting, architecting, and packaging portfolio projects that pass senior Forward Deployed Engineer hiring loops at frontier AI labs and enterprise software firms. It incorporates the framework from the FDE Academy Masterclass, analyzes the five core enterprise project archetypes, details bounded evaluation material with declared provenance, provides a candidate background sequencing roadmap, and establishes the exact **five-pillar code review rubric** senior hiring managers use during portfolio walkthrough rounds.
 
 ---
 
@@ -129,7 +129,7 @@ When hiring managers conduct a 45-minute portfolio walkthrough, they grade the r
 | :--- | :---: | :--- | :--- |
 | **1. Architecture & Perimeter Discipline** | 25% | Clear separation of API, pipeline, validation, and storage; document ACL filtering; zero hardcoded credentials; pinned dependencies. | Flat monolithic script; hardcoded API keys; global unrestricted data access; no typed schemas. |
 | **2. Boundary Defense & Defect Isolation** | 25% | Defensive parsing on dirty encodings/currencies; exponential backoff with full jitter; dead-letter defect accounting reports. | Pipeline crashes on malformed inputs; silent data drops with no audit trail; infinite retry loops. |
-| **3. Empirical Evaluation Rigor** | 20% | Runnable evaluation script (`run_evals.py`); 25-case golden dataset from verified public data; reported precision/recall/latency. | Zero automated tests; evaluation claimed via 5 subjective chat screenshots; synthetic test data. |
+| **3. Empirical Evaluation Rigor** | 20% | Runnable evaluation script (`run_evals.py`); 25-case regression set with declared, unverified provenance; reported precision/recall/latency. | Zero automated tests; evaluation claimed via 5 subjective chat screenshots; synthetic test data. |
 | **4. Governance, ADRs & Handover Docs** | 20% | Architecture Decision Record (ADR) justifying trade-offs; operations runbook with alarm thresholds; Executive Handover Memo. | Empty README; no documentation of assumptions or trade-offs; commands fail on fresh clone. |
 | **5. Production Readiness & Observability** | 10% | Reproducible `Dockerfile` and `docker-compose.yml`; structured JSON logging with trace IDs; health check endpoints. | Localhost-only dependencies; Jupyter notebook submission; zero logging or telemetry. |
 
