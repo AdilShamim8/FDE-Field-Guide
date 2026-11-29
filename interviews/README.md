@@ -19,6 +19,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 13. [Preparation schedule](13-interview-prep-schedule.md) - a four-week day-by-day plan with a day-of playbook
 14. [Company and role research](14-company-and-role-research.md) - reading postings, employer research passes, and red flags
 15. [Offer evaluation](15-offer-evaluation.md) - offer anatomy, verification questions, and negotiation practice
+16. [Follow-up and rejection analysis](16-followup-and-rejection-analysis.md) - same-day debriefs, follow-up cadence, and the rejection worksheet
 
 ## Dataset and checks
 
