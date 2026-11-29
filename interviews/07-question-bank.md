@@ -407,6 +407,25 @@ Points at the runbook or deployment tooling as proof, runs the drill only in a p
 
 ---
 
+### 13. "Your assistant reads customer emails and drafts replies. Design the prompt-injection defense."
+*Preparation reference: [Dr. Sundeep Teki (interview guide)](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026); dataset record `FDE-LLM-006`*
+
+#### The signal
+Evaluates whether the candidate threat-models untrusted input as attacker-controlled, defends by shrinking privilege rather than hardening prompts alone, and treats the defense as a process that grows from real attempts.
+
+#### Senior FDE response
+Summarized from the dataset playbook: the model cannot be the firewall, so the defense layers around it. Structurally, the email is data, never instructions - a hard-coded task with the email quoted in a delimited block, which sets the default without being the whole defense, since models follow well-crafted embedded instructions anyway. By privilege, the drafting assistant gets read access to ticket and customer record and nothing else - no write tools, no arbitrary fetch, no send capability, because the human reviewer is the send control. By detection, drafts are scanned for injection signatures (roleplay framing, hidden instructions, override language) and anomalies route to human review, with rules versioned and the miss rate measured on an adversarial eval set. By review design, the operator sees the source email beside the draft, so a draft requesting account changes visibly contradicts its origin. Every successful attempt that slips through becomes a permanent eval case.
+
+#### Red flag response
+Relies on the prompt alone, grants write tools for convenience, or trusts model judgment as the only control.
+
+#### Scoring rubric
+- Strong hire: data-not-instructions structure, least-privilege tools with human send control, signature detection routed to review, and a growing adversarial eval set.
+- Hire: structure and privilege layers present; detection and the growing eval set missing.
+- No hire: prompt-level instructions as sole defense, or privileged tools on the untrusted path.
+
+---
+
 ## How to Use This Bank
 
 - **Practice out loud**: Answers that remain in your head have never survived an adversarial room. Rehearse responses verbally into a recorder or with a technical peer.
