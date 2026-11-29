@@ -19,7 +19,7 @@ Reviewed 2026-10-09. The [audit](../AUDIT.md) distinguishes corrected local defe
 
 ## Expansion opportunities
 
-International deployment and residency, engagement pricing and margin measurement, scope negotiation, and domain-specific operational playbooks remain useful topics. Staffing and hiring now have authored interviewer-side material in [designing FDE loops](../interviews/11-designing-fde-interview-loops.md); treat it as a practice framework rather than a verified employer process. Prefer documented cases and measured trade-offs over invented customer stories.
+International deployment and residency, engagement pricing and margin measurement, scope negotiation, and domain-specific operational playbooks remain useful topics. Staffing and hiring now have authored interviewer-side material in [designing FDE loops](../interviews/11-designing-fde-interview-loops.md), extended by an interviewer probe bank in that chapter and the mock loop scorecard template; treat them as practice frameworks rather than verified employer processes. Prefer documented cases and measured trade-offs over invented customer stories.
 
 ## Related documents
 
