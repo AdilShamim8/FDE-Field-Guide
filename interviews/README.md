@@ -25,7 +25,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 
 ## Dataset and checks
 
-The [question dataset](dataset/fde_interview_questions.json) contains 17 curated practice records. Its historical `tested_at` lists are unverified company attributions, and `verified_date` is a legacy declaration, not an event record. Read the [dataset status](dataset/README.md) before reusing it as research.
+The [question dataset](dataset/fde_interview_questions.json) contains 33 curated practice records. Its historical `tested_at` lists are unverified company attributions, and `verified_date` is a legacy declaration, not an event record. The sixteen records added on 2026-11-29 carry no company attribution in `tested_at` and are marked as authored practice. Read the [dataset status](dataset/README.md) before reusing it as research.
 
 From the repository root, with the reference dependencies installed:
 
