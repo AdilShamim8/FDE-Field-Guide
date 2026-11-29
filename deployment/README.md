@@ -72,6 +72,13 @@ flowchart TD
   - *Domain 6: Operations & Handover* (Independent runbook rehearsal by customer SRE, live kill-switch rehearsal, signed SLA contracts, 14-day hypercare schedule).
 - **Governance & Verification Tooling**: Formal RACI sign-off matrix, 30-day Risk Waiver template, and runnable Python [`ProductionReadinessAuditor`](03-production-readiness-checklist.md#5-automated-production-readiness-auditor-python).
 
+### 4. [Disaster Recovery and Restore Drills](04-disaster-recovery-and-restore-drills.md)
+*Recovery objectives, backup design, operator-led restore drills, and the hypercare protocol.*
+- **RPO and RTO as agreed inputs**: both numbers dated and named, not discovered during an incident.
+- **The replaceable / recoverable / neither split**: backups carry metadata sufficient to rebuild a working system, stored beyond a regional failure.
+- **The quarterly drill**: operator-led, timed against the RTO, producing a log, runbook diffs, and a readiness-review result.
+- **Hypercare with exit criteria**: five watched metrics, warm kill-switch, and a formal pager handover.
+
 ---
 
 ## 3. Situational Enterprise Cutover Navigation Matrix
