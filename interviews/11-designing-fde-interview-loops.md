@@ -55,6 +55,19 @@ These rules keep the loop measuring the job. Several are also legal hygiene in m
 
 One structural rule closes the loop back to staffing: the interviewer who designs a round should also sit in it occasionally. Designing the customer scenario round from the [scenario bank](04-customer-scenarios.md) and then never running it is how scenario rounds drift into theater; running your own rounds is how the bank stays honest.
 
+## A probe bank for interviewers
+
+Follow-up probes do the real scoring in every round; the base prompt only opens the door. This bank pairs each signal from [selection signals](10-selection-signals-and-rubrics.md) with the probes that surface it and the answer that should end the probing:
+
+- Agency under ambiguity - "what did you assume, and what did you do when the assumption broke?" A hire answer names the assumption out loud at the time; a no-hire answer describes waiting for clarification.
+- Ownership at the boundary - "whose code was failing, and what did you change permanently?" The probe ends when a system-level change with an owner appears; it never ends at "I fixed it that night".
+- Defensive engineering depth - "what happens on malformed input?" then, whatever they say, "show me". The second probe is the round; a narrated ledger with bounded categories is the hire answer.
+- Deployment realism - "who operates this at 3am, and what do they need to know?" The hire answer describes a person, a runbook section, and a drill.
+- Composure - interrupt a mid-flow answer with a contradictory fact and watch the first sentence. The hire answer incorporates the fact; the no-hire answer defends against it.
+- Honest uncertainty - ask for a number nobody has: "what is your error budget on this?" The hire answer is an estimate, labeled, with a basis; the no-hire answer is confidence.
+
+The bank's operating rule: probes are improvised, base prompts are not, and every probe should be one that produces evidence you would show the candidate. Writing the probe down before the debrief is what makes the scorecard defensible.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - the candidate-side view of the standard loop and its stages
