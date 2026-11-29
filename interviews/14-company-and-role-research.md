@@ -53,6 +53,19 @@ Any one of these deserves a direct question before you invest weeks in a loop; s
 - [ ] I know which verticals the customers are in and what that implies for compliance work
 - [ ] I have checked any market claim I care about against a dated source with stated coverage
 
+## Posting vocabulary decoder
+
+The same words carry different weights in different postings; the decoder lists the phrases worth translating before you calibrate to one:
+
+- "Up to N% travel" and "significant travel" - the first is a ceiling, the second is an unpriced variable; only a human answer about the actual pattern converts either into information.
+- "Fast-paced environment" - read as: understaffed relative to scope, and sometimes as: the team ships weekly and learns loudly. The interview question that distinguishes them: "what did the team learn the hard way last quarter?"
+- "Wear many hats" - for an FDE posting this is the role described honestly; for a non-FDE posting it is usually a scope warning. The [role comparison](../role/03-fde-vs-other-roles.md) separates the two job families.
+- "Customer-obsessed" versus "customer-facing" - the first is a value statement, the second is a structural fact about where you sit; only the second predicts what your calendar looks like.
+- "Rockstar / ninja / 10x" - a culture signal more than a requirements signal; cross-check against the team's actual seniority in the interview.
+- "Clearance required" or "eligibility" - hard filters with timelines; treat them as recruiter questions, never resume gambles.
+
+The decoder's rule: every phrase you cannot convert into a question is a phrase you are guessing about, and the research pass exists to end guessing before the screen does it for you.
+
 ## Related documents
 
 - [Getting hired](../job-market/03-getting-hired.md) - title disambiguation and positioning by background
