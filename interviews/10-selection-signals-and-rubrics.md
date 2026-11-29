@@ -61,6 +61,18 @@ Between rounds and after decisions, signals reach candidates in diluted form, an
 - Feedback you are given - specific feedback ("we wanted more depth on rollout planning") is reliable and rare; generic feedback ("we went with someone more senior") is usually a policy statement, not a diagnosis. Record both with dates, and only act on the specific kind.
 - After a rejection - run the self-assessment again and compare against the round where you felt least prepared. If they align, the loop probably measured what it said it measured; if they do not, the more likely explanation is a floor you could not see from inside the round, and a written rejection analysis beats a retelling of the loop from memory.
 
+## Signal antipatterns
+
+Signals can be performed, and interviewers pattern-match the performances. The antipatterns below are the common forgeries of the six signals, each with the tell that exposes it:
+
+- The humblebrag story - ownership performed through stories whose weakness is secretly a strength ("my only flaw is caring too much"). Tell: the failure has no cost; real ownership stories include a number that hurt.
+- Quantified vanity - metrics that measure the teller rather than the customer ("closed 47 tickets"). Tell: no denominator, no window, and no consequence to any operator; follow-ups about the measurement basis go nowhere.
+- Composure theater - calm voice, no structure; the candidate lowers their volume under pressure but stops asking questions. Tell: the response to interruption is politeness rather than a sharper decomposition.
+- Over-hedging - honest uncertainty performed as universal uncertainty, where every answer is qualified into non-commitment. Tell: the candidate never states a position they would defend; the signal requires estimates that are labeled, not absent.
+- The vocabulary mirror - deployment realism performed by echoing the interviewer's own terminology back at increased volume. Tell: constraint questions are never asked first; the architecture appears before the boundary.
+
+The pattern under all five: the form of the signal without its cost. Real signals are expensive to fake for thirty minutes because they are habits, and the antipatterns are what habits look like when they are costumes.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - the stage-by-stage loop and its three-axis decision model
