@@ -1264,5 +1264,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-CUST-007",
+    "stage": "Customer Simulation & Role-play",
+    "question": "Your champion wants to skip UAT to hit a quarterly go-live: 'the tests are a formality, the demo worked perfectly.' Respond.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Protecting validation gates under deadline pressure; reframing UAT as the champion's own risk reduction; offering time-bounded compromise without faking the gate",
+    "senior_response_playbook": "The demo working perfectly is exactly why UAT exists - a scripted happy path with the vendor driving is the most optimistic data we have, and the champion is about to bet a quarterly commitment on it. So I reframe the gate as their insurance, not my process: UAT is the two weeks where their operators, not me, break the thing at their pace with their edge cases, and skipping it converts every one of those discoveries from 'week two finding' to 'go-live incident' with an audience. Then I engage the real constraint - the quarter - because a deadline pressure point is a scoping conversation: here is what a reduced-but-real UAT looks like - five operators, the three highest-volume workflows, one week, with entry and exit criteria written today - and here is what the demo actually proved and did not, stated plainly, so the risk being accepted is at least a known risk. If the champion still wants to skip after that, the decision goes to the steering committee in writing with the risk named and the owner of that risk identified - not as a blockade, but because a bet this size belongs to the people who pay for it, and a written, owned risk is a real decision while a skipped formality is an accident waiting for a post-mortem. What I never offer is the theater version: UAT performed in a day with a checklist rubber stamp, which is worse than skipping it because it manufactures false confidence with a signature on it.",
+    "red_flag_response": "Agrees to skip because the champion insisted, fakes a compressed UAT to claim the gate ran, or escalates to authority without offering any time-bounded real option.",
+    "scoring_rubric": {
+      "strong_hire": "Reframes UAT as the champion's insurance, offers a genuinely reduced UAT with written entry and exit criteria, and routes any remaining skip decision to the steering committee with a named, owned risk.",
+      "hire": "Defends the gate and offers compression but the compromise keeps no criteria, or the escalation is confrontational.",
+      "no_hire": "Caves to the deadline, or stage-manages a fake gate to satisfy the form."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-BEH-006",
+    "stage": "Behavioral & Ownership",
+    "question": "Tell me about a time the customer was right and you were wrong. What did it cost you to find out?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Intellectual honesty about being wrong; treating customer correction as signal rather than affront; the behavior after conceding",
+    "senior_response_playbook": "The story I would tell: a customer's ops lead insisted our classification was missing edge cases in one category, and I had the eval numbers to show it was fine - 96% on the golden set. He was right anyway, and the reason was embarrassing in the best way: his edge cases were concentrated in a ticket type his team created after our golden set was labeled, so my 96% was true of the world as it was three months earlier. The cost of finding out was mostly pride: I had led the readout with the number, and I had to open the next one by retracting it - here is the drift we missed, here is the new category distribution, and here is the labeling refresh we now run monthly. What it changed permanently: our evaluation set has a refresh cadence with drift monitoring, and I stopped presenting a score without its sampling date - which is, incidentally, the exact habit this repository's evidence discipline exists to teach. What I would say the interview is really testing: whether a candidate can hold a number in one hand and the number's shelf life in the other, and whether being wrong in front of a customer reads to them as a status event or as information arriving. It is information arriving. It is almost the only information that arrives that clean.",
+    "red_flag_response": "Cannot produce a real example, tells a story where being wrong was really the team's fault, or the concession is framed as a painful defeat rather than corrected information.",
+    "scoring_rubric": {
+      "strong_hire": "Owns the miss with its mechanism (stale eval set), retracts publicly, and changes the system so the class of miss is caught - sampling dates on every score.",
+      "hire": "Real correction conceded and fixed, but the story lacks the mechanism or the permanent change.",
+      "no_hire": "No example, blame redistribution, or lingering resentment in the retelling."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-011",
+    "stage": "Discovery & Decomposition",
+    "question": "A three-person team wants a chatbot over their internal docs. Walk me through what you evaluate before building anything.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Right-sizing the solution; questioning whether a language interface is the bottleneck fix; discovery over build instinct on small teams",
+    "senior_response_playbook": "Three people and their docs is a discovery question before it is a build question, because the failure mode is shipping an impressive thing that solves a smaller problem than the one they have. So first I watch the work: what do they actually ask the docs, how often, and what happens when the answer is not there - because a team of three often has a knowledge problem that is really an organization problem - the answer exists in one person's head, and no retrieval system fixes that. Then I check the corpus itself: how much is written, how current it is, and who maintains it, since a chatbot over stale docs is confidently wrong at conversational speed. Then the alternatives, honestly: for a small corpus, search with snippets may answer 80% of their questions in a week with nothing to operate, and the remaining 20% - the questions needing synthesis across pages - is the actual chatbot case, which I would pilot on exactly those questions with a labeled set before anything else. The build decision comes last and small: a thin slice over the freshest document set, evaluated on their real questions, with the fallback being 'search still works'. The discipline I am showing is the one the role runs on: the customer named a solution, and my job is to find the problem first - sometimes the solution survives that discovery, and this one might; sometimes it becomes a one-week search fix and a documentation habit, which is the better outcome for them.",
+    "red_flag_response": "Builds the chatbot immediately because the ask was clear, quotes generic RAG architecture without checking the corpus, or dismisses the request as too small to matter.",
+    "scoring_rubric": {
+      "strong_hire": "Watches the actual work, audits corpus freshness and ownership, prices the search alternative honestly, and pilots only the synthesis questions with a labeled set.",
+      "hire": "Questions the solution and checks the docs but never offers the simpler alternative.",
+      "no_hire": "Starts with architecture, or treats a small team as an unworthy engagement."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-009",
+    "stage": "LLM & Applied AI Engineering",
+    "question": "Your eval says 94% accuracy. The customer says the system is 'wrong constantly'. Reconcile these before touching the model.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Reconciling aggregate metrics with lived experience; diagnosing distribution mismatch and metric blind spots; turning anecdote into measurement",
+    "senior_response_playbook": "Both numbers can be true, and the reconciliation is where the real work is. My first move is to make 'constantly' concrete: get the last twenty cases the customer saw as wrong, with their timestamps and inputs if possible. Then I lay them against the eval and ask three questions. One - coverage: are their twenty cases the kind our eval samples at all? Aggregate accuracy hides the tail: if the eval is dominated by easy categories, 94% can coexist with a 60% experience on their hardest, most visible workflow - and operators live in the hard cases, so their perception is correct on the distribution they see. Two - definition: does our metric grade what they grade? We score exact-match on category; they may count a wrong escalation as a failure even when the category was right - two scoring systems, both defensible, one shared truth missing. Three - drift: is their traffic the traffic we evaluated - new ticket types, a new product line, Monday's new template - because a stale eval set makes our number a measurement of the past. The output of the hour is not a model change: it is their twenty cases labeled, our score recomputed on that slice, and the gap named - 'on your hard cases we are at 70%, and they are 30% of your volume; here is the plan'. Then the fix follows the diagnosis - more labeled hard cases, a re-weighted metric, or genuinely, sometimes, a model change. What I never do is defend the 94% to the customer, because a metric argument is a trust argument, and we lose those even when we win them.",
+    "red_flag_response": "Defends the eval number to the customer, retunes the model on vibes, or treats the complaint as anecdote rather than a sampling clue.",
+    "scoring_rubric": {
+      "strong_hire": "Pulls the last twenty 'wrong' cases, recomputes the score on that slice, and names the gap - coverage, definition, or drift - before any fix, then re-weights the metric with their cases.",
+      "hire": "Investigates the mismatch honestly but never converts the anecdotes into a labeled slice.",
+      "no_hire": "Metric defense, or model changes without diagnosis."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
