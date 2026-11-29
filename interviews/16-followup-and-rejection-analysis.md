@@ -48,6 +48,16 @@ A rejection is a data point about one loop, collected under time pressure, by a 
 
 Practitioner accounts and this repository's market data agree on one point: FDE demand is ongoing while individual requisitions open and close. A rejection from a requisition is not a rejection from an employer. We recommend reapplying when a materially similar role reopens and something material has changed: a stronger artifact in the [portfolio](../portfolio/README.md), the weak row from the worksheet demonstrably moved, or a new internal referral. Reapplying with nothing changed measures the same candidate again and should be expected to return the same answer; reapplying with a changed measurement is a new experiment, and committees generally treat it that way.
 
+## Offer-stage communication
+
+The conversation changes after a verbal offer: the counterparty now wants to close, which makes clarity cheaper and ambiguity more expensive. Three habits hold through every exchange:
+
+- Confirm in writing same day - after any verbal exchange about level, compensation, or structure, send a two-line recap: "confirming what we agreed: X, Y, and the travel pattern we discussed." A recap catches misrememberings while they are still cheap, and it is the same [documented-decision habit](../skills/03-communication-and-storytelling.md) the role itself runs on.
+- Keep the thread single - one email thread per topic with the recruiter, so the verified facts from the debrief notebook - travel pattern, pager answer, on-call - land in writing before signature, not after.
+- Deadline hygiene - when given a decision deadline, either meet it or renegotiate it explicitly and early; a deadline that lapses silently converts a strong position into a read on reliability, which is the exact signal the loop just finished scoring.
+
+The [offer evaluation chapter](15-offer-evaluation.md) covers what to verify; this section covers how the verification gets said. The two questions that most often need the recap treatment: "is this base or total?" and "when does the on-call rotation start - from day one or after training?" - both are answered differently by different employers, and both are painful to discover in week three.
+
 ## Related documents
 
 - [Preparation schedule](13-interview-prep-schedule.md) - the day-of playbook that ends in the same-day debrief
