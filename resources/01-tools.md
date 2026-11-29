@@ -66,7 +66,7 @@ Concretely: `pgvector` on the customer's existing Postgres usually beats a new d
 
 ## Enterprise specification and diagramming tools
 
-These tools are used on real enterprise FDE engagements for producing architecture diagrams, specification documents, and client deliverables, not only for prototyping. Sourced from the Codebasics FDE Roadmap 2026 (September 2026) and the Vaayu Pumps SDD v1.0 (September 2026):
+These tools are used on real enterprise FDE engagements for producing architecture diagrams, specification documents, and client deliverables, not only for prototyping. Sourced from the Codebasics FDE Roadmap 2026 (September 2026); the Vaayu Pumps SDD v1.0 material has been withdrawn as unverified:
 
 - `eraser.io` - AI-native diagram-as-code tool; generates C4 context diagrams, swimlane flows, and sequence diagrams from plain-English descriptions; keeps the DSL source under version control alongside code ([eraser.io](https://eraser.io))
 - `draw.io` (now diagrams.net) - free, open-source diagramming tool used by enterprise IT teams globally; integrates with Confluence, Jira, and SharePoint; the format the customer's architecture board already reads ([draw.io](https://app.diagrams.net))
@@ -77,9 +77,9 @@ These tools are used on real enterprise FDE engagements for producing architectu
 
 Enterprise AI deployments require an observability and evaluation layer from day one:
 
-- `langsmith` - LLM tracing and evaluation platform by LangChain; captures inputs, outputs, latency, and token usage per request; used in the Vaayu Pumps Case Study 02 deployment ([smith.langchain.com](https://smith.langchain.com))
+- `langsmith` - LLM tracing and evaluation platform by LangChain; captures inputs, outputs, latency, and token usage per request ([smith.langchain.com](https://smith.langchain.com))
 - `langfuse` - open-source LLMOps platform for production tracing and dataset management; self-hostable, making it viable for on-premise or air-gapped enterprise environments ([langfuse.com](https://langfuse.com))
-- `ragas` - automated RAG evaluation library measuring context precision, answer faithfulness, and answer relevance against a ground-truth set; used in Case Study 03 Contract Lifecycle Management ([ragas.io](https://ragas.io))
+- `ragas` - automated RAG evaluation library measuring context precision, answer faithfulness, and answer relevance against a ground-truth set ([ragas.io](https://ragas.io))
 
 
 
