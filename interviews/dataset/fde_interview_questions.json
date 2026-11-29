@@ -564,5 +564,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DEBUG-003",
+    "stage": "Live Debugging",
+    "question": "A pipeline works from your laptop and fails from inside the customer's network. Walk through your first thirty minutes of diagnosis.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Structured triage for environment-dependent failures; network and proxy diagnosis before code changes; evidence collection under constraints you do not control",
+    "senior_response_playbook": "My first move is to characterize the failure precisely, because works-here-fails-there is a class, not a clue. I capture the exact error, the exact timestamp, and whether it fails for every request or intermittently - a hard failure points at routing, TLS, or permissions, an intermittent one at proxies or timeouts. Then I work the boundary between my laptop and their network in order: DNS resolution of the endpoint from their host, the TLS handshake including which certificate authority their proxy presents, the egress path through their forward proxy, and the payload shape after any TLS-inspecting middlebox. I reproduce with curl from their bastion or laptop-equivalent host rather than assuming my tooling matches theirs. Only after the network layer is clean do I look at my code's environment assumptions - timeout budgets sized for my latency, timezone and locale defaults, and pinned dependencies that differ between machines. I keep a written hypothesis list ranked, and each test eliminates one entry, so the thirty minutes end with either the cause or a much shorter list.",
+    "red_flag_response": "Immediately changes code or configuration before characterizing the failure, blames the customer's network without a specific failing hop, or asks the customer to loosen security controls to make the problem go away.",
+    "scoring_rubric": {
+      "strong_hire": "Characterizes the failure first, tests DNS, TLS, proxy, and payload in order from the customer's host, and keeps a ranked written hypothesis list with eliminations.",
+      "hire": "Checks the network layers in a sensible order but starts from assumptions about the customer's environment or skips documenting hypotheses.",
+      "no_hire": "Begins patching code, requests firewall openings as a first resort, or treats environment-dependent failure as un-debuggable from their side."
+    },
+    "primary_source": {
+      "author": "Startup.jobs",
+      "title": "Forward Deployed Engineer Interview Questions",
+      "url": "https://startup.jobs/interview-questions/forward-deployed-engineer",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-CUST-003",
+    "stage": "Customer Simulation & Role-play",
+    "question": "A stakeholder says nothing during your entire walkthrough, then raises one objection at the end. What is your next move?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Surfacing silent stakeholder objections; treating late objections as the real decision input; question-first response instead of defense",
+    "senior_response_playbook": "I treat the silence as data and the single objection as the most important sentence of the meeting, because a quiet stakeholder who intervenes at the end usually owns a veto nobody announced. My first move is not to answer - it is to understand: I ask what would need to be true for that objection to be resolved, and I ask it in front of the room, because the answer often reveals the real constraint, which is rarely the stated one. Then I acknowledge specifically, without relitigating the walkthrough: if the objection is about support burden, I do not re-explain the architecture, I address support. I close by making the objection a first-class work item with an owner and a date, and I follow up with that stakeholder directly before the next group meeting, because quiet objections that go unaddressed quietly become vetoes.",
+    "red_flag_response": "Answers the objection defensively on the spot, treats the silence as agreement up to that point, or routes the objection to email where it can be ignored by both sides.",
+    "scoring_rubric": {
+      "strong_hire": "Stops pitching, interrogates the objection's underlying condition, gives it an owner and date, and follows up with the stakeholder one-on-one before the next group session.",
+      "hire": "Engages the objection seriously and schedules follow-up but does not probe what would resolve it, leaving the underlying constraint unexplored.",
+      "no_hire": "Defends the walkthrough point-by-point, dismisses the objection as minor, or interprets the earlier silence as buy-in."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-BEH-002",
+    "stage": "Behavioral & Ownership",
+    "question": "Tell me about a number you quoted in a customer conversation that got challenged. How did you defend it or correct it?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Measurement honesty under challenge; separating the number's basis from the number; the behavior after being wrong about a figure",
+    "senior_response_playbook": "I pick a real one: an ingestion completeness figure I quoted as ninety-eight percent in a status meeting, which the customer's lead challenged because his queue showed a backlog. The number came from a batch report that counted records received, not records processed - correct for what it measured, wrong for the sentence I used it in. Under challenge I did not defend it; I restated its basis out loud, said the processing-side number was lower and that I had conflated them, and committed to sending both numbers with their sources by end of day, which I did. The follow-up email defined the two metrics and their dashboards, and the weekly report used both from then on. What I took from it: quote a number only as fast as you can restate its basis, and when challenged, the correct move is basis first, correction second, defense never. The number survived; the credibility survived because the correction was immediate and documented.",
+    "red_flag_response": "Cannot produce a real instance, claims no number they ever quoted was challenged, or tells a story where the challenger turned out to be wrong and the candidate won the argument.",
+    "scoring_rubric": {
+      "strong_hire": "Owns a real misquoted figure, states the basis distinction, corrects immediately and in writing, and changes the reporting so the conflation cannot recur.",
+      "hire": "Describes a challenged number handled reasonably but the story ends at the correction with no permanent change to how figures are reported.",
+      "no_hire": "No real example, defensiveness in the retelling, or framing the challenge as a battle to be won rather than a measurement to be clarified."
+    },
+    "primary_source": {
+      "author": "Dr. Sundeep Teki",
+      "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+      "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-006",
+    "stage": "Discovery & Decomposition",
+    "question": "An engagement you scoped has drifted twenty percent beyond the agreed scope. When do you raise it, and with what artifact?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Change discipline on live engagements; surfacing scope drift early with evidence; converting drift into a decision rather than an accusation",
+    "senior_response_playbook": "I raise it the week the drift becomes measurable, not when it becomes a crisis, because scope drift is only negotiable while it is small. The artifact is a one-page change memo, not a complaint: the agreed scope restated in two lines, the delivered-and-in-flight work listed against it, the delta quantified in days or effort, and two options - absorb by trading something out, or amend the plan with the customer's sign-off. I bring it to the person who owns the original agreement, with the operators in the room only if they are affected by the trade. The framing is a decision request, not a status: the memo ends with what I need chosen and by when. Drift is almost always co-created - the customer asked for small things, and I said yes without pricing them - so the memo is written in we terms, and the prevention is the no-silent-scope rule going forward: additions get a yes and a trade in the same conversation.",
+    "red_flag_response": "Raises the drift only at delivery when the overrun is undeniable, presents it as the customer's fault for scope creep, or absorbs it silently and burns the timeline margin.",
+    "scoring_rubric": {
+      "strong_hire": "Raises drift the week it is measurable, brings a one-page memo with the delta quantified and two options, and installs a no-silent-scope rule afterward.",
+      "hire": "Surfaces the drift reasonably early with evidence, but the conversation lacks options or a decision request, leaving the customer without a clear choice.",
+      "no_hire": "Sits on the drift, blames the customer, or escalates to authority instead of bringing a negotiated decision."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
