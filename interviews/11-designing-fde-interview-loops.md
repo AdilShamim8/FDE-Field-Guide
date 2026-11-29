@@ -42,6 +42,19 @@ Run the debrief as evidence review, not advocacy:
 
 Calibrate the loop itself on a cadence: review the last cohort of decisions, look for rounds that never changed an outcome (candidates passed or failed them predictably from other rounds), and either fix those rounds or remove them. A round that adds no decision value costs candidates time and the company signal.
 
+## Fairness and hygiene rules
+
+These rules keep the loop measuring the job. Several are also legal hygiene in most jurisdictions; treat the local employment rules as the binding version and this list as the floor.
+
+- Same prompts, same order, for every candidate in a requisition - improvised questions produce improvised comparisons. Improvise follow-ups, not the base prompt.
+- No questions about family, age, health, origin, or other protected characteristics - none of them predict field performance, and all of them create liability. If a candidate volunteers such information, do not write it into the scorecard.
+- Score evidence, not accent, confidence, or polish - FDE loops specifically over-weight "executive presence" and can thereby filter out engineers who communicate precisely but quietly. The role needs precision under pressure; polish is a separate, cheaper skill.
+- Accommodate without penalty - extra time, screen readers, or interpreter support changes the measurement conditions, not the construct. Say yes and keep the same bar.
+- Write feedback you would show the candidate - the discipline improves the evidence quality and the writing simultaneously.
+- Reuse scenarios only as long as they stay unpublished - leaked scenario banks convert your loop into a memory test. Rotate prompts from a written bank with dates.
+
+One structural rule closes the loop back to staffing: the interviewer who designs a round should also sit in it occasionally. Designing the customer scenario round from the [scenario bank](04-customer-scenarios.md) and then never running it is how scenario rounds drift into theater; running your own rounds is how the bank stays honest.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - the candidate-side view of the standard loop and its stages
