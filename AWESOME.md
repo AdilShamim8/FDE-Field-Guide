@@ -131,9 +131,9 @@ These are from the [reading list](resources/02-reading.md). The gap column tells
 
 ## 6. Real Enterprise Case Study
 
-The single best learning resource in this entire repository for understanding what FDE work looks like end to end.
+An evidence-status example rather than a verified case record.
 
-- [Vaayu Pumps Field Service AI — Case Study](case-studies/05-enterprise-manufacturing-vaayu-pumps.md) — synthesized from 83 pages of real enterprise BRD v1.1, TDD v1.0, and SDD v1.0 (Codebasics FDE Roadmap 2026, September 2026). Covers: 4-agent supervised pipeline architecture, SAP S/4HANA OData and BAPI integration, P1–P4 severity decision matrix, skill-based technician routing algorithm, persistent memory layer, bottom-up model routing, DPDP Act data residency, and measured SLA impact
+- [Vaayu Pumps Field Service AI — claims review](case-studies/05-enterprise-manufacturing-vaayu-pumps.md) — all outcome figures and deployment claims withdrawn as unverified; the file documents what a real case record would require and serves as the repository's worked example of evidence discipline
 
 The three source documents (83 pages total) are stored locally in `forward-deployed-engineer-fde-roadmap/` (not pushed to GitHub):
 
