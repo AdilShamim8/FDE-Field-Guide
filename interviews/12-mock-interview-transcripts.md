@@ -124,6 +124,24 @@ Situation: the two interviewers and the hiring manager meet the same afternoon. 
 
 What this transcript demonstrates: evidence read before opinions, a discrepancy discussed as a measurement question rather than a personality contest, the floor check doing the actual work, and specific feedback recorded against a development plan. This is the mechanism every other transcript feeds; candidates who understand it stop trying to win rounds and start producing evidence. The debrief structure follows the protocol in [designing FDE loops](11-designing-fde-interview-loops.md).
 
+## Transcript 6: the take-home review call
+
+Situation: a forty-five-minute call reviewing a submitted take-home. The interviewer knows the code; the candidate does not know which two defects were planted. What to watch: how the candidate reacts to their own code being read back to them.
+
+- Interviewer: "I want to walk through your webhook handler. You deduplicate on the payload hash - why the hash and not the event id?"
+
+- Candidate: "The event id is the provider's identity for the event, but their retry semantics resend the same event with a new id occasionally - I saw that in their status page incident history while writing this. So I keyed on content: same payload, same intended effect. The trade-off is that two legitimately different events with identical payloads collapse into one, and in their schema that cannot happen because the timestamp is inside the payload."
+
+The answer shows the decision was made against evidence, not preference, and states its own failure boundary unprompted. Interviewers probe exactly here.
+
+- Interviewer: "Your retry loop sleeps a fixed 500 milliseconds. Defend or fix."
+
+- Candidate: "Fix. Fixed sleep under a rate limit is a thundering-herd generator at exactly the moment the provider is most fragile. Full jitter, exponential base, and a total budget so the caller knows when to stop - and I should have written the test that asserts the budget. That's the gap I would close first."
+
+The candidate was wrong in the submission and right in the review, which is a stronger signal than being right both times: the defense-instinct is absent, the trade-off language is immediate, and the fix arrives with its missing test named. A take-home review is scored as a pairing session, not a defense.
+
+What this transcript demonstrates: decisions defended with sources, own defects conceded instantly with the fix and its missing verification named, and no ritual disagreement. Where candidates lose this round: defending every choice as optimal, or conceding without understanding - both read as unreliable under pressure.
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
