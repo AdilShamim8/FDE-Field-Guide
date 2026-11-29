@@ -65,6 +65,18 @@ Also confirm logistics with your recruiter in week one: which rounds, in what or
 - Between rounds - five quiet minutes, water, and one page of notes on what the last round actually probed; committee verification probes often repeat across rounds, and a repeated probe tells you what to make concrete in the next one.
 - After the loop - write the same-day debrief before dinner: which rounds happened, what each probed, what you said you would send as follow-up material, and the questions you asked. Memory of an interview decays within hours.
 
+## The one-week compression
+
+When the loop lands inside a week - a cancellation slot, an accelerated process - the four-week schedule compresses by cutting coverage, not depth on the weakest axis. The triage:
+
+- Day one - self-assessment, story inventory pass one (all eight slots, one line each), and the recruiter call for loop structure. The story inventory is never cut; it carries more rounds than any other artifact.
+- Day two - two timed coding drills and one scenario rehearsal, recorded; the recording review replaces a second rehearsal.
+- Day three - story inventory pass two: cut to six, add the measurement basis to each, pressure-test three aloud. One design rehearsal on paper, spoken.
+- Day four - the questions list per round, compensation research on one card, and logistics confirmation; evening off, deliberately.
+- Day five - the loop. The [day-of playbook](#the-day-of-playbook) applies unchanged.
+
+What gets cut in the compression: the second mock loop, additional question-bank coverage, and any new material after day three. What never gets cut: the story inventory, one scenario rehearsal, and sleep. A compressed candidate with six solid stories and one rehearsed scenario outperforms a candidate who skimmed everything, because loops drill rather than sample.
+
 ## Related documents
 
 - [The interview process](01-interview-process.md) - the loop the schedule rehearses
