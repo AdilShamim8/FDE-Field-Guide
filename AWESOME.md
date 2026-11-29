@@ -93,7 +93,7 @@ Choose the roadmap that fits your timeline and background.
 ### Runnable code (all tests passing)
 
 - [interviews/code/](interviews/code/) — 7 runnable Python implementations: `parser.py`, `resilient_client.py`, `rate_limiter.py`, `chunker.py`, `structured_extractor.py`, `vibe_coding_runner.py`, `webhook_receiver.py`
-- [portfolio/reference-project/](portfolio/reference-project/README.md) — full production ETISE FastAPI app with hybrid search, RBAC, Docker, and 25-case golden eval suite
+- [portfolio/reference-project/](portfolio/reference-project/README.md) — bounded ETISE teaching reference with deterministic retrieval, Docker packaging, and a 25-case regression suite on legacy fixtures
 
 ---
 
@@ -159,8 +159,8 @@ The three source documents (83 pages total) are stored locally in `forward-deplo
 
 ### Datasets and evidence status
 
-- [interviews/dataset/](interviews/dataset/README.md) — 17 audited interview questions, 10-pass verification, JSON schema
-- [job-market/dataset/](job-market/dataset/README.md) — 146 deduplicated 2026 enterprise postings with validator
+- [interviews/dataset/](interviews/dataset/README.md) — 33 authored practice records, 10-pass structure verification, JSON schema
+- [job-market/dataset/](job-market/dataset/README.md) — dated market snapshot (212 cumulative matching IDs) with validator and declared limits
 
 ---
 
