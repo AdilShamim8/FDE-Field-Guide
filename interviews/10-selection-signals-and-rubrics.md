@@ -26,6 +26,17 @@ The taxonomy below consolidates the signals this guide's round chapters already 
 - Composure under pressure - evidence: under interruption you become more structured, not more defensive; absence: arguing with the role-played customer or freezing. Scored in [customer scenarios](04-customer-scenarios.md).
 - Honest uncertainty - evidence: you say "I do not know, here is how I would find out" and label estimates as estimates; absence: invented numbers, or confident claims about companies' internal processes you cannot know. This signal runs through every round and is the cheapest one to demonstrate and the cheapest one to lose.
 
+## Converting signals into evidence
+
+Interviewers can only score what they observe, so the practical question is what observable artifact carries each signal. Four carriers cover the loop, and each maps to preparation you can do before any interview is scheduled:
+
+- Stories - for ownership, agency, and composure. A story carries a signal only when it contains a decision you personally made, a constraint that made it hard, a measured result, and a permanent change afterward. Build the inventory before the loop using the story worksheet; a story bank of eight covers nearly any behavioral probe. The [behavioral chapter](05-behavioral.md) defines the structure.
+- Live performance - for defensive engineering depth, deployment realism, and composure. Signals here are unrehearsable in the narrow sense and highly rehearsable in the broad one: run the [runnable exercises](code/) under time pressure until narrating trade-offs while typing is a habit rather than a performance.
+- Artifacts - for honest uncertainty and engineering depth. A repository with a pinned [architecture decision record](../portfolio/reference-project/docs/ADR-001.md), a defect ledger, and a failing-test demonstration carries more signal per minute than any verbal claim. See [presenting projects](../portfolio/03-presenting-projects.md) for the boundary between what a local artifact proves and what it does not.
+- Questions - for deployment realism and honest uncertainty. The questions you ask across rounds are scored continuously; the reverse-interviewing lists in [behavioral rounds](05-behavioral.md) and [screens](09-recruiter-and-hiring-manager-screens.md) exist because of this.
+
+A note on evidence discipline that cuts both ways: this repository's own [audit](../AUDIT.md) withdrew unsupported outcome claims, and interviewers run the same filter on candidates. Numbers you quote from your own work should survive the follow-up "how was that measured?" - if the honest answer is "it was an estimate", label it as one in the interview. Candidates who volunteer the measurement boundary of their own results demonstrate honest uncertainty in the act of reporting results, which is why this signal is the cheapest one to demonstrate.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - the stage-by-stage loop and its three-axis decision model
