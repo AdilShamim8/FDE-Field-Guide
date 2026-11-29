@@ -28,6 +28,30 @@ Verification questions for the middle column, asked before accepting:
 
 A note on comparing offers: normalize travel before comparing cash. A ten percent premium over a role with half the travel is usually not a premium; see the travel burden treatment in the [compensation chapter](../job-market/02-compensation.md) for how to make that adjustment explicit on paper.
 
+## Negotiation practice
+
+Negotiation for FDE offers is a customer conversation with the polarity reversed: you are the counterparty with a constraint, and the recruiter is the one who wants the close. The same skills the loop tested - validation before counterproposal, trade-offs stated aloud, dated commitments - are the ones that work here. Three exchanges cover most of the practice:
+
+- Anchoring with a basis - "Based on my research of this market and level, and the on-call structure we discussed, I would expect a base in the X range." The basis does the work: a number with a source is a position, a number without one is a feeling.
+- Trading rather than asking - "If the base is fixed at that level, then the sign-on or the review timing matters more to me - could we look at a six-month review with agreed criteria instead?" Named trades keep the conversation collaborative and give the recruiter something to take internally.
+- Structuring structure - "The travel is workable at the pattern we discussed - discovery weeks plus quarterly onsites. Could we write that pattern into the offer letter, since it is part of what I am accepting?" Getting the verified travel pattern into writing is the single most valuable negotiation move specific to FDE offers, because it is the component most likely to drift after acceptance.
+
+The compensation chapter's negotiation playbook covers sequencing, competing offers, and the equity conversation in more depth; treat this section as the rehearsal for that one. One discipline carries over from the interview itself: label your estimates and honor your stated ranges. A candidate who negotiates honestly is demonstrating the same boundary discipline the role requires at customer sites, and recruiters - who see hundreds of negotiations - notice the difference.
+
+## Decision worksheet
+
+Complete this the evening before any deadline, in writing, with dates:
+
+- [ ] Every offer component stated, verified from a human, and rated for fit
+- [ ] Travel normalized across competing offers in nights away per month
+- [ ] Bonus measurement basis written in one sentence, in the employer's words
+- [ ] Equity risk-adjusted using the framework in the [compensation chapter](../job-market/02-compensation.md)
+- [ ] The verification questions asked and answered, including the pager-at-day-sixty question
+- [ ] Any unresolved item listed with its owner and the date you will chase it
+- [ ] A gut-check paragraph: what am I afraid I will regret in twelve months, and which component is it attached to?
+
+The last item is not soft - offer regret in field roles concentrates almost entirely in the structure component, and naming the fear usually identifies the row of the worksheet that needs one more verification question before signing.
+
 ## Related documents
 
 - [Compensation](../job-market/02-compensation.md) - dated multi-source pay evidence, equity vehicles, and the negotiation playbook this chapter practices
