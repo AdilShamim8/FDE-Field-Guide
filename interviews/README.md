@@ -20,6 +20,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 14. [Company and role research](14-company-and-role-research.md) - reading postings, employer research passes, and red flags
 15. [Offer evaluation](15-offer-evaluation.md) - offer anatomy, verification questions, and negotiation practice
 16. [Follow-up and rejection analysis](16-followup-and-rejection-analysis.md) - same-day debriefs, follow-up cadence, and the rejection worksheet
+17. [Practice drill bank](17-practice-drill-bank.md) - timed solo drills per round with self-scoring standards
 
 ## Dataset and checks
 
