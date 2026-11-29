@@ -194,6 +194,31 @@ Every high-severity incident must produce an auditable post-mortem document with
 
 ---
 
+## 4. Authentication and Security Failures
+
+### Failure 4.1: JWT Clock-Skew Validation Rejections
+
+**Tell**: Bursts of `401 Unauthorized` immediately after token issuance; logs show `nbf` (not-before) or `exp` (expired) validation failures for tokens that appear valid when decoded manually; failures cluster on specific service instances rather than all of them.
+
+**Root Cause**: Clock drift between the token issuer and the validating service. A validator running 90 seconds ahead of the issuer rejects tokens whose `nbf` claim is "in the future"; drift past the token lifetime rejects `exp` the same way. Multi-host deployments drift independently, which is why the failures are partial.
+
+**Immediate Containment**: Add configurable validation leeway (60-120 seconds is the common pattern) and redeploy the validator configuration; meanwhile route affected instances out of rotation. Decode a rejected token offline and compare `iat`/`nbf` against both systems' clocks to confirm the diagnosis before touching anything else.
+
+**Permanent Remediation**: Synchronize clocks (NTP or the cloud provider's time service) on every host, monitor clock offset as a metric with an alert well below the token lifetime, and keep a small leeway as defense in depth. Add a regression test that mints a token with a future `nbf` and asserts the leeway behavior.
+
+**Runnable Reference**: The token-cache and replay-boundary tests in [`interviews/code/`](../interviews/code/) exercise expiry and conflict behavior on a local cache; clock skew itself must be reproduced by mocking time, which those tests demonstrate.
+
+### Failure 4.2: OAuth2 Client-Credential Refresh Race
+
+**Tell**: At token expiry, a burst of `401` responses followed by duplicate refresh calls in the logs; intermittent only under load; providers report the refresh token was already used (single-use refresh tokens) or the cache holds different tokens per worker.
+
+**Root Cause**: Every worker independently notices expiry and refreshes at the same moment. With single-use refresh tokens, all but one refresh fails; with shared caches, one worker's overwrite invalidates another's in-flight token. The thundering-herd pattern is identical to the top-of-hour token-cache herd in failure 2.1, one layer up.
+
+**Immediate Containment**: Serialize the refresh behind a lock (single-flight pattern) so only one worker refreshes and the rest reuse the result; add jitter to the refresh trigger so workers do not fire on the same millisecond.
+
+**Permanent Remediation**: A token manager with a shared cache, proactive refresh at roughly 80% of TTL, and a per-credential lock. The retry exercise in [`interviews/code/resilient_client.py`](../interviews/code/resilient_client.py) shows the jittered-retry primitive; the lock and shared cache are deployment-side additions, not properties of that exercise.
+
+
 ## Related Documents
 
 - [Debugging Methodology](01-debugging-methodology.md) - the 7-step incident response process
