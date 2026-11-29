@@ -69,12 +69,12 @@ directly to the relevant operational protocol:
 
 | On-the-Ground Field Scenario | Root Risk Domain | Immediate Stabilization Move | Reference Guide & Protocol |
 | :--- | :--- | :--- | :--- |
-| **Sponsor demands a fixed go-live date on Day 2** | Unbounded schedule expectation | Anchor on phase exits rather than end dates; apply the 20–30% buffer rule | [Expectation Touchpoint 3: Timeline Buffering](04-managing-expectations.md#3-timeline-buffers-the-hidden-20-30-contingency-rule) |
+| **Sponsor demands a fixed go-live date on Day 2** | Unbounded schedule expectation | Anchor on phase exits rather than end dates; apply the 20–30% buffer rule | [Timeline honesty and buffer discipline](04-managing-expectations.md) |
 | **Blocked on corporate VPN, bastion, or IAM for 5+ days** | Idle project drift | Pivot to Walking Skeleton pattern; log blocker visibly in Access Dependency Log | [Access Friction & Dependency Log](03-working-in-customer-environments.md#the-access-dependency-log) |
 | **Customer Tech Lead hostile to vendor solution ("NIH")** | Political misalignment | Co-author boundary interfaces; automate their operational toil; credit them in demos | [Overcoming NIH Syndrome](03-working-in-customer-environments.md#overcoming-the-not-invented-here-nih-syndrome) |
-| **Customer asks to add "just one small feature" mid-sprint** | Scope creep | Deploy Chris Voss calibrated trade-off script: Acknowledge $\rightarrow$ Trade $\rightarrow$ Decide | [Calibrated De-Escalation: Scope Creep](04-managing-expectations.md#4-saying-no-and-calibrated-de-escalation) |
+| **Customer asks to add "just one small feature" mid-sprint** | Scope creep | Deploy Chris Voss calibrated trade-off script: Acknowledge $\rightarrow$ Trade $\rightarrow$ Decide | [Calibrated de-escalation scripts](04-managing-expectations.md) |
 | **Corporate proxy breaking `pip install` with SSL errors** | TLS certificate re-signing | Export `REQUESTS_CA_BUNDLE` and configure corporate CA bundle permanently | [Corporate TLS & CA Bundle Injection](03-working-in-customer-environments.md#3-corporate-tls-interception--ca-certificate-bundles) |
-| **Critical production bug causes customer data misrouting** | Credibility & trust collapse | Broadcast 4-part bad-news update within 60m; initiate 4-step trust restoration | [Delivering Bad News on a Clock](04-managing-expectations.md#delivering-bad-news-on-a-clock) |
+| **Critical production bug causes customer data misrouting** | Credibility & trust collapse | Broadcast 4-part bad-news update within 60m; initiate 4-step trust restoration | [Bad-news delivery framework](04-managing-expectations.md) |
 | **Spec review meeting devolving into circular arguments** | Ambiguous written criteria | Institute 15-minute silent reading; convert verbal debates to tracked open questions | [The Review Ritual & Skeleton](02-requirements-to-spec.md#the-review-ritual) |
 | **Canary pilot showing 20% operator override rate** | Quality gate failure | Halt Phase 9 transition; evaluate against Golden Dataset; execute Phase 8 loop | [Phase-Gate Governance Matrix](01-engagement-lifecycle.md#the-phase-gate-governance-matrix) |
 
