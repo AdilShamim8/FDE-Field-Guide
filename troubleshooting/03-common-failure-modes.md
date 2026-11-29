@@ -255,6 +255,17 @@ Every high-severity incident must produce an auditable post-mortem document with
 **Permanent Remediation**: An expiry inventory - one list of every credential, its lifetime, its rotation date, and its owner - reviewed monthly; automated rotation through the workload identity wherever the platform supports it; and an alert that fires 30 days before every expiry, which is the entire fix for the most embarrassing failure class in this guide. Drills follow the [restore drill pattern](../deployment/04-disaster-recovery-and-restore-drills.md): a rotation that has never run will fail on the incident night.
 
 
+### Failure 5.3: Schema Migration Failures and Locking Migrations
+
+**Tell**: Deploy hangs at the migration step while the app rolls out cleanly; or the app deploys but the first writes fail with constraint errors; or, worst case, the migration completed and every old replica still running the previous version now errors on the new columns.
+
+**Root Cause**: The migration and the deploy are two changes pretending to be one. Forward-incompatible migrations - renaming in one step, adding a not-null column without a default, or an index build that locks the table - break either the old version or the new one, and a large table's lock window turns a "quick migration" into an outage.
+
+**Immediate Containment**: Identify which phase is hung - the migration holding a lock, visible in the database's lock views, versus the app waiting on the migration. Kill the migration only if it is safe to do so (know the tool's resumability first), and roll the app back to the version whose schema expectations match the database's current actual state; the pairing rule is: old app must work against new schema before the swap, and new schema must work before the new app ships.
+
+**Permanent Remediation**: Backward-compatible migration discipline - add nullable, backfill in batches, then constrain in a later release after the old version is gone; every migration gets a lock-risk assessment (does it rewrite? does it index?) and a timeout that fails loudly instead of hanging the deploy; and a migration rehearsal against a restored production-sized snapshot, because the lock window is a function of data volume, which no dev-sized database can teach you. The drill belongs in the [restore drill runbook](../deployment/04-disaster-recovery-and-restore-drills.md) rather than in hope.
+
+
 ## Related Documents
 
 - [Debugging Methodology](01-debugging-methodology.md) - the 7-step incident response process
