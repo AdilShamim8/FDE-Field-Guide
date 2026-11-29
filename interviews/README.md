@@ -13,6 +13,7 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 7. [Question bank](07-question-bank.md) - synthesized prompts and suggested responses
 8. [Coding solutions](08-coding-solutions.md) - runnable exercises and their limits
 9. [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - first-call filters, response shapes, and logistics
+10. [Selection signals and scorecards](10-selection-signals-and-rubrics.md) - how loops convert round performance into decisions, and a self-assessment
 
 ## Dataset and checks
 
