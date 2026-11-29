@@ -59,6 +59,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Grounding | Checking whether a response or action is supported by the applicable evidence for the task. | An exact quote may exist but still come from a policy that does not apply. |
 | Tool call | A model or controller request to execute a defined capability through an interface. | Validate arguments and authority before any external side effect. |
 | MCP | Model Context Protocol: a protocol for exposing capabilities such as tools, resources, and prompts through client/server interfaces. | A protocol connection does not automatically grant safe access to customer systems. |
+| Few-shot prompting | Including worked input-output examples in the prompt so the model imitates the pattern. | Supply three labeled extraction examples before the real record; label them as examples, not training data. |
+| Context window | The maximum tokens a model can condition on in one request. | Retrieval that fills the window leaves no room for the answer; count the budget before adding chunks. |
+| Vector database | Storage that indexes embeddings for nearest-neighbor lookup. | Enforce document permission filters at query time; a flat index leaks access control. |
+| Semantic cache | Reusing responses for semantically similar requests instead of calling the model again. | Cache hits must be measured against the golden set, not assumed safe. |
+| LLM-as-judge | Using a model to score outputs against a rubric. | Calibrate against human labels and report agreement; an uncalibrated judge is an opinion with decimals. |
 
 ## Evaluation and failure handling
 
