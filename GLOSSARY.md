@@ -41,6 +41,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Idempotency | Repeating an operation avoids an additional intended effect under its stated key, scope, and retention rules. | An unchanged local import replays; changed facts raise a conflict. |
 | Transaction | A unit of database work committed together or rolled back when it cannot complete. | A conflicting existing row rolls back earlier inserts in that import. |
 | DLQ | Dead-letter queue: a place for work that could not be processed under the retry policy and needs investigation or controlled replay. | Keep the reason, source reference, and next owner; the foundation importer has no DLQ. |
+| BM25 | A sparse keyword ranking function scoring documents by term frequency and length. | Baseline retrieval the reference project deliberately does not implement; its search is feature hashing and token overlap. |
+| RRF | Reciprocal rank fusion: combining ranked result lists by merging their ranks instead of their scores. | Combine sparse and dense candidate lists before reranking; scores from different systems are not comparable. |
+| OpenTelemetry | A vendor-neutral standard for traces, metrics, and logs with consistent field names. | Emit span names and attributes a customer's existing dashboard can query without a new agent. |
+| mTLS | Mutual TLS: client and server both present certificates before the channel is trusted. | A webhook receiver that rejects callers without a recognized client certificate. |
+| Webhook | An outbound HTTP callback a system sends when an event occurs, usually at-least-once. | Deduplicate by payload hash and key; a retry is not an error. |
 
 ## AI and retrieval
 
