@@ -7,7 +7,7 @@ Unlike conventional product software engineering—where engineers control the d
 Across our empirical dataset of 146 deduplicated 2026 FDE job postings, technical execution across customer infrastructure dominates the role:
 - **Building & Deploying Production Systems**: **90.4%** of listings (the #1 responsibility across all surveyed postings).
 - **APIs and External Integrations**: **64.0%** of listings.
-- **Proof-of-Concept & Prototyping**: **57.5%** of listings.
+- **Proof-of-Concept & Prototyping**: **29.0%** of listings explicitly mandate prototyping (see [prototyping and PoCs](01-prototyping-and-pocs.md)).
 - **Multi-Cloud Fluency**: **AWS in 47.0%**, **GCP in 38.0%**, and **Azure in 34.0%** of listings.
 - **Security & Compliance Clearance**: Required in **100%** of enterprise deployments.
 
