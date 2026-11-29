@@ -206,7 +206,7 @@ slot to uncover the true operating environment before signing an offer:
 - [What Is an FDE](01-what-is-an-fde.md) - foundational definition, origins, and the startup CTO mandate
 - [Responsibilities](02-responsibilities.md) - core technical responsibilities weighted across 146 postings
 - [FDE vs Other Roles](03-fde-vs-other-roles.md) - sharp 2D positioning quadrant against adjacent titles
-- [The FDE Loop](05-the-fde-loop.md) - the 8-stage operational delivery framework
+- [The FDE Loop](05-the-fde-loop.md) - the 11-stage operational delivery framework
 - [Market Overview](../job-market/01-market-overview.md) - compensation benchmarks and employer concentration data
 
 ## 7. Further Reading

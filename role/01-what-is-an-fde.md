@@ -208,7 +208,7 @@ throughout this repository:
 - [Responsibilities](02-responsibilities.md) - the core technical work, weighted across 146 empirical postings
 - [FDE vs Other Roles](03-fde-vs-other-roles.md) - sharp, unambiguous boundaries against SWE, SRE, SA, and Consultants
 - [Where FDEs Work](04-where-fdes-work.md) - how the role operates across AI labs, platforms, startups, and defense
-- [The FDE Loop](05-the-fde-loop.md) - the 8-stage operational mental model governing field engagements
+- [The FDE Loop](05-the-fde-loop.md) - the 11-stage operational mental model governing field engagements
 - [Market Overview](../job-market/01-market-overview.md) - the hiring statistics, salaries, and employer concentration
 
 ## 10. Further Reading
