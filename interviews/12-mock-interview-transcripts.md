@@ -34,6 +34,26 @@ The deferral comes with a reason, and the range, when given, is attached to rese
 
 What this transcript demonstrates: a compressed summary with a boundary constraint inside it, role realism stated through prior behavior, travel answered as a sustainable pattern with a question, and compensation deferred once then answered with a sourced range. Where candidates lose this round: a five-minute chronology of every job, travel enthusiasm that collapses under one follow-up, and refusing to name any range even after the level is described.
 
+## Transcript 2: the coding screen
+
+Situation: a sixty-minute shared-editor round. The prompt: a customer exports a ticket CSV with mixed encodings and missing IDs; produce repaired records and a defect report. The file has one thousand rows, and the interviewer says the real exports have one million. What to watch: the first five minutes, the defect ledger, and the closing narration of production debt.
+
+- Interviewer: "Here is the export. Take the data in, clean it, and give me back the good records plus a report of what was wrong. Any questions before you start?"
+
+- Candidate: "Three quick ones. Do duplicate rows mean the same ticket exported twice, or two tickets with the same number? What should happen to rows with a missing ID - repair, or park them? And is the report for engineers or for the customer's ops lead, since that changes how I classify defects?"
+
+- Interviewer: "Same ticket exported twice, most likely. Missing IDs - your call, tell me what you did. The report goes to their ops lead."
+
+- Candidate: "Then I will deduplicate on the full row, park missing-ID rows in a separate ledger rather than inventing IDs, and keep defect categories coarse enough for an ops lead to action - encoding, duplicate, missing key, bad currency, bad timestamp. Five categories, no more. Starting with a sample of the raw bytes before I write anything."
+
+The candidate asked three questions that change the implementation, committed to answers, and started by inspecting data rather than typing. The category cap is a real decision an interviewer can score: unbounded defect taxonomies are a common over-engineering failure.
+
+Twenty minutes in, the candidate has a working happy path on one hundred rows and narrates while extending it: "Now the encodings - I am checking for a BOM first, then falling back through cp1252 and latin-1, and I will record which encoding each repair used in the ledger so the report can show whether one file is uniformly broken or mixed." The narration is continuous but not performative; each sentence states a trade-off or a constraint.
+
+At minute fifty, tests run green on the sample, and the candidate closes: "What I would not ship this as is a one-shot script. In production the ledger should be appended per batch and alertable, the parse should stream rather than load the file, since a million rows will not fit comfortably in memory, and dedupe keys should come from the customer's system of record rather than the full row, since two different tickets can share a body. Those are the three things I would build next, in that order."
+
+What this transcript demonstrates: constraint questions before code, an auditable defect ledger with bounded categories, tests executed live, and a closing production-debt narration with priorities. The minute counts follow the [vibe-coding timebox](02-coding-and-technical.md). Where candidates lose this round: typing immediately, dropping malformed rows silently, and ending without running anything - each of those maps to a floor signal in [selection signals](10-selection-signals-and-rubrics.md).
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
