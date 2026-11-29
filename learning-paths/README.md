@@ -20,6 +20,7 @@ Continue with [beginner to FDE](beginner-to-fde.md) for the longer progression t
 | Advisory work and stakeholder management | [Consultant](from-consultant.md) | Reviewed code and hands-on diagnosis |
 | Production reliability and on-call | [SRE / platform engineer](from-sre-platform-engineer.md) | Customer discovery and scoped delivery |
 | Customer-facing support work | [Support engineer](from-support-engineer.md) | Engineering foundations and deployment ownership |
+| Test and quality work | [QA engineer](from-qa-engineer.md) | Building, shipping, and customer discovery |
 | Reliable delivery already demonstrated | [Expert practicum](expert-fde-practicum.md) | Independent evaluation, authority, durable recovery, economics, and handover |
 
 The background chapters retain historical source windows and recommendations. Salary reports, old skill percentages, and old title samples are not newly measured employer requirements. Read the [market methodology](../job-market/dataset/README.md) before using those figures.
