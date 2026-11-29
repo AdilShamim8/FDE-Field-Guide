@@ -44,6 +44,47 @@ The hiring manager screen sits between the recruiter call and the technical loop
 
 A hiring manager screen is also your best early due-diligence window. You are talking to the person accountable for the engagements you would join. Ask about the pod structure, how engagements are staffed, what percentage of the team's week is customer-facing, and what the last engineer to hold this seat spent their first ninety days doing. The answers calibrate every later conversation you have with the company.
 
+## Questions to ask in a screen
+
+Bring three to five questions and let the screener's answers guide follow-ups. Questions that consistently read well, drawn from the guides in this collection:
+
+- "What does the interview loop for this role look like, and which round carries the most weight?" - practical; also tells you what to rehearse.
+- "What travel pattern does this team actually run - weekly, monthly, quarterly waves?" - role realism on your side of the table.
+- "How are engagements staffed, and would I be solo on a customer site or part of a pod?" - signals you understand engagement structure; see [where FDEs work](../role/04-where-fdes-work.md) for employer archetypes that differ here.
+- "After a pilot hands over, who carries the pager, and how does that transition work?" - the handover question; it recurs in every round and reads well in all of them.
+- "What distinguishes the engineers who thrive on this team from the ones who struggled?" - invites a concrete answer that is more useful than any policy statement.
+
+Compensation questions belong in the recruiter screen and offer conversations, not the hiring manager screen. Loop-structure and team questions belong everywhere.
+
+## Red flags to avoid, and to watch for
+
+Red flags you can commit in a screen, each of which maps to a real filter:
+
+- Describing the role in purely technical terms with no mention of customers, travel, or operators.
+- Inventing travel enthusiasm or a compensation position you cannot defend with a source.
+- Speaking about a past customer or employer in blame terms; screens extrapolate this to your next customer.
+- Reciting memorized answers; screeners hear hundreds of candidates and pattern-match scripted responses quickly.
+- Having no questions at the end; it reads as low information gathering, which is the core FDE skill.
+
+Red flags to watch for on the other side of the table, worth recording while the process is fresh:
+
+- No straight answer on travel percentage or on-call expectations after two direct asks.
+- A loop that cannot be described in stages or durations.
+- Pressure to give a compensation number before the level or scope is discussed.
+- A hiring manager who describes customers primarily as obstacles.
+
+## Preparation checklist
+
+Work through this list the day before a scheduled screen; each item is a rehearsal, not a review:
+
+- [ ] I can deliver a ninety-second background summary that names the customer boundary of my work
+- [ ] I can state my motivation for the role from a specific incident in my own experience
+- [ ] I know my honest travel ceiling and can state it as a boundary with a question attached
+- [ ] I have researched the compensation band from a dated source and can name a defensible range
+- [ ] I have one engagement walkthrough compressed to three minutes with a real constraint in it
+- [ ] I have three questions that are not answerable from the company website
+- [ ] I have written down the answers I receive, with dates, so offer-stage conversations can reference them
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - where screens sit in the full loop and what each later round tests
