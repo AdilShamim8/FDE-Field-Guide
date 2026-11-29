@@ -72,16 +72,14 @@ Transforming ambiguous executive conversations into binding, testable engineerin
 - **The "Demo vs Production Delta"**: Forensic analysis of why curated sandbox data kills 95% of enterprise pilots (The MIT NANDA Report reality).
 - **Source-backed discovery exercise**: Current CFPB categorical metadata and the bounded local ETISE contract; Bitext is excluded from real-only evidence because its publisher describes hybrid synthetic generation.
 
-### 3. [Communication and Technical Storytelling: The Bilingual Engineer](03-communication-and-storytelling.md)
-Bridging the communication chasm between C-Suite ROI and low-level Linux/cloud systems:
-- **The Bilingual Translation Lexicon**: A structured translation matrix mapping engineering realities (TLS proxies, sequential table scans, p99 token bloat, idempotency keys, Pydantic reflection, backoff jitter) directly into executive business impact ($350k fine avoidance, operational velocity, regulatory compliance).
-- **The Written-First Executive Suite**:
-  - *The 5-Line BLUF Status Email*: Barbara Minto's Pyramid Principle applied to weekly updates; scannable in 15 seconds.
-  - *The 1-Page Technical Decision Record (TDR)*: Capturing context, decisions, consequences, and alternatives considered & rejected.
-  - *Google SRE Bad-News Broadcast*: Delivering incident updates within 60 minutes across Facts, Business Impact, Remediation, and Next Update.
-- **The 5-Act Live Technical Demo Framework**: Act 1 (The Quantified Context Hook - 30s) $\rightarrow$ Act 2 (Ground-Truth Ingestion - 2m) $\rightarrow$ Act 3 (The Edge-Case & Failure Recovery Maneuver - 3m) $\rightarrow$ Act 4 (The Empirical Scorecard - 2m) $\rightarrow$ Act 5 (The Explicit Decision Ask - 1m).
-- **Explaining Probabilistic AI Systems**: Demolishing the "95% accuracy" myth; replacing abstract percentages with concrete case volumes (e.g., 425 autonomous vs 75 human review) and guaranteed deterministic safe fallbacks.
-- **Constraint-First Architecture Whiteboarding**: Overcoming customer engineer "Not-Invented-Here" (NIH) defensiveness by drawing their boundaries and honoring their infrastructure first.
+### 3. [Communication with Engineering Evidence](03-communication-and-storytelling.md)
+Bridging the gap between what an implementation proves and what a stakeholder needs to decide, using writing that survives challenge:
+- **The translation habit**: restating engineering observations as consequences and stated limits rather than guarantees.
+- **The decision brief**: a one-page structure a reviewer can challenge, with context, decision, negative consequences, and rejected alternatives.
+- **Weekly and incident communication**: separating completed work, blockers, next actions, and decisions needed, with exact timestamps and stated measurement boundaries.
+- **The live demo framework**: five acts - quantified context, ground-truth ingestion, the failure maneuver, the scorecard with its evidence status, and the explicit decision ask.
+- **The one-page decision record**: the writing discipline behind durable technical decisions, linking the executable and its tests.
+- **Explaining probabilistic systems**: case volumes and deterministic fallbacks instead of accuracy percentages, with no zero-hallucination promises.
 
 ### 4. [Stakeholder Management & Organizational Dynamics](04-stakeholder-management.md)
 Navigating enterprise politics, aligning conflicting departmental incentives, and managing shadow approvers:
