@@ -26,6 +26,24 @@ Recruiter screens are short, scripted, and logistics-heavy. Answer in your own w
 
 A note on format: recruiter screens are often the place where an accent, video quality, or connection matters least and preparation matters most. The person on the other end talks to hundreds of candidates a month; crisp, honest, structured answers are rare and stand out.
 
+## Compensation, travel, and timeline questions
+
+Compensation questions end more screens than they should, usually through one of three mistakes: anchoring yourself low, refusing to engage at all, or inventing a number you cannot defend. We recommend a two-step approach. First, research the band before the call from dated sources such as the [compensation chapter](../job-market/02-compensation.md) and the employer's own published ranges where they exist; its figures carry sources and dates and change over time. Second, when asked early, defer once with a reason, then answer with a range on the next ask: "I would rather understand the level first - for the right level I am flexible, and based on my research for this market a range of X to Y is where I would expect to land."
+
+Travel questions deserve the same honesty. Published postings in the repository's market sample list travel requirements explicitly, and practitioner guides consistently describe onsite discovery weeks as core to the role rather than exceptional. State what you can sustain, ask what the actual pattern is, and write the answer down; the gap between "up to 25% travel" in a posting and "every other week in a hotel" in reality is a question worth resolving before an offer, not after.
+
+One more screen habit worth practicing: never answer a compensation or travel question with a bare number or a bare yes. Pair every number with a source ("based on my research of this market") and every travel commitment with a boundary ("up to two weeks a month works; more than that I would want to discuss the engagement pattern"). Boundaries stated early read as field judgment; boundaries discovered late read as bait-and-switch on both sides.
+
+## The hiring manager screen
+
+The hiring manager screen sits between the recruiter call and the technical loop, and it weights differently: less logistics, more role judgment. The person on the call will likely be your future lead or the deployment lead for the region, and they are listening for whether you can be sent into a customer room alone. Expect three things (pattern, not law):
+
+- A walkthrough request - "tell me about an engagement you owned end to end." Choose one with a real constraint: an air-gapped network, a hostile stakeholder, a legacy integration, a rollback. Narrate it as situation, decision points you personally made, measured outcome, and what you changed so the failure class could not recur. The full story structure is [STAR+P in behavioral rounds](05-behavioral.md); the screen version is the same skeleton compressed to three minutes.
+- A scenario probe - a short "what would you do if" question, for example "the customer sponsor is pressing to go live and security review has not started." The screen version does not need a perfect answer; it needs the shape of one: acknowledge the business driver, hold the boundary, propose a phased path. The full scenario practice lives in [customer scenarios](04-customer-scenarios.md).
+- Your questions - the manager is evaluating whether your questions show field sense. Asking "what does the handover to customer ops look like on your last engagement" or "what happened on your most recent failed pilot" signals that you understand the job. Asking only about promotion ladders and tech stack signals that you do not.
+
+A hiring manager screen is also your best early due-diligence window. You are talking to the person accountable for the engagements you would join. Ask about the pod structure, how engagements are staffed, what percentage of the team's week is customer-facing, and what the last engineer to hold this seat spent their first ninety days doing. The answers calibrate every later conversation you have with the company.
+
 ## Related documents
 
 - [Interview process](01-interview-process.md) - where screens sit in the full loop and what each later round tests
