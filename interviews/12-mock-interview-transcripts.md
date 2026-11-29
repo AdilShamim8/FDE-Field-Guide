@@ -100,6 +100,30 @@ The story ends with a permanent change and an accurate ownership split: the fix 
 
 What this transcript demonstrates: measured claims with a stated basis, personal ownership of the failure without self-flagellation, a prevention beat that changes the system rather than the person, and precise I/we attribution. Where candidates lose this round: numbers that grow under follow-up, blame routed to the partner's format change, and stories that end at the fix with nothing permanent after it.
 
+## Transcript 5: the debrief
+
+Situation: the two interviewers and the hiring manager meet the same afternoon. The candidate is the one from transcripts 1 through 4. What to watch: evidence read before opinions, a score discrepancy investigated instead of averaged, and the floor check deciding the outcome.
+
+- Interviewer A (coding): "Strong hire from me. Evidence: three constraint questions before typing, defect ledger with bounded categories, tests ran, and the closing production-debt narration named streaming and alertable ledgers with priorities. The one gap - the dedupe key was full-row, which I noted, and they self-corrected it in the closing narration unprompted."
+
+- Interviewer B (scenario): "Hire, not strong. The Montreal round was solid - validated the driver, unpacked the evaluation-coverage iceberg, dated close. But when the director pushed a second time on the date - 'can you at least pilot it live on the tenth' - they conceded a same-day pilot on ten tickets. It recovered well, but that first instinct under repeat pressure was a small yes where the architecture said no. I wrote it as evidence: 'conceded a live pilot under repeated date pressure before scoping the eval set.'"
+
+- Hiring manager: "Is that a floor failure on composure or scope discipline, or a strong candidate under pressure with one recoverable slip? Talk me through the floor question."
+
+- Interviewer A: "The recovery is what keeps it off the floor for me - they bounded the pilot to ten tickets and a labeled set within two minutes of conceding. A floor failure is the candidate who stays conceded."
+
+- Interviewer B: "Agreed on the floor. It keeps them at hire on my card; the slip is real evidence, so I do not want it averaged away either."
+
+- Hiring manager: "Behavioral?"
+
+- Interviewer A: "Strong hire. The six-figures claim survived the follow-up with a stated basis, ownership was clean, prevention beat was concrete and is now team-owned. That is the honest-uncertainty signal and the ownership signal in one story."
+
+- Hiring manager: "Then the decision rule: floors - technical depth passes clearly, deployment realism passes on the design narration and the debt priorities, communication and composure pass with the noted slip. No floor failures, one strong-hire axis, one hire axis. Outcome: hire, with the concession written into the feedback so the onboarding lead can coach scope-holding under repeat pressure in the first quarter. Anyone want to argue strong hire overall?"
+
+- Interviewer B: "Not with my own evidence on the table. Hire."
+
+What this transcript demonstrates: evidence read before opinions, a discrepancy discussed as a measurement question rather than a personality contest, the floor check doing the actual work, and specific feedback recorded against a development plan. This is the mechanism every other transcript feeds; candidates who understand it stop trying to win rounds and start producing evidence. The debrief structure follows the protocol in [designing FDE loops](11-designing-fde-interview-loops.md).
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
