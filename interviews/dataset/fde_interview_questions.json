@@ -864,5 +864,105 @@
     "evidence_status": "curated_practice_company_attribution_unverified",
     "audited_on": "2026-11-29",
     "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-DISC-008",
+    "stage": "Discovery & Decomposition",
+    "question": "You have two weeks of onsite access and a list of forty candidate workflows. How do you choose the one to pilot?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Prioritization under discovery constraints; selection filters with stated criteria; converting breadth into a ranked scorecard the sponsor can challenge",
+    "senior_response_playbook": "I choose with filters, not intuition, and I show the ranking. Every workflow gets scored on four axes I can gather in two weeks: volume of language-heavy work per day, pain per occurrence measured by the operator's own words, data accessibility within the access window, and blast radius if the pilot errs - human-review-tolerant beats writeback-critical for a first slice. The scorecard goes to the sponsor with the ranking visible, because a filter they can challenge is a decision they co-own, and because the second and third rows become the roadmap rather than orphaned ideas. The pilot pick is the top row that also satisfies one non-negotiable: a named operator who volunteered to work with us, since a pilot without a willing operator is a demo with extra steps. Two weeks means I stop scoring when the top row is stable, not when all forty are scored - the purpose is a defensible choice, not a complete census.",
+    "red_flag_response": "Picks the workflow the loudest executive mentioned, scores nothing, or produces a ranking with no visible criteria that the sponsor cannot audit or challenge.",
+    "scoring_rubric": {
+      "strong_hire": "States the four filters, shows a challengeable scorecard, requires a named volunteer operator, and stops when the top row stabilizes.",
+      "hire": "Uses sensible criteria and ranks honestly but presents the conclusion without the visible scoring the sponsor can interrogate.",
+      "no_hire": "Chooses by seniority of requester or personal preference; no criteria; no operator; the forty-workflow list goes unused."
+    },
+    "primary_source": {
+      "author": "Om Bharatiya",
+      "title": "Forward Deployed Engineer (FDE) x AI - Interview Guide",
+      "url": "https://github.com/ombharatiya/AI-Engineer-Interview-Questions/blob/main/15-role-guides/forward-deployed-engineer.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-TECH-006",
+    "stage": "Coding & Practical Integration",
+    "question": "Design the interface for a service the customer's operators will call from scripts. What does the API contract promise, and what does it deliberately not?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "API design for operator callers; explicit contract boundaries in errors and idempotency; designing for scripting rather than UI consumption",
+    "senior_response_playbook": "The contract promises three things and refuses to promise two. Promised: idempotency on every mutating call via a client-supplied key, so a retried script is safe; errors that are structured and machine-actionable, with a stable code, a human-readable message, and a remediation hint the operator's script can branch on; and versioned fields, because scripts outlive schemas. Deliberately not promised: wall-clock latency, because operator scripts tolerate seconds and promising latency invites paging thresholds we do not control; and semantic stability of outputs, because classifications and drafts are model products whose quality is governed by the evaluation regime, not the API. I would document both exclusions in the API reference with the pointer to the quality metrics endpoint, because the worst operator experience is discovering an unpromised boundary by surprise. Every response includes the request id; every error includes the exact input fragment that failed, truncated, never the whole payload.",
+    "red_flag_response": "Promises latency and accuracy in the API contract, returns stack traces as errors, or designs the interface around a UI rather than script callers.",
+    "scoring_rubric": {
+      "strong_hire": "Idempotency keys, structured branchable errors, versioned fields, and two explicitly documented non-promises with pointers to where quality is actually governed.",
+      "hire": "Solid contract mechanics but latency or output-quality boundaries remain implicit rather than documented exclusions.",
+      "no_hire": "Promises what the system cannot guarantee, leaks internals in errors, or designs for a nonexistent UI."
+    },
+    "primary_source": {
+      "author": "Alexey Grigorev",
+      "title": "AI Engineering Field Guide: FDE Responsibilities and Skills Analysis",
+      "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/main/role/06-fde.md",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-SYS-006",
+    "stage": "System Design & Architecture",
+    "question": "Your platform serves ten customers, each with a separate deployment. A security patch must reach all of them within two weeks. Design the upgrade path.",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Fleet upgrade architecture; version skew management across customer estates; coordination of change freezes and approval windows into a rollout plan",
+    "senior_response_playbook": "I design for fleet drift as the norm. First, inventory: a version dashboard per deployment, refreshed by the deployments themselves, so the fleet's patch state is measured rather than remembered. Second, the upgrade artifact is one tested, signed unit - a pinned image plus a migration and its rollback - because ten customers receiving ten slightly different patches is the failure mode this question is really about. Third, sequencing: internal staging, then the customer whose change calendar is open, then the rest in a wave schedule that respects each estate's freeze windows; the two-week clock is met by starting with the calendar, not the urgency. Fourth, the rollout lever: each site upgrades on a command its own operator runs from the runbook, because deployments we can only patch by driving them ourselves are deployments we cannot patch ten of in parallel. Verification closes the design: post-upgrade health checks report to the dashboard, and any site that misses the window is escalated by day ten, not discovered at day fifteen.",
+    "red_flag_response": "Designs a push-based patch process that ignores customer change freezes, has no version inventory, or discovers the two-week deadline slipped only after it slips.",
+    "scoring_rubric": {
+      "strong_hire": "Measured fleet inventory, one signed upgrade unit with rollback, freeze-aware wave sequencing, operator-run upgrades, and a dashboard-verified clock.",
+      "hire": "Sound wave design but the fleet state is assumed rather than measured, or rollback is mentioned without the drill that proves it.",
+      "no_hire": "Big-bang fleet push, no version visibility, no per-estate calendar respect, or no verification before declaring the patch landed."
+    },
+    "primary_source": {
+      "author": "YagyanshB",
+      "title": "Google Forward Deployed Engineering Interview Prep Guide",
+      "url": "https://github.com/YagyanshB/google-fde-interview-guide",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
+  },
+  {
+    "id": "FDE-CUST-005",
+    "stage": "Customer Simulation & Role-play",
+    "question": "Mid-engagement, your sponsor is replaced in a reorg. The new VP has never heard of your project and questions its budget in your first meeting. What is your play?",
+    "tested_at": [
+      "Authored practice record, no company attribution"
+    ],
+    "core_signal": "Sponsorship loss recovery; re-earning a mandate with evidence rather than history; converting an existential threat into a re-scoped decision",
+    "senior_response_playbook": "The reorg deleted my mandate, not the work, and the new VP's question is legitimate: they are being asked to fund something they did not choose. My play is to bring the decision inputs, not the project history. In that first meeting I listen to what they are being measured on - reorgs put new leaders under new metrics - and I ask for thirty minutes to show the engagement against those metrics. That thirty minutes is the demo I should already be able to run: the quantified problem from the original brief, the current measured state, the remaining cost and time to the committed outcome, and the two exit options - continue to the committed milestone, or stop now with the artifacts handed over cleanly. No sunk-cost framing, no schedule worship; the VP gets a real choice. I also line up the operational sponsor underneath - the director whose team the work serves - because mandates that survive reorgs are the ones with a beneficiary who can defend the outcome in the new org's language. And I write the outcome into the engagement record the same day, whatever it is, because an undocumented re-scope is the next meeting's misunderstanding.",
+    "red_flag_response": "Defends the project's history and prior approvals as if they bind the new sponsor, escalates to the old sponsor's allies, or hides the engagement's status until the new VP finds out from someone else.",
+    "scoring_rubric": {
+      "strong_hire": "Reframes around the new VP's metrics, presents continue-or-stop with real numbers, cultivates the operational beneficiary, and documents the re-scope decision the same day.",
+      "hire": "Engages the new sponsor honestly with status and options but leads with project history or leaves without a documented decision.",
+      "no_hire": "Treats the prior mandate as binding, goes around the new VP, or lets the project continue informally with no re-earned sponsorship."
+    },
+    "primary_source": {
+      "author": "Nehal Vyas",
+      "title": "Forward Deployed Engineer Interview Questions & Answers",
+      "url": "https://fde.hinehal.com/blogs/fde-interview-questions",
+      "verified_date": "2026-11-29"
+    },
+    "evidence_status": "curated_practice_company_attribution_unverified",
+    "audited_on": "2026-11-29",
+    "attribution_scope": "tested_at carries no company attribution for these records; responses and rubrics are authored practice material added in the 2026-11-29 expansion"
   }
 ]
