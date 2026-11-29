@@ -92,6 +92,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Distribution shift | Live input drifting from the data a system was validated on. | A new document type appears in Monday's queue and the classifier's confidence quietly drops. |
 | Traffic shadowing | Sending a copy of live traffic to a candidate system without acting on its output. | Compare shadow routing decisions against production outcomes before promotion. |
 | Smoke test | A minimal end-to-end check that the pipeline still runs at all. | Runs before the golden set; it catches breakage, not quality loss. |
+| Blast radius | The set of users, data, and processes one failure can affect. | One shared credential across tenants maximizes it; per-tenant isolation bounds it. |
+| Post-mortem | A written incident analysis of timeline, causes, and permanent fixes, without blame. | The prevention beat of an incident story is a post-mortem's remediation section. |
+| Data contract | An agreed schema, semantics, and change process between a producer and consumer. | Upstream format drift violates it; a replayed contract test detects it in CI. |
+| Adjudication | Resolving label disagreements by a documented rule and a named decider. | Golden-set disagreements get resolved once and recorded, not re-argued per run. |
+| Confusion matrix | A table of predicted versus actual classes showing where errors concentrate. | Accuracy hides the expensive cell; the matrix shows which misclassification the review queue catches. |
 
 ## Trust and data
 
