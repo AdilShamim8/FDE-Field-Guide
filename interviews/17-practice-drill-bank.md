@@ -20,6 +20,22 @@ Every drill follows the same protocol, which is the point - the protocol transfe
 - Schema gate, fifteen minutes - prompt: given a JSON payload with two planted schema violations, write the validation that rejects both and a rejection report an operator could action. Standard: rejections carry a reason and the offending field, not just a boolean. Failure marker: a bare exception - operators cannot page on tracebacks.
 - Narration under load, ten minutes - prompt: take any code you wrote more than a month ago and explain it aloud for five minutes while recording, stating one trade-off per design decision you can find. Standard: at least three trade-offs stated, zero silent decisions. This drill has no right answer; it builds the behavior every other drill is scored on.
 
+## Design drills
+
+Run these on paper, aloud, in forty-five minutes, with the ten constraint probes from [system design](03-system-design.md) spoken before any box is drawn:
+
+- Two-operator deployment - prompt: a classification service for a nine-hundred-person back office with two operators, a change freeze from November through January, and an audit in the spring. Deliver the topology, the rollout stages, and the rollback trigger on one page. Standard: every component can be operated by two generalists; the design names who pages whom. Failure marker: any component that requires a specialist to babysit - reread the lean-ops blueprint in [system design](03-system-design.md).
+- Capacity arithmetic, twenty minutes, no notes - prompt: compute vector memory for one hundred thousand chunks at 1,536 dimensions, then monthly token cost for five queries per second at four thousand tokens per request, and state one architectural consequence of each number aloud. Standard: the arithmetic is reproducible on paper and each consequence is a design decision, not an observation. Failure marker: hand-waving - the numbers in [system design](03-system-design.md) exist precisely to make this drill pass on paper.
+- Boundary map, fifteen minutes - prompt: given a pipeline that reads from a customer database and calls an external model API, draw every data flow and label what leaves the customer boundary, in which direction, under whose approval. Standard: the map includes telemetry and logs, not just the request path; those are the flows candidates forget and CISOs do not.
+
+## Scenario drills
+
+Run these with a peer if available and a recording if not. The persona must stay in character for the full drill; breaking character to debate is how scenario practice stops measuring anything:
+
+- The repeated ask, twenty minutes - persona: a sponsor who asks the same scope addition three times, in three different framings, each friendlier than the last. Standard: the third answer is as bounded as the first, and each answer ends with a dated next step. This drills the exact slip in the [scenario transcript](12-mock-interview-transcripts.md): concession under repetition.
+- The silent stakeholder, fifteen minutes - persona: an ops lead who says almost nothing beyond "we will see" while you walk through a handover plan. Standard: at least four distinct questions asked before any plan is asserted, and the drill ends with the stakeholder's single real objection surfaced. Silence is the most common real-world stakeholder behavior and the least practiced one.
+- The number under fire, ten minutes - persona: an executive who challenges a figure you quoted twice, with "are you sure?" and then "that seems low." Standard: the figure's basis is restated calmly both times, with its measurement boundary; the number does not grow under pressure. This drills the honest-uncertainty floor from [selection signals](10-selection-signals-and-rubrics.md).
+
 ## Related documents
 
 - [Coding and technical rounds](02-coding-and-technical.md) - the round the coding drills rehearse
