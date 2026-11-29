@@ -74,6 +74,15 @@ auto-sends; every draft goes to a human reviewer."
 
 Reviewers read the "What it does not do" section first, because it is the credibility test: candidates who state boundaries precisely are believed everywhere else in the document. The [reference project's README](reference-project/README.md) and [dataset provenance](reference-project/evals/DATASET_PROVENANCE.md) are the working examples this skeleton abstracts.
 
+## Walk a reviewer through a live demo
+
+A portfolio walkthrough is a demo with a technical reviewer as the audience, and the same five-act structure applies: quantified context, ground-truth ingestion, the failure maneuver, the scorecard with its boundary, and the explicit ask. The full framework lives in [the live demo framework](../skills/03-communication-and-storytelling.md); the portfolio-specific additions:
+
+- Rehearse the failure maneuver hardest - reviewers probe exactly where demos break, and a candidate who breaks their own system on purpose and shows the ledger turns the probe into a strength.
+- Time-box to the reviewer's attention: ten minutes of demo, then questions; the question phase is where senior candidates are actually scored.
+- Have the commands printed - a reviewer watching you hunt through shell history is gathering evidence about the operator experience of your repository.
+- Close by handing over the repository: "clone it, run these two commands, the tests and the eval both execute" - and make sure both do, from a clean clone, before the interview.
+
 ## Related documents
 
 - [Reference project](reference-project/README.md) - runnable implementation and limits
