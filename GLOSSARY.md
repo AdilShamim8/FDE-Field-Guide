@@ -69,6 +69,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Vector database | Storage that indexes embeddings for nearest-neighbor lookup. | Enforce document permission filters at query time; a flat index leaks access control. |
 | Semantic cache | Reusing responses for semantically similar requests instead of calling the model again. | Cache hits must be measured against the golden set, not assumed safe. |
 | LLM-as-judge | Using a model to score outputs against a rubric. | Calibrate against human labels and report agreement; an uncalibrated judge is an opinion with decimals. |
+| Router | Logic that sends each request to a model tier or handler based on confidence and cost. | Lightweight model first, escalate on failed validation; the routing rule is a decision record. |
+| Guardrail | A deterministic check that constrains model output before it reaches a user or system. | Reject any reply citing a document not in the retrieved set; the check is code, not a prompt. |
+| Hallucination | Fluent output that is not grounded in any source the system retrieved. | Contained by citation requirements and refusal paths, not by promising a zero rate. |
+| Chunking | Splitting long documents into retrievable pieces, usually with overlap. | Overlap preserves context at boundaries; chunk size is an eval-tuned parameter, not a default. |
+| Reranker | A second-stage model that reorders retrieved candidates by relevance. | Retrieve wide with cheap vectors, rerank narrow with the expensive scorer. |
 
 ## Evaluation and failure handling
 
