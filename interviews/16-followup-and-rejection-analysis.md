@@ -33,6 +33,21 @@ Recruiters state timelines that slip, and candidates interpret silence as signal
 
 While waiting, do preparation that survives any outcome: run one drill from the practice bank each week, keep the story inventory warm, and log any new process in the same notebook as the debriefs so that patterns across loops become visible. Interviewing is a measurement process with noise; the notebook is how you separate your signal from the noise over more than one loop.
 
+## Rejection analysis
+
+A rejection is a data point about one loop, collected under time pressure, by a committee you could not see. The worksheet below extracts what is reliably extractable and discards the rest. Complete it once, within a week, while the debrief is still specific:
+
+- [ ] The stated reason, quoted exactly - specific feedback ("we wanted more depth on rollout planning") is actionable; generic feedback ("went with someone more senior") is policy language, not diagnosis. Record both, act only on the first kind.
+- [ ] The round I felt least prepared in, cross-checked against the debrief's repeated probes - repeated probes mark the committee's actual doubt.
+- [ ] My self-assessment score before the loop, from [selection signals](10-selection-signals-and-rubrics.md), and the row I flagged as weakest - did the loop's feedback land on that row? If yes, the instrument measured what it said it measured, and the fix is known. If no, the more likely story is a floor you could not see from inside the round; find it in the debrief notes or accept it as unmeasured.
+- [ ] One exchange I would rerun differently, written as a script improvement - not "be more confident", but the specific sentence order: acknowledge first, then the trade-off, then the question.
+- [ ] One preparation input to change for the next loop - a missing drill, a story without a number, a research pass skipped. One, not five; changing five inputs at once destroys the measurement.
+- [ ] Whether to ask for a call - if the feedback was specific and the process was respectful, a short thank-you reply that references it keeps the relationship warm for the requisition that reopens in six months.
+
+## Reapplying
+
+Practitioner accounts and this repository's market data agree on one point: FDE demand is ongoing while individual requisitions open and close. A rejection from a requisition is not a rejection from an employer. We recommend reapplying when a materially similar role reopens and something material has changed: a stronger artifact in the [portfolio](../portfolio/README.md), the weak row from the worksheet demonstrably moved, or a new internal referral. Reapplying with nothing changed measures the same candidate again and should be expected to return the same answer; reapplying with a changed measurement is a new experiment, and committees generally treat it that way.
+
 ## Related documents
 
 - [Preparation schedule](13-interview-prep-schedule.md) - the day-of playbook that ends in the same-day debrief
