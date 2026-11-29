@@ -24,6 +24,10 @@ Practice engineering decisions, customer discovery, and clear explanations of wo
 18. [Story inventory worksheet](18-story-inventory-worksheet.md) - eight story slots, calibration, and the follow-up pressure test
 19. [Onsite and remote loop logistics](19-onsite-and-remote-loop-logistics.md) - remote setup, onsite travel, and between-round recovery
 
+## Templates
+
+Fill-in [worksheets](templates/README.md) implement the debrief, scorecard, story, follow-up, and drill chapters: copy them and complete them the same day the event happens.
+
 ## Dataset and checks
 
 The [question dataset](dataset/fde_interview_questions.json) contains 37 curated practice records. Its historical `tested_at` lists are unverified company attributions, and `verified_date` is a legacy declaration, not an event record. The sixteen records added on 2026-11-29 carry no company attribution in `tested_at` and are marked as authored practice. Read the [dataset status](dataset/README.md) before reusing it as research.
