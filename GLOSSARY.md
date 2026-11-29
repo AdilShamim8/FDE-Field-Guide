@@ -113,6 +113,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Rollback | A planned action to return a release or change to a known acceptable state. | Specify what happens to data and in-flight work rather than assuming a code rollback reverses every effect. |
 | Runbook | Instructions for an operator to execute and verify a defined operating or recovery task. | Include actual commands, expected results, failure paths, and escalation contacts. |
 | Handover | Transfer of operating knowledge and responsibility with explicit ownership and acceptance. | Have another person reproduce the instructions and record remaining limits. |
+| SOW | Statement of work: the agreed scope, deliverables, acceptance criteria, and timeline for an engagement. | A change memo amends it; a verbal yes does not. |
+| PoC | Proof of concept: a timeboxed experiment with a falsifiable hypothesis and a decision date. | Ends in a written go or no-go; a PoC with no decision is scope drift. |
+| PRR | Production readiness review: a gate that verifies operational, security, and quality checks before launch. | Waivers expire; a waived item reverts to open work on its date. |
+| RACI | A responsibility map labeling who is responsible, accountable, consulted, and informed. | Name one accountable person per decision; two means none. |
+| ETISE | The deterministic teaching service in this repository's reference project. | Has no LLM, embeddings, or authentication; its scores are regression checks, not quality claims. |
 
 ## How to use the terms
 
