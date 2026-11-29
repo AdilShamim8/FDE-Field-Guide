@@ -219,6 +219,31 @@ Every high-severity incident must produce an auditable post-mortem document with
 **Permanent Remediation**: A token manager with a shared cache, proactive refresh at roughly 80% of TTL, and a per-credential lock. The retry exercise in [`interviews/code/resilient_client.py`](../interviews/code/resilient_client.py) shows the jittered-retry primitive; the lock and shared cache are deployment-side additions, not properties of that exercise.
 
 
+## 5. Database and Concurrency Failures
+
+### Failure 5.1: Connection Pool Starvation Under Peak Load
+
+**Tell**: Request latency climbs in steps rather than gradually; logs show pool-exhaustion or connection-acquisition timeouts while the database itself reports low CPU; `pg_stat_activity` (or the equivalent) shows long-running transactions holding connections.
+
+**Root Cause**: The pool was sized for average concurrency while the workload is bursty, or a code path leaks connections (a missing context manager, a held transaction during a slow external call). A leaked or long-held connection is invisible until peak traffic arrives, when the pool runs out.
+
+**Immediate Containment**: Set a connection-acquisition timeout so requests fail fast and visibly rather than queueing silently; identify the holders with `pg_stat_activity` and terminate the long-running transactions; temporarily reduce the pool max if the database is the bottleneck rather than the pool.
+
+**Permanent Remediation**: Fix the leak (every acquisition in a context manager, verified by a test that saturates the pool and asserts release), size the pool from measured peak concurrency, and keep external calls outside transactions. The defect-ledger habit applies: log acquisition wait times as a metric so the next regression is visible before the pool empties.
+
+**Runnable Reference**: The bounded-cache and replay-state tests in [`interviews/code/`](../interviews/code/) demonstrate the local equivalent - asserting bounded resources rather than trusting them.
+
+### Failure 5.2: Deadlocks and Lock Contention on Writeback
+
+**Tell**: The database reports deadlock detections, or throughput collapses while queries wait on locks; retries make it worse; the writeback path is the common denominator.
+
+**Root Cause**: Two writers taking the same locks in different orders (invoice then line items versus line items then invoice), or a hot row every worker must touch (a counter, a status row). Retry storms on a hot row are the queue-starvation pattern from failure 2.2 with row locks as the queue.
+
+**Immediate Containment**: Pick one canonical lock order and apply it everywhere; shorten the transaction (commit between independent updates) so locks are held briefly; back off retries with jitter so contending workers do not re-collide on schedule.
+
+**Permanent Remediation**: Single-writer or batching for hot rows (one worker drains a queue and writes in one transaction), optimistic concurrency with version columns where applicable, and a deadlock regression test that runs the two orderings concurrently and asserts one completes. Record the chosen lock order in a decision record so the next integration does not re-invent it differently.
+
+
 ## Related Documents
 
 - [Debugging Methodology](01-debugging-methodology.md) - the 7-step incident response process
