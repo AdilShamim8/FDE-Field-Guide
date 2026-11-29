@@ -54,6 +54,26 @@ At minute fifty, tests run green on the sample, and the candidate closes: "What 
 
 What this transcript demonstrates: constraint questions before code, an auditable defect ledger with bounded categories, tests executed live, and a closing production-debt narration with priorities. The minute counts follow the [vibe-coding timebox](02-coding-and-technical.md). Where candidates lose this round: typing immediately, dropping malformed rows silently, and ending without running anything - each of those maps to a floor signal in [selection signals](10-selection-signals-and-rubrics.md).
 
+## Transcript 3: the customer scenario round
+
+Situation: a forty-five-minute role-play. The interviewer plays a customer product director. Context: an English-language ticket extraction pipeline is ten days from steering-committee sign-off, and the director wants a French-language lane added because the Montreal support team just came under the same contract. What to watch: validation before trade-off, the hidden iceberg unpacked without condescension, and the dated close.
+
+- Interviewer (as director): "Great news, the extraction quality is solid. Small ask before the sign-off - the Montreal team is now ours, their tickets are in French, can we just route them through the same pipeline next week? It is the same model, it speaks French, right?"
+
+- Candidate: "Partly, and that is worth unpacking, because the cheap part is the model and the expensive part is everything around it. Before I answer - are the Montreal tickets in French only, or mixed French and English from the same agents? And is the sign-off on the tenth covering Montreal volume, or English only?"
+
+- Interviewer: "Mixed, from what I have seen. And the sign-off is English-only - Montreal is my initiative, there is appetite for it."
+
+- Candidate: "Then here is the honest shape of it. The model will handle French text, yes. What it will not handle for free is our guarantee: the extraction schema, the priority rules, and the escalation terms in our validation set are English-only, so a French ticket that misses a priority classification would fail silently rather than loudly. That is the actual risk of just routing it - not that the model crashes, but that it quietly returns worse results and we discover it from a Montreal escalation in three weeks."
+
+The candidate validated the business driver (Montreal is the director's initiative), then converted a technical risk into an observable failure mode. No lecture, no refusal yet.
+
+- Candidate: "What I would do instead: keep the tenth's sign-off exactly as scoped - English lane, no change. In parallel this week I build a French lane behind a flag with a separate validation set of maybe two hundred Montreal tickets we label with the team lead, a translation-aware defect ledger, and a routing rule that sends anything the French lane cannot confidently parse to human review instead of the model's best guess. That gives you a real French capability to show the steering committee as a roadmap item with a date, not a silent regression in a signed-off system. Can I get an introduction to the Montreal team lead this week to start the labeling?"
+
+The close asks for a concrete introduction with a date, which is the strongest ending available in this round. The structure follows the four-phase pattern in [customer scenarios](04-customer-scenarios.md).
+
+What this transcript demonstrates: validation before trade-off, the hidden iceberg (evaluation coverage, not model capability) unpacked in the customer's terms, scope protection framed as delivery protection, and a dated next step. Where candidates lose this round: saying yes to the ask because the model "speaks French", or refusing on scope-creep grounds without engaging the business driver.
+
 ## Related documents
 
 - [Recruiter and hiring manager screens](09-recruiter-and-hiring-manager-screens.md) - the filters this transcript practices
