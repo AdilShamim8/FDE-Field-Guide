@@ -15,7 +15,7 @@ Evidence and implementation review: 2026-10-09; beginner curriculum and selected
 
 ## Glossary, roadmap, and website
 
-- [FDE glossary](GLOSSARY.md) - 51 terms with plain definitions and examples covering customer delivery, integrations, AI, evaluation, trust, and operations.
+- [FDE glossary](GLOSSARY.md) - 76 terms with plain definitions and examples covering customer delivery, integrations, AI, evaluation, trust, and operations; the 2026-11-29 expansion adds terms used across the guide that were previously undefined.
 - [FDE roadmap](ROADMAP.md) - six stages with retained work and exit checks, connecting the beginner lessons, 90-day plan, 24-week plan, and expert practicum.
 - [Website](index.html) - open the self-contained learning portal in a browser; lesson and chapter links lead to the repository.
 
