@@ -1,6 +1,6 @@
 # Curated interview practice dataset
 
-Reviewed 2026-10-09; expanded 2026-11-29 with sixteen additional authored records. [fde_interview_questions.json](fde_interview_questions.json) contains 33 authored practice records with stages, suggested responses, red flags, and proposed rubrics. The added records declare no company attribution in `tested_at`; their `audited_on` records the expansion review date. Published practitioner references informed the collection. Event-level transcripts, participant permission, source quotations, and company-approved rubrics are absent.
+Reviewed 2026-10-09; expanded 2026-11-29 with sixteen additional authored records. [fde_interview_questions.json](fde_interview_questions.json) contains 37 authored practice records with stages, suggested responses, red flags, and proposed rubrics. The added records declare no company attribution in `tested_at`; their `audited_on` records the expansion review date. Published practitioner references informed the collection. Event-level transcripts, participant permission, source quotations, and company-approved rubrics are absent.
 
 ## Evidence status
 

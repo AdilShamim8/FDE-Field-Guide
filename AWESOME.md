@@ -159,7 +159,7 @@ The three source documents (83 pages total) are stored locally in `forward-deplo
 
 ### Datasets and evidence status
 
-- [interviews/dataset/](interviews/dataset/README.md) — 33 authored practice records, 10-pass structure verification, JSON schema
+- [interviews/dataset/](interviews/dataset/README.md) — 37 authored practice records, 10-pass structure verification, JSON schema
 - [job-market/dataset/](job-market/dataset/README.md) — dated market snapshot (212 cumulative matching IDs) with validator and declared limits
 
 ---
