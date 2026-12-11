@@ -9,3 +9,16 @@ a16z runs an ongoing AI at a16z video series covering applied AI trends and prod
 ## In your work
 
 Use the investor material for one thing only: demand trajectory for your salary negotiation and role stability judgment. For what the work is, trust practitioners (Lessons 6-8) over investors.
+
+## Related documents
+
+- [Lesson 16](16-is-it-right-for-you.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [SVPG: Forward Deployed Engineers](https://www.svpg.com/forward-deployed-engineers/) - the product-discovery argument, 2025-09-17
+- [AI at a16z playlist](https://www.youtube.com/playlist?list=PLM4u6XbiXf5p-bokWYcyi8SKnMzoYW4b3) - VC perspective on applied AI, playlist verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
