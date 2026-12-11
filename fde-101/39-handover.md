@@ -9,3 +9,17 @@ Handover means the customer's operators can run the system without you: document
 ## In your work
 
 Write the two-page runbook for your Lesson 37-38 service: how to start it, how to check it is healthy, what to do when the two most likely failures happen, and what is out of scope. Give it to someone else and watch where they get stuck - that is your documentation quality score.
+
+## Related documents
+
+- [Lesson 38](38-observability.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Expert practicum](../learning-paths/expert-fde-practicum.md) - the handover acceptance gate
+- [Case studies](../case-studies/README.md) - sourced material and design exercises
+
+## Further reading
+
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - make success repeatable, 2026-10-22
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
