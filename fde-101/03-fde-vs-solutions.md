@@ -1,0 +1,7 @@
+# Lesson 03 - FDE versus solutions engineer, consultant, and product engineer
+
+This lesson is for anyone choosing between customer-facing titles. You get the cleanest published comparison table, plus the percentage split of what companies actually call FDE work.
+
+## The plain version
+
+Denys Zaichenko - a practicing FDE - publishes the most useful beginner comparison: a solutions engineer supports the sale with demos and proofs of concept before the deal; a consultant recommends but does not usually ship code; a product engineer builds features for all customers from the vendor's office; an FDE ships working software inside the customer's environment and stays through handover. The Agentic Founder guide, citing a Bloomberry analysis of about 1,000 postings (secondhand - the analysis page itself was unreachable), reports roughly 60 percent of FDE jobs are true builders, 30 percent sales-engineer-plus, 10 percent internal tools. Latent Space's September 2026 piece adds the warning: many FDE-titled roles are actually sales engineers, quota-carrying reps who code, or consultants on statements of work.
