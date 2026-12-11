@@ -27,3 +27,7 @@ International deployment and residency, engagement pricing and margin measuremen
 - [Reference project](../portfolio/reference-project/README.md) - implemented local behavior
 - [Source ledger](../research/source_checks_2026-10-09.json) - dated checks and failed retrievals
 - [Interview selection expansion review](../research/interview_expansion_review_2026-11-29.md) - scope and checks for the 2026-11-29 additions
+
+## FDE 101 course wave (2026-12-11)
+
+The new [fde-101/](../fde-101/README.md) course adds 77 lessons plus an index, verified against live sources on 2026-12-11 (see the [research note](../research/fde101_review_2026-12-11.md)). Open items: the video catalog should be re-verified before any major reuse; job-posting facts age fastest; the capstone has no automated grader by design.
