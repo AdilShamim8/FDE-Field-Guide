@@ -9,3 +9,18 @@ Textbook system design optimizes for scale; FDE design rounds optimize for fit -
 ## In your work
 
 Take any system you built and write the one-page decision record: what you chose, what you rejected, and which constraint drove each rejection. That document is the take-home artifact design rounds reward.
+
+## Related documents
+
+- [Lesson 41](41-empathy-under-constraints.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [System design](../system-design/README.md) - constrained architecture and decisions
+- [Case studies](../case-studies/README.md) - design exercises in the interview format
+
+## Further reading
+
+- [FDE 101 home](README.md) - the course index
+- [Root guide](../README.md) - the full field guide
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
