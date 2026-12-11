@@ -9,3 +9,16 @@ Ramp's FDE team publishes three scoping rules under the mantra always be scoping
 ## In your work
 
 Take one vague request you received recently and write: the outcome sentence, the smallest shippable version, the evidence you would need to prove it worked, and what you would cut first when the deadline moves. That four-line block is the scoping artifact hiring loops look for.
+
+## Related documents
+
+- [Lesson 23](23-discovery-basics.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Ramp Builders: Forward Deployed Engineering](https://builders.ramp.com/post/forward-deployed-engineering) - always be scoping, generalize our work, do more, 2025-08-05
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - start with the outcome, 2026-10-22
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
