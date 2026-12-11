@@ -9,3 +9,16 @@ Ground truth is the answer key: known correct outputs for a sample of real cases
 ## In your work
 
 Draft a one-page ground-truth plan for a hypothetical deployment: case source, labeler, sample size, holdout share, and refresh cadence. One page, real names for the labeler roles.
+
+## Related documents
+
+- [Lesson 33](33-evaluation-core.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Expert practicum](../learning-paths/expert-fde-practicum.md) - the guide's holdout and evaluation gates
+
+## Further reading
+
+- [OpenAI Evals](https://github.com/openai/evals/tree/8eac7a7de5215c907fbddc30efdaf316913eccdd) - evaluation framework and data practices, accessed in earlier ledgers
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
