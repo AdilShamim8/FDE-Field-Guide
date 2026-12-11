@@ -9,3 +9,17 @@ Evil Martians (November 2026): US FDE postings passed 7,300 in the first nine mo
 ## In your work
 
 Quote these numbers with their dates attached, in interviews and in writing. A candidate who says median advertised salary passed $195K in the September 2026 Evil Martians analysis reads as someone who reads; a candidate who says FDEs make $195K reads as someone who skims.
+
+## Related documents
+
+- [Lesson 09](09-aws-unit.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Evil Martians: hire, contract, or firm](https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm) - 7,300 postings and $195,456 median advertised salary, 2026-11-30
+- [TechCrunch talent-obsession piece](https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/) - the 2,100 percent projection and 70 percent figure, 2026-07-30
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - Levels.fyi salary points, 2025-08-12 with 2026 updates
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
