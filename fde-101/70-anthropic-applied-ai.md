@@ -9,3 +9,15 @@ Anthropic's Greenhouse board, queried through the official API on 2026-12-11, li
 ## In your work
 
 Check the board yourself before applying: titles, levels, and locations change weekly. Note that the ladder exists - ask interviewers how FDEs progress, since a role with no senior path is a detour.
+
+## Related documents
+
+- [Lesson 69](69-deployment-gap.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Anthropic FDE posting](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) - the Applied AI embedding role, checked via the Greenhouse API 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
