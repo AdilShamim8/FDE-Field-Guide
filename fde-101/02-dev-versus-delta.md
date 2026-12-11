@@ -9,3 +9,16 @@ Palantir ran two engineering tracks. Dev engineers built the platform for many c
 ## In your work
 
 Ask any prospective employer which track their FDE role actually sits on: building product feedback loops, or delivering one-off solutions per customer. The answer changes your day-to-day more than the job title does.
+
+## Related documents
+
+- [Lesson 01](01-what-is-an-fde.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - Dev-versus-Delta history and team ratios, 2025-08-12
+- [Palantir careers page](https://www.palantir.com/careers/open-positions/) - live FDSE listings and a practitioner testimonial, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
