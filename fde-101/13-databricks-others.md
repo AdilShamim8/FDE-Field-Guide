@@ -9,3 +9,17 @@ Databricks lists Forward Deployed Engineer and AI Forward Deployed Engineer open
 ## In your work
 
 The Associate FDE posting is the beginner's proof that companies hire into this track early: read its requirements as the minimum bar and aim slightly above it. The three postings together also show title drift - the same role ships as FDE, Agent Engineer, or Forward Deployed Robotics Engineer - so search by responsibilities, not just title.
+
+## Related documents
+
+- [Lesson 12](12-openai-anthropic-postings.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Databricks Associate FDE posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8910846002) - the early-career FDE role, updated 2026-12-04
+- [Gecko Robotics FDE posting](https://jobs.ashbyhq.com/gecko-robotics/1ae83c3f-565a-48c9-85f7-55ab1c75593d) - builders, not support engineers, published 2026-01-29
+- [Sierra Agent Engineer posting](https://jobs.ashbyhq.com/Sierra/b7d1dbcd-ca72-472f-b15e-5b4b0f886be0) - the FDE-equivalent title at Sierra, published 2025-02-13
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
