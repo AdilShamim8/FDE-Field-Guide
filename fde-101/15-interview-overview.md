@@ -9,3 +9,18 @@ FDE loops cluster around the same rounds: a customer-scenario or discovery round
 ## In your work
 
 This guide ships a full interview section with runnable exercises - use these videos as the outside view and the guide's chapters as the practice material. Pair each video with the matching guide chapter from the interviews README.
+
+## Related documents
+
+- [Lesson 14](14-career-paths-in.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Aced: FDE role and interview overview](https://www.youtube.com/watch?v=qZgErBZk0GY) - 21 min role and loop breakdown, oEmbed-verified 2026-12-11
+- [Aced: FDE behavioral mock interview](https://www.youtube.com/watch?v=-Y6YmuqGLpY) - 26 min mock with a Rippling FDE, oEmbed-verified 2026-12-11
+- [The FDE Playbook: Palantir interview prep](https://www.youtube.com/watch?v=Eg6UDxowSCg) - 41 min Palantir FDE and decomposition prep, oEmbed-verified 2026-12-11
+- [Interview guide in this repo](../interviews/README.md) - the guide's own preparation chapters and runnable exercises
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
