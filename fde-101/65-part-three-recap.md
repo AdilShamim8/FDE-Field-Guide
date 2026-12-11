@@ -9,3 +9,17 @@ The catalog: 8 role explainers, 4 market videos, 6 comparison videos, 3 intervie
 ## In your work
 
 Final checkpoint: the course is complete when the capstone page exists and every line of it traces to a file. Send the follow-up message routine: pick next quarter's one skill now.
+
+## Related documents
+
+- [Lesson 64](64-keeping-current.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Roadmap](../ROADMAP.md) - the stage gates this course feeds into
+
+## Further reading
+
+- [FDE 101 home](README.md) - the course index
+- [Root guide](../README.md) - the full field guide
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
