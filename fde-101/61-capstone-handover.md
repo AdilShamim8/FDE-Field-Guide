@@ -9,3 +9,16 @@ The handover document: what the system does (one sentence); how to start, stop, 
 ## In your work
 
 Do the friend test this week. One reader, one stumble, one fix - repeat until clean. Then the capstone is done and the portfolio lesson tells you how to show it.
+
+## Related documents
+
+- [Lesson 60](60-capstone-run.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Deployment section](../deployment/README.md) - promotion and readiness reviews
+
+## Further reading
+
+- [Google SRE book](https://sre.google/sre-book/table-of-contents/) - the runbook reference, free online
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
