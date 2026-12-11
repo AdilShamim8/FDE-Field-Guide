@@ -9,3 +9,16 @@ After handover, nobody watches your system more closely than its logs. Three sig
 ## In your work
 
 Add those three signals to your Lesson 37 container: request log, error counter, per-day cost or latency figure. Then write the one-paragraph status update you would send the customer from those numbers alone.
+
+## Related documents
+
+- [Lesson 37](37-deployment-basics.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Deployment section](../deployment/README.md) - readiness reviews and handover gates
+
+## Further reading
+
+- [Google SRE book](https://sre.google/sre-book/table-of-contents/) - service objectives and measurement, free online
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
