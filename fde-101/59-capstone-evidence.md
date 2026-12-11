@@ -9,3 +9,16 @@ While building, keep: a source note for every dataset you use (URL, retrieval da
 ## In your work
 
 Start the four files now - source note, eval set, failure log, runbook - even before the build works. Empty files fill; missing files never appear.
+
+## Related documents
+
+- [Lesson 58](58-capstone-design.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Market dataset README](../job-market/dataset/README.md) - the lineage discipline in practice
+
+## Further reading
+
+- [CFPB complaint catalog](https://www.consumerfinance.gov/data-research/consumer-complaints/) - the real public API used in the guide's own exercises
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
