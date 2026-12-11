@@ -9,3 +9,16 @@ From backend or full-stack software engineering: you add customer-facing discove
 ## In your work
 
 Pick your path and name the gap honestly. A backend engineer who has never sat in a customer discovery call has a visible gap no amount of coding closes. The Part 2 lessons are organized so each path can close its specific gap without rereading everything.
+
+## Related documents
+
+- [Lesson 13](13-databricks-others.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Ramp Builders: Forward Deployed Engineering](https://builders.ramp.com/post/forward-deployed-engineering) - the 2-to-16 FDE team and founder-heavy hiring, 2025-08-05
+- [Madsalt: what is a forward deployed engineer](https://madsalt.tech/blog/what-is-a-forward-deployed-engineer/) - the variants of the role and where each kind of experience fits, 2026-10-16
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
