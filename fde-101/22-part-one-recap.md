@@ -9,3 +9,16 @@ The five sentences: the role ships vendor software inside customer environments 
 ## In your work
 
 Checkpoint: write your own 90-second answer to what is a forward deployed engineer and why do you want to be one, using only what you verified in these lessons. If you can deliver it without notes, Part 2 will give it teeth; if not, reread Lessons 1-5 first.
+
+## Related documents
+
+- [Lesson 21](21-boomerang-skills.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer) - the neutral reference, checked 2026-12-11
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - the industry explainer, 2025-08-12
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
