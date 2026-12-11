@@ -1,0 +1,7 @@
+# Lesson 45 - How this catalog was verified
+
+This lesson explains the catalog's honesty rules before the catalog itself. You get the verification method and what it protects you from.
+
+## The plain version
+
+Every video in Part 3 was checked through YouTube's oEmbed API on 2026-12-11: the API returns the exact title and channel for any existing video, and fails for deleted or private ones. Durations are approximate, read from search-page metadata. Anything that could not be verified was dropped and is listed in the course's evidence note rather than recommended. The AWESOME.md file in this repository carries an older video list reviewed 2026-10-09; where the two overlap, this course's list is the re-checked one.
