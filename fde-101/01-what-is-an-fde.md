@@ -22,3 +22,16 @@ When you describe this job to someone, lead with the customer boundary: you buil
 - [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - the industry explainer with the role's history, 2025-08-12
 
 Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
+
+## Related documents
+
+- [Root guide](../README.md) - all fourteen sections of the field guide and where this course sits
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer) - neutral definition and role history, checked 2026-12-11
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - the industry explainer with the role's history, 2025-08-12
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
