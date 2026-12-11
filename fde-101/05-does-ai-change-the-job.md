@@ -9,3 +9,17 @@ Reading one: the role is old (Palantir, since 2009 or earlier) and AI just made 
 ## In your work
 
 Do not pick this career for the title; pick it for the skill pair - production engineering plus customer delivery - because that pair survives rebrands. The lesson's sources are the same ones you will cite when a hiring manager asks why you want the role.
+
+## Related documents
+
+- [Lesson 04](04-title-arbitrage.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - the deployment-gap framing, 2026-10-22
+- [TechCrunch on the FDE talent obsession](https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/) - the 2,000-engineer supply estimate, 2026-07-30
+- [Hacker News: why is FDE popular all of a sudden](https://news.ycombinator.com/item?id=48507410) - the rebrand-cycle argument, 2026-06-12
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
