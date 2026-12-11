@@ -9,3 +9,18 @@ Every FDE engagement is mostly systems talking to systems. freeCodeCamp's APIs f
 ## In your work
 
 Do one hour of the freeCodeCamp course today, then make one real API call from a script you wrote yourself - not copied - against a public endpoint. Log the request, the response, and one failure you triggered on purpose.
+
+## Related documents
+
+- [Lesson 24](24-scoping.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Foundations course](../learning-paths/foundations/README.md) - the guide's own HTTP and Python lessons with runnable code
+
+## Further reading
+
+- [freeCodeCamp: APIs for Beginners](https://www.youtube.com/watch?v=WXsD0ZgxjRw) - full 3-hour API course, oEmbed-verified 2026-12-11
+- [ByteByteGo: What is REST](https://www.youtube.com/watch?v=-mN3VyJuCjM) - REST concepts in 5 minutes, oEmbed-verified 2026-12-11
+- [Aced: APIs explained](https://www.youtube.com/watch?v=bxuYDT-BWaI) - 4-minute orientation, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
