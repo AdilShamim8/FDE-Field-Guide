@@ -9,3 +9,17 @@ June 30, 2026: CNBC reported AWS put one billion dollars into a new AI unit buil
 ## In your work
 
 For beginners this is the demand signal: the role is no longer a Palantir curiosity but a standard part of enterprise AI delivery at the largest employers. The skill list in Part 2 is drawn from exactly these employers' postings.
+
+## Related documents
+
+- [Lesson 08](08-openai-fde-principles.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [CNBC: AWS $1B AI unit](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html) - thousands of FDEs in embedded pods, 2026-06-30
+- [CNBC: Microsoft $2.5B unit](https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html) - 6,000 employees for AI implementation, 2026-07-02
+- [HFS Research on the AI flywheel](https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/) - pilot purgatory and the AIP Bootcamp argument, 2026-03-09
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
