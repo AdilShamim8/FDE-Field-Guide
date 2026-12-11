@@ -9,3 +9,17 @@ The portfolio page for the capstone: the problem in one sentence; what you built
 ## In your work
 
 Draft the page from the capstone's four files - you should be able to write it in 30 minutes because everything on it already exists. If you are writing new claims, the capstone is not done.
+
+## Related documents
+
+- [Lesson 61](61-capstone-handover.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Portfolio section](../portfolio/README.md) - project selection and evidence presentation
+
+## Further reading
+
+- [FDE 101 home](README.md) - the course index
+- [Root guide](../README.md) - the full field guide
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
