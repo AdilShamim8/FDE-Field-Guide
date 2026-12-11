@@ -9,3 +9,16 @@ Sajjaad Khader's 10-minute Forward Deployed Engineer: The Hottest AI Job of 2026
 ## In your work
 
 Watch the Accenture reality-check video last in the set, after the enthusiasm, and note which criticisms land on you. Then check them against Part 1's lessons 4 and 16 - the guide's own title-arbitrage and is-it-right lessons cover the same ground with sources.
+
+## Related documents
+
+- [Lesson 46](46-role-videos.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Sajjaad Khader: hottest AI job of 2026](https://www.youtube.com/watch?v=9kCpjGw8lQE) - 10-minute market overview, oEmbed-verified 2026-12-11
+- [Accenture: the truth about FDEs](https://www.youtube.com/watch?v=EuomPSCJf5k) - the reality-check view, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
