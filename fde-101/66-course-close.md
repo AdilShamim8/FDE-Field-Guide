@@ -9,3 +9,19 @@ What this course is: 66 lessons of verified role knowledge, market numbers with 
 ## In your work
 
 Your next move: finish the capstone if it is not finished, then open the interview section - that is where the role knowledge you just built gets converted into an offer.
+
+## Related documents
+
+- [Lesson 65](65-part-three-recap.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Role section](../role/README.md) - the full role definition
+- [Interview guide](../interviews/README.md) - the loop, rounds, and exercises
+- [Expert practicum](../learning-paths/expert-fde-practicum.md) - the expert gates
+- [Foundations course](../learning-paths/foundations/README.md) - if the code parts need shoring up
+
+## Further reading
+
+- [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer) - the neutral reference, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
