@@ -9,3 +9,16 @@ Model Context Protocol is an open standard for connecting models to tools and da
 ## In your work
 
 Read the MCP unit of the Anthropic partner path or complete the DeepLearning.AI short course, then write a three-line answer to: what does MCP standardize, and what does it deliberately not solve. That answer is the interview version.
+
+## Related documents
+
+- [Lesson 30](30-agent-platforms.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Anthropic Claude FDE partner path](https://anthropic-partners.skilljar.com/path/claude-fde) - the structured course including Intro to MCP, checked 2026-12-11
+- [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/) - free short courses including the MCP course, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
