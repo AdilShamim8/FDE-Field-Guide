@@ -9,3 +9,16 @@ An agent is an LLM that decides, in a loop, which tools to call to complete a ta
 ## In your work
 
 For your next proposed feature, write the workflow as fixed steps first, then mark the one step - if any - where the model genuinely must choose. If you marked nothing, you do not need an agent, and saying so is a senior signal.
+
+## Related documents
+
+- [Lesson 28](28-llm-app-basics.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Anthropic: How We Build Effective Agents](https://www.youtube.com/watch?v=D7_ipDqhtwk) - Barry Zhang's agent-design guidance, 15 min, oEmbed-verified 2026-12-11
+- [Jeff Su: AI agents clearly explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) - 10-minute beginner explainer, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
