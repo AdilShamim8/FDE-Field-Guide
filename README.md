@@ -105,4 +105,5 @@ Read [STYLING.md](STYLING.md). Change a claim only when the supporting artifact 
 
 - [AI Engineering From Scratch](https://github.com/rohitg00/ai-engineering-from-scratch/tree/1c8e62b526e78b8773559594aab3a3487d9998ac) - inspiration for shared foundations and staged practice, inspected 2026-10-11; new lessons are original
 - [AI Engineering Field Guide](https://github.com/alexeygrigorev/ai-engineering-field-guide/tree/ed590319553252e2b8275486597b144ac55a4f3c) - inspiration and source data, retrieved 2026-10-09
+- [FDE 101 course](fde-101/README.md) - the in-repo beginner course built on the 2026-12-11 verification wave: 77 lessons from the role definition to the capstone
 - [CFPB complaint catalog](https://www.consumerfinance.gov/data-research/consumer-complaints/) - original data and interpretation notices, checked 2026-10-09
