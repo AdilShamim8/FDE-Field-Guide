@@ -9,3 +9,16 @@ TechCrunch (July 2026) reports a Christian & Timbers estimate that about 2,000 U
 ## In your work
 
 Convert the supply-gap story into a plan: the market wants evidence of both halves - shipped integrations and real customer interaction. Anything in your history that shows one half is your lever; make it visible, then close the other half with the Part 2 exercises.
+
+## Related documents
+
+- [Lesson 19](19-community-pulse.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [TechCrunch talent-obsession piece](https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/) - the 2,000-engineer and 2,100 percent figures, 2026-07-30
+- [Evil Martians: hire, contract, or firm](https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm) - the staffing-model analysis, 2026-11-30
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
