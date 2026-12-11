@@ -1,0 +1,7 @@
+# Lesson 22 - Part 1 recap and checkpoint
+
+This lesson is for people finishing the role-and-market part of the course. You get the five sentences worth keeping and a checkpoint before the skills part.
+
+## The plain version
+
+The five sentences: the role ships vendor software inside customer environments and stays through handover; it began at Palantir as Delta and went mainstream in 2026 via AWS, Microsoft, OpenAI, and Anthropic; the title gets inflated, so read postings for production code and customer embedding rather than the label; the market pays above $195K median advertised because deployment skill is scarce; and the eight-skill stack is the real curriculum, whatever the title says on the posting.
