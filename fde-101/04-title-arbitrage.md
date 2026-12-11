@@ -9,3 +9,16 @@ Wikipedia's FDE article cites a16z calling the FDE title arbitrage over solution
 ## In your work
 
 When a recruiter pitches you an FDE role, ask two questions from this lesson: who writes and owns the code that runs in the customer's environment, and which org does the team sit in. Those two answers tell you more than the title.
+
+## Related documents
+
+- [Lesson 03](03-fde-vs-solutions.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer) - the title-arbitrage framing with the a16z citation, checked 2026-12-11
+- [Hacker News: What's the Deal with FDEs](https://news.ycombinator.com/item?id=47542553) - the community skepticism thread, 2026-03-27
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
