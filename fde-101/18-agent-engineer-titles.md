@@ -9,3 +9,16 @@ Verified 2026 title variants carrying the same core work: Agent Engineer at Sier
 ## In your work
 
 When you search job boards, run five title queries, not one: forward deployed engineer, agent engineer, solutions engineer AI, AI deployment engineer, customer engineer. The role hides under all five.
+
+## Related documents
+
+- [Lesson 17](17-a16z-perspective.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Sierra Agent Engineer posting](https://jobs.ashbyhq.com/Sierra/b7d1dbcd-ca72-472f-b15e-5b4b0f886be0) - an FDE-equivalent title, published 2025-02-13
+- [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer) - the overlapping-titles list, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
