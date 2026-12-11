@@ -9,3 +9,17 @@ Denys Zaichenko - a practicing FDE - publishes the most useful beginner comparis
 ## In your work
 
 Before you apply, read the posting against this table. A posting that spends most of its lines on demos, pre-sales support, or billable statements of work is not the builder role this guide teaches, whatever the title says.
+
+## Related documents
+
+- [Lesson 02](02-dev-versus-delta.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Madsalt: what is a forward deployed engineer](https://madsalt.tech/blog/what-is-a-forward-deployed-engineer/) - the FDE versus solutions engineer versus consultant comparison, 2026-10-16
+- [Latent Space FDE best practices](https://www.latent.space/p/forward-deployed-engineer-best-practices) - the warning about title inflation, 2026-09-12
+- [The Agentic Founder FDE guide](https://theagenticfounder.com/fde-guide) - the 60-30-10 split citing Bloomberry, 2026-07 (figure is secondhand)
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
