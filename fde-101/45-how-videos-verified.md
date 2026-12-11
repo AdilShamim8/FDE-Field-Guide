@@ -9,3 +9,16 @@ Every video in Part 3 was checked through YouTube's oEmbed API on 2026-12-11: th
 ## In your work
 
 Trust the catalog with the same rule you would apply yourself: before you cite a video in an interview answer or a blog post, open it and confirm it still says what you remember.
+
+## Related documents
+
+- [Lesson 44](44-part-two-recap.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Awesome list](../AWESOME.md) - the repository's wider resource index
+
+## Further reading
+
+- [YouTube oEmbed API](https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=KwhgfwOSToQ&format=json) - the verification endpoint this catalog used, live example
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
