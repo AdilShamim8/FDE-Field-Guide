@@ -5,3 +5,7 @@ This lesson is the bridge from course to job search. You get how the capstone an
 ## The plain version
 
 You now have: a verified answer to what is an FDE; the market numbers with sources; a built artifact with an honest evaluation; and a runbook. Applications: lead the resume line with the outcome and the number, not the stack; in the cover note, name one thing from the company's actual posting and connect it to your capstone; target the five title variants from Lesson 18. The interview section takes over from here - screens, signals, and the full loop - with runnable exercises for each round.
+
+## In your work
+
+Send one application this week using the evidence-first structure, before the course is even finished. The feedback loop of real applications is itself Part 4 material.
