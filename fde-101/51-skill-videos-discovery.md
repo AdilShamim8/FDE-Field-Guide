@@ -9,3 +9,16 @@ Discovery: Y Combinator's How To Talk To Users (17 min), Steve Blank's 2-minute 
 ## In your work
 
 Alternate: one discovery video, then one real conversation; one evaluation video, then one real error analysis. Videos only count here when they change what you do the same week.
+
+## Related documents
+
+- [Lesson 50](50-deep-dive-videos.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Y Combinator: How To Talk To Users](https://www.youtube.com/watch?v=z1iF1c8w5Lg) - 17 minutes, oEmbed-verified 2026-12-11
+- [Hamel Husain: eval concepts](https://www.youtube.com/watch?v=3rlYBCDK0K4) - 15 minutes, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
