@@ -9,3 +9,16 @@ At a customer you inherit everything: their network topology, their security rev
 ## In your work
 
 Pick the most annoying constraint in your current environment and redesign one component to comply rather than route around it. Practicing compliance-by-design is practicing the job.
+
+## Related documents
+
+- [Lesson 40](40-communication.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Customer work](../customer/README.md) - lifecycle, requirements, environments, expectations
+
+## Further reading
+
+- [SVPG: Forward Deployed Engineers](https://www.svpg.com/forward-deployed-engineers/) - the product-discovery argument for embedded engineers, 2025-09-17
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
