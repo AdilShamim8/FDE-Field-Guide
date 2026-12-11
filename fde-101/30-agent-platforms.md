@@ -9,3 +9,17 @@ OpenAI's official channel carries a 2-minute Agents API introduction and a 5-min
 ## In your work
 
 After watching, rebuild your Lesson 29 workflow sketch using each vendor's vocabulary (tools, handoffs, guardrails). The same design maps differently onto each - that exercise is what makes vendor talks stick.
+
+## Related documents
+
+- [Lesson 29](29-agents-concepts.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [OpenAI: Introducing the Agents API](https://www.youtube.com/watch?v=2YHa1vhnmK0) - official 2-minute introduction, oEmbed-verified 2026-12-11
+- [OpenAI: Intro to Agent Builder](https://www.youtube.com/watch?v=44eFf-tRiSg) - official 5-minute walkthrough, oEmbed-verified 2026-12-11
+- [Google Cloud Tech: agents in production](https://www.youtube.com/watch?v=BKVDdL1InsA) - 27-minute production roadmap, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
