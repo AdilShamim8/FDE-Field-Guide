@@ -9,3 +9,17 @@ The capstone: pick one real workflow you personally repeat (report generation, d
 ## In your work
 
 Write the capstone brief for your chosen workflow tonight - one page: outcome sentence, smallest version, evaluation plan, deployment target, runbook headings. Then build to the brief, not past it.
+
+## Related documents
+
+- [Lesson 57](57-why-real-data.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Expert practicum](../learning-paths/expert-fde-practicum.md) - the expert-level gates the capstone previews
+- [Portfolio section](../portfolio/README.md) - how to present the result
+
+## Further reading
+
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - the outcome-first principles the capstone brief mirrors, 2026-10-22
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
