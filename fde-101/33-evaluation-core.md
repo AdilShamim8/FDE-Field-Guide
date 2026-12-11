@@ -9,3 +9,17 @@ Evaluation means measuring whether the system does the job on cases that matter 
 ## In your work
 
 Take any LLM output you produced this week and write down: what would make this wrong, who decides, and what the cheapest check would be. You have just designed an evaluation - the rest is turning it into a repeatable script.
+
+## Related documents
+
+- [Lesson 32](32-rag.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Hamel Husain: AI eval concepts](https://www.youtube.com/watch?v=3rlYBCDK0K4) - 15 minutes of eval fundamentals, oEmbed-verified 2026-12-11
+- [IBM Technology: LLM as a judge](https://www.youtube.com/watch?v=trfUBIDeI1Y) - the scaled judging method, oEmbed-verified 2026-12-11
+- [CampusX: how to evaluate LLM applications](https://www.youtube.com/watch?v=Pv4mkG2K_s8) - 17-minute workflow, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
