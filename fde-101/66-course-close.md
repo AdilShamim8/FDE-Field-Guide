@@ -1,0 +1,7 @@
+# Lesson 66 - Course close and what to read next
+
+This is the last lesson. You get the honest summary of what this course is and is not, and where to go next inside the repository.
+
+## The plain version
+
+What this course is: 66 lessons of verified role knowledge, market numbers with sources, a verified video and website catalog, and a capstone structure - the beginner layer of a field guide that goes much deeper. What it is not: a hiring guarantee, a claim that every market number will hold tomorrow, or a substitute for the repository's own deeper sections. Next: the role section for the full job description; the customer-work section for the delivery craft; the interview section for the loop; the expert practicum for the day you are ready to be tested at the standard this repository holds itself to.
