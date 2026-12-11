@@ -9,3 +9,15 @@ HFS Research (March 2026) calls Palantir's AIP Bootcamp the key commercial innov
 ## In your work
 
 Prepare a personal bootcamp kit: one reusable integration pattern, one eval harness, one deployment script, each small enough to adapt in a day. That kit is what makes one-to-five-day deliveries possible.
+
+## Related documents
+
+- [Lesson 70](70-anthropic-applied-ai.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [HFS Research on the AI flywheel](https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/) - the AIP Bootcamp analysis, 2026-03-09
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
