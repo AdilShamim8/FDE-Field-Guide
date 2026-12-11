@@ -151,3 +151,11 @@ When you describe a project, name the implemented mechanism and the evidence you
 - [Pinned Python tutorial](https://github.com/python/cpython/tree/2abcf904b8dac8c999d2b3aac76681abb333798a/Doc/tutorial) - language concepts for the tested interpreter version
 - [Pinned FastAPI tutorial](https://github.com/fastapi/fastapi/blob/f5c6e9b4f9cadc1bf0f9a1fd672e621206b63007/docs/en/docs/tutorial/first-steps.md) - request and service concepts
 - [Google SRE book](https://sre.google/sre-book/table-of-contents/) - service objectives, measurement, and operation
+
+## Role and market (2026-12-11)
+
+- Forward deployed engineer (FDE) - a software engineer who works inside the customer's environment, shipping the vendor's product and staying through handover; the term spread from Palantir and went mainstream in 2026. See the [FDE 101 course](fde-101/README.md).
+- Dev versus Delta - Palantir's two-track split: product engineers on one capability for many customers, forward deployed engineers on many capabilities for one customer.
+- Title arbitrage - rebranding adjacent roles (solutions engineer, integration engineer) as FDE to ride demand; read postings for the work, not the label.
+- Deployment gap - the distance between what frontier models can do and what customer deployments deliver; the problem statement for the FDE role.
+- Bootcamp model - a one-to-five-day on-site engagement producing a working production workflow, popularized by Palantir's AIP Bootcamp.
