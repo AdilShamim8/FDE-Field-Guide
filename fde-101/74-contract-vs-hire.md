@@ -9,3 +9,15 @@ Evil Martians' November 2026 analysis compares three staffing models - in-house 
 ## In your work
 
 If you take contract FDE work early, negotiate explicitly for the reusable artifacts - the patterns, evals, and runbooks you build - because they are your portfolio either way.
+
+## Related documents
+
+- [Lesson 73](73-salary-ladder.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Evil Martians: hire, contract, or firm](https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm) - the staffing-model analysis, 2026-11-30
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
