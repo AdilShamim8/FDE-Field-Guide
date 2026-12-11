@@ -9,3 +9,16 @@ OpenAI's NYC Forward Deployed Engineer posting (checked 2026-12-11) leads end-to
 ## In your work
 
 Both labs' postings converge on the same triad - production code, LLM deployment, customer facing - which is the Part 2 skills list in miniature. Build one artifact that demonstrates all three and you have an application-ready portfolio piece.
+
+## Related documents
+
+- [Lesson 11](11-palantir-postings.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [OpenAI FDE NYC posting](https://openai.com/careers/forward-deployed-engineer-(fde)-nyc-new-york-city/) - travel, salary band, and requirements, checked 2026-12-11
+- [Anthropic FDE posting (Greenhouse)](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) - Applied AI team role description, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
