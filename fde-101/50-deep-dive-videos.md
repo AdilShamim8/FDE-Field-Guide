@@ -9,3 +9,16 @@ Y Combinator's 50-minute FDE Playbook for AI Startups with Bob McGrew (ex-Palant
 ## In your work
 
 Pick one deep dive and write the three operating rules you would steal for your own first engagement. Kevin Bai's audit-evaluate-deploy loop is the framework most worth stealing whole.
+
+## Related documents
+
+- [Lesson 49](49-interview-videos.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Y Combinator: The FDE Playbook with Bob McGrew](https://www.youtube.com/watch?v=Zyw-YA0k3xo) - 50 minutes from an ex-Palantir and ex-OpenAI practitioner, oEmbed-verified 2026-12-11
+- [Kevin Bai: Forward Deployed Engineering 101](https://www.youtube.com/watch?v=KwhgfwOSToQ) - 17 minutes from Anthropic's founding FDE, oEmbed-verified 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
