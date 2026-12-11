@@ -9,3 +9,16 @@ The flywheel: deploy with a customer, learn what actually breaks, harden the pro
 ## In your work
 
 In interviews and on the job, name the loop explicitly. Ask where learnings from finished deployments land - product, an internal library, or nowhere. The answer measures how much a company's FDE function compounds versus just staffs.
+
+## Related documents
+
+- [Lesson 06](06-what-fdes-do-all-week.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Forward Deployed Engineering 101 - Kevin Bai](https://www.youtube.com/watch?v=KwhgfwOSToQ) - the FDE flywheel and audit-evaluate-deploy loop, 17 min video, verified via YouTube oEmbed 2026-12-11
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - make success repeatable, 2026-10-22
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
