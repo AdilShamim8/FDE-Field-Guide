@@ -9,3 +9,16 @@ Five verified threads frame the community argument. July 2026 (106 points, 98 co
 ## In your work
 
 Read one thread per evening this week before you write your why-this-role answer. The strongest answers acknowledge the skepticism and answer it with the builder evidence from Part 2, rather than pretending the debate does not exist.
+
+## Related documents
+
+- [Lesson 18](18-agent-engineer-titles.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [HN: What are Forward Deployed Engineers (2025)](https://news.ycombinator.com/item?id=48900432) - 106 points, 98 comments, 2026-07-13
+- [HN: Ask HN - are you a forward deployed engineer](https://news.ycombinator.com/item?id=50310641) - practitioners answer the glorified consultant question, 2026-10-30
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
