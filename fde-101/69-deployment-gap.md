@@ -9,3 +9,15 @@ OpenAI's October 2026 essay, by Forward Deployed Engineering head Colin Jarvis, 
 ## In your work
 
 Memorize the four principles and the 60-to-90 example. When asked why FDEs matter, the answer from OpenAI's own publication is stronger than any secondhand summary.
+
+## Related documents
+
+- [Lesson 68](68-microsoft-frontier.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [OpenAI: What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - the deployment gap, four principles, and the telecom result, 2026-10-22
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
