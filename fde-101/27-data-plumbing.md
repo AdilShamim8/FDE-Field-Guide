@@ -9,3 +9,17 @@ Customer data arrives inconsistent, duplicated, and undocumented - the guide's o
 ## In your work
 
 Take any dataset you trust and break it: duplicate a row, null a field, shift a date. Then write the three checks that would have caught each break. Those checks are what you will write at every customer site.
+
+## Related documents
+
+- [Lesson 26](26-python-for-integrations.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Foundations course](../learning-paths/foundations/README.md) - JSON, SQL, and failure lessons with runnable code
+- [Customer work](../customer/README.md) - operating inside customer environments and their data rules
+
+## Further reading
+
+- [CFPB complaint catalog](https://www.consumerfinance.gov/data-research/consumer-complaints/) - the real public API the guide's exercises use, checked in earlier ledgers
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
