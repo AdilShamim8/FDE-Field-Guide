@@ -15,7 +15,7 @@ Use the [FDE glossary](GLOSSARY.md) alongside any route. Customer discovery star
 
 ## Stage 1: build your foundations
 
-Follow the [first-run lesson](learning-paths/foundations/00-setup-and-first-run.md) through Python, JSON, SQL, HTTP, retrieval, and evaluation. Use the retained real metadata; separate it from authored API tickets and deliberately invalid test inputs.
+Read the [FDE 101 course](fde-101/README.md) alongside the hands-on work for the role and market context, then follow the [first-run lesson](learning-paths/foundations/00-setup-and-first-run.md) through Python, JSON, SQL, HTTP, retrieval, and evaluation. Use the retained real metadata; separate it from authored API tickets and deliberately invalid test inputs.
 
 Keep your own script, source-date note, query, and failure test. Exit when you can run your implementation, explain the source fields and dates, reproduce a failure, and verify its repair. Passing the supplied reference tests alone does not meet this gate.
 
