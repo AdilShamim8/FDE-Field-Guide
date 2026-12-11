@@ -9,3 +9,16 @@ Verified points, each carrying its own date because they move fast: median adver
 ## In your work
 
 Before any negotiation, re-pull the current number from the source in the lesson the same week. Quoting a dated figure accurately - and knowing it is dated - is itself a negotiation signal.
+
+## Related documents
+
+- [Lesson 72](72-what-companies-ask.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Evil Martians: hire, contract, or firm](https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm) - the $195,456 median advertised figure, 2026-11-30
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - Levels.fyi salary points, 2025-08-12 with 2026 updates
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
