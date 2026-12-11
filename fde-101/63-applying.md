@@ -9,3 +9,18 @@ You now have: a verified answer to what is an FDE; the market numbers with sourc
 ## In your work
 
 Send one application this week using the evidence-first structure, before the course is even finished. The feedback loop of real applications is itself Part 4 material.
+
+## Related documents
+
+- [Lesson 62](62-portfolio-writing.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Interview guide](../interviews/README.md) - screens, loops, and exercises
+- [Job market section](../job-market/README.md) - the guide's own dated market observations
+
+## Further reading
+
+- [FDE 101 home](README.md) - the course index
+- [Root guide](../README.md) - the full field guide
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
