@@ -1,0 +1,7 @@
+# Lesson 08 - OpenAI's four principles
+
+This lesson is for people who want the strongest current statement of what good FDE work looks like from the inside. You get OpenAI's four working principles and the measured result that comes with them.
+
+## The plain version
+
+Colin Jarvis, OpenAI's head of Forward Deployed Engineering, published the team's four principles in October 2026: start with the outcome, make success repeatable, close intelligence gaps, find the harder problem. With them comes a number: evaluation scores on a telecom voice use case went from about 60 percent to above 90 percent in six months - not by fine-tuning a model, but by closing the gaps around it: better eval design, better data plumbing, tighter customer feedback loops. The principles are a useful mirror: if your deployment work improves nothing repeatable, you are doing staff augmentation, not forward deployed engineering.
