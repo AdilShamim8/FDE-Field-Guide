@@ -9,3 +9,16 @@ Palantir's Lever job feed - checked directly through its API on 2026-12-11 - lis
 ## In your work
 
 Pull these postings yourself before applying anywhere: the titles and requirements are a free, authoritative skills list. Match each requirement to your own evidence - a project, a repo, a shipped integration - and treat any unmatched requirement as your next learning target.
+
+## Related documents
+
+- [Lesson 10](10-market-numbers.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [Palantir FDSE posting (Seoul, via Lever)](https://jobs.lever.co/palantir/1bb19522-3936-4adc-9ced-c3df8b5900b9) - a live FDSE posting, checked via the Lever API 2026-12-11
+- [Palantir Forward Deployed AI Engineer](https://jobs.lever.co/palantir/636fc05c-d348-4a06-be51-597cb9e07488) - the hands-on AI startup CTO framing, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
