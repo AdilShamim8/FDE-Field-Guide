@@ -9,3 +9,16 @@ July 2026, the Pragmatic Engineer thread (106 points, 98 comments): the boom deb
 ## In your work
 
 Read the October thread first - it is practitioners, not spectators. Quote one comment in your interview prep notes, with the link, as the balanced view you considered.
+
+## Related documents
+
+- [Lesson 53](53-playlists.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [HN: the Pragmatic Engineer thread](https://news.ycombinator.com/item?id=48900432) - 106 points, 2026-07-13
+- [HN: Ask HN - are you an FDE](https://news.ycombinator.com/item?id=50310641) - practitioner answers, 2026-10-30
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
