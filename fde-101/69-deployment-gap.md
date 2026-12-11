@@ -1,0 +1,7 @@
+# Lesson 69 - The deployment gap, in OpenAI's words
+
+This lesson is for people who want the strongest articulation of why the role exists at all. You get OpenAI's own framing and the evidence they publish with it.
+
+## The plain version
+
+OpenAI's October 2026 essay, by Forward Deployed Engineering head Colin Jarvis, names the problem the deployment gap: frontier models are strong, customer outcomes are not, and the missing layer is people who close it. Their published proof point: evaluation scores on a telecom voice use case went from about 60 percent to above 90 percent in six months by closing intelligence gaps - eval design, data plumbing, feedback loops - rather than swapping models. The essay is the single best primary source a beginner can cite for why this job exists.
