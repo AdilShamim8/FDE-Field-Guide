@@ -9,3 +9,16 @@ The case for: you see real problems end to end, you ship weekly not quarterly, y
 ## In your work
 
 Write your own two-column list before applying anywhere, and be specific: which half of the 50-50 week would you resent. Then check it against a real week-in-the-life, not an idealized one.
+
+## Related documents
+
+- [Lesson 15](15-interview-overview.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - the balanced case with salaries and caveats, 2025-08-12
+- [FDE Hub: What FDEs actually do all week](https://www.fdehub.org/p/what-fdes-actually-do-all-week) - the honest week, 2025-12-09
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
