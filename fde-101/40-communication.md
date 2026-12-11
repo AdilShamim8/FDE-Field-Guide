@@ -9,3 +9,15 @@ Recall the week-in-the-life numbers: about half the week is customer-facing. The
 ## In your work
 
 Institute the recap habit in your current work now, before any customer-facing role: every substantive meeting gets a five-line recap within an hour. It is the cheapest professionalism upgrade in this course.
+
+## Related documents
+
+- [Lesson 39](39-handover.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+
+## Further reading
+
+- [FDE Hub: What FDEs actually do all week](https://www.fdehub.org/p/what-fdes-actually-do-all-week) - the 50-50 week, 2025-12-09
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
