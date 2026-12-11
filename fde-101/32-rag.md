@@ -9,3 +9,18 @@ Retrieval-augmented generation means fetching relevant passages from a document 
 ## In your work
 
 Build the smallest possible version on documents you actually have: chunk, embed or index, retrieve top three, answer with citations. Then break it with a question the corpus cannot answer and watch what it says - that failure mode is your Lesson 35 evaluation target.
+
+## Related documents
+
+- [Lesson 31](31-mcp.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [AI engineering section](../ai/README.md) - the guide's chapters on application patterns and evaluation
+
+## Further reading
+
+- [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/) - the RAG short course, checked 2026-12-11
+- [CampusX: Generative AI using LangChain](https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0) - 21-video hands-on series, playlist verified 2026-12-11
+- [Microsoft Learn: AI applications and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) - the beginner Azure path including enterprise retrieval, updated 2026-11-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
