@@ -9,3 +9,16 @@ The eight skills with their verified teaching material: discovery (Y Combinator)
 ## In your work
 
 Checkpoint: build the smallest thing that touches five of the eight skills - one API, one LLM step, one evaluation, one container, one runbook. Keep it; Part 4 turns it into your portfolio capstone.
+
+## Related documents
+
+- [Lesson 43](43-the-anthropic-path.md) - the previous lesson in the course
+- [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
+- [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
+- [Roadmap](../ROADMAP.md) - where this checkpoint sits in the guide's stage gates
+
+## Further reading
+
+- [Anthropic Claude FDE partner path](https://anthropic-partners.skilljar.com/path/claude-fde) - the structured spine, checked 2026-12-11
+
+Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
