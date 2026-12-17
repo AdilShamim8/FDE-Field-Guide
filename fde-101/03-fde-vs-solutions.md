@@ -13,6 +13,7 @@ Before you apply, read the posting against this table. A posting that spends mos
 ## Related documents
 
 - [Lesson 02](02-dev-versus-delta.md) - the previous lesson in the course
+- [Lesson 04](04-title-arbitrage.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
