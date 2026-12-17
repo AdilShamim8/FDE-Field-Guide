@@ -13,6 +13,7 @@ Alternate: one discovery video, then one real conversation; one evaluation video
 ## Related documents
 
 - [Lesson 50](50-deep-dive-videos.md) - the previous lesson in the course
+- [Lesson 52](52-skill-videos-build.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
