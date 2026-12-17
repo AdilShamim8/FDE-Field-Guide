@@ -13,6 +13,7 @@ After watching, rebuild your Lesson 29 workflow sketch using each vendor's vocab
 ## Related documents
 
 - [Lesson 29](29-agents-concepts.md) - the previous lesson in the course
+- [Lesson 31](31-mcp.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
