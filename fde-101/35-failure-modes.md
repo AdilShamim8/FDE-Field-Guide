@@ -13,6 +13,7 @@ Take your Lesson 32 mini-retrieval build and attack it: ask about a document tha
 ## Related documents
 
 - [Lesson 34](34-ground-truth.md) - the previous lesson in the course
+- [Lesson 36](36-security-basics.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Troubleshooting](../troubleshooting/README.md) - the guide's diagnosis and incident-response chapters
