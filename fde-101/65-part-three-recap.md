@@ -13,6 +13,7 @@ Final checkpoint: the course is complete when the capstone page exists and every
 ## Related documents
 
 - [Lesson 64](64-keeping-current.md) - the previous lesson in the course
+- [Lesson 66](66-course-close.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Roadmap](../ROADMAP.md) - the stage gates this course feeds into
