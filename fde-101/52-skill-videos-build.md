@@ -13,6 +13,7 @@ Do not binge this page. One build video per week, paired with its Part 2 exercis
 ## Related documents
 
 - [Lesson 51](51-skill-videos-discovery.md) - the previous lesson in the course
+- [Lesson 53](53-playlists.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
