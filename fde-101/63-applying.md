@@ -13,6 +13,7 @@ Send one application this week using the evidence-first structure, before the co
 ## Related documents
 
 - [Lesson 62](62-portfolio-writing.md) - the previous lesson in the course
+- [Lesson 64](64-keeping-current.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Interview guide](../interviews/README.md) - screens, loops, and exercises
