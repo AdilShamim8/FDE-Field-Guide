@@ -13,6 +13,7 @@ Watch the Accenture reality-check video last in the set, after the enthusiasm, a
 ## Related documents
 
 - [Lesson 46](46-role-videos.md) - the previous lesson in the course
+- [Lesson 48](48-comparison-videos.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
