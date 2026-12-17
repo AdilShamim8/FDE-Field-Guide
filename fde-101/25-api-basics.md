@@ -13,6 +13,7 @@ Do one hour of the freeCodeCamp course today, then make one real API call from a
 ## Related documents
 
 - [Lesson 24](24-scoping.md) - the previous lesson in the course
+- [Lesson 26](26-python-for-integrations.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Foundations course](../learning-paths/foundations/README.md) - the guide's own HTTP and Python lessons with runnable code
