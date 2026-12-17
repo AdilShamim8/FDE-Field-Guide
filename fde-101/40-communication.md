@@ -13,6 +13,7 @@ Institute the recap habit in your current work now, before any customer-facing r
 ## Related documents
 
 - [Lesson 39](39-handover.md) - the previous lesson in the course
+- [Lesson 41](41-empathy-under-constraints.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
