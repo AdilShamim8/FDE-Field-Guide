@@ -13,6 +13,7 @@ For beginners this is the demand signal: the role is no longer a Palantir curios
 ## Related documents
 
 - [Lesson 08](08-openai-fde-principles.md) - the previous lesson in the course
+- [Lesson 10](10-market-numbers.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
