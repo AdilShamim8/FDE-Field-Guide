@@ -13,6 +13,7 @@ Your next move: finish the capstone if it is not finished, then read Part 4's la
 ## Related documents
 
 - [Lesson 65](65-part-three-recap.md) - the previous lesson in the course
+- [Lesson 67](67-aws-unit-detail.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Role section](../role/README.md) - the full role definition
