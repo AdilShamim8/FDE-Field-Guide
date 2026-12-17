@@ -13,6 +13,7 @@ Commit to the path's schedule: complete it over two weeks alongside this course'
 ## Related documents
 
 - [Lesson 42](42-system-design-at-customers.md) - the previous lesson in the course
+- [Lesson 44](44-part-two-recap.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
