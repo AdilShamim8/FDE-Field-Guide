@@ -19,7 +19,7 @@ Draft the page from the capstone's four files - you should be able to write it i
 
 ## Further reading
 
-- [FDE 101 home](README.md) - the course index
-- [Root guide](../README.md) - the full field guide
+- [The Pragmatic Engineer on FDEs](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) - the role explainer hiring managers read, 2025-08-12
+- [Ramp Builders: Forward Deployed Engineering](https://builders.ramp.com/post/forward-deployed-engineering) - what delivery evidence looks like in practice, 2025-08-05
 
 Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
