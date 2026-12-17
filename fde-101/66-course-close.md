@@ -1,14 +1,14 @@
-# Lesson 66 - Course close and what to read next
+# Lesson 66 - Part 3 close and what to read next
 
-This is the last lesson. You get the honest summary of what this course is and is not, and where to go next inside the repository.
+This lesson closes Part 3. You get the honest summary of what the course is and is not, and where to go next inside the repository.
 
 ## The plain version
 
-What this course is: 66 lessons of verified role knowledge, market numbers with sources, a verified video and website catalog, and a capstone structure - the beginner layer of a field guide that goes much deeper. What it is not: a hiring guarantee, a claim that every market number will hold tomorrow, or a substitute for the repository's own deeper sections. Next: the role section for the full job description; the customer-work section for the delivery craft; the interview section for the loop; the expert practicum for the day you are ready to be tested at the standard this repository holds itself to.
+What this course is: 77 lessons in four parts - verified role knowledge, market numbers with sources, a verified video and website catalog, a capstone structure, and Part 4's deep dive on the 2026 landscape - the beginner layer of a field guide that goes much deeper. What it is not: a hiring guarantee, a claim that every market number will hold tomorrow, or a substitute for the repository's own deeper sections. Next: Part 4 for the 2026 landscape in depth; then the role section for the full job description; the customer-work section for the delivery craft; the interview section for the loop; the expert practicum for the day you are ready to be tested at the standard this repository holds itself to.
 
 ## In your work
 
-Your next move: finish the capstone if it is not finished, then open the interview section - that is where the role knowledge you just built gets converted into an offer.
+Your next move: finish the capstone if it is not finished, then read Part 4's landscape lessons - the interview section is where the role knowledge you just built gets converted into an offer.
 
 ## Related documents
 
