@@ -13,6 +13,7 @@ Take one vague request you received recently and write: the outcome sentence, th
 ## Related documents
 
 - [Lesson 23](23-discovery-basics.md) - the previous lesson in the course
+- [Lesson 25](25-api-basics.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
