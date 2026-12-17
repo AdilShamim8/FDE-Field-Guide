@@ -13,6 +13,7 @@ Write the capstone brief for your chosen workflow tonight - one page: outcome se
 ## Related documents
 
 - [Lesson 57](57-why-real-data.md) - the previous lesson in the course
+- [Lesson 59](59-capstone-evidence.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Expert practicum](../learning-paths/expert-fde-practicum.md) - the expert-level gates the capstone previews
