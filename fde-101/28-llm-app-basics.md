@@ -13,6 +13,7 @@ Pick one task from your own work, write three prompt variants, and record which 
 ## Related documents
 
 - [Lesson 27](27-data-plumbing.md) - the previous lesson in the course
+- [Lesson 29](29-agents-concepts.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
