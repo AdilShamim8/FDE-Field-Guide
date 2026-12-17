@@ -13,6 +13,7 @@ Take any dataset you trust and break it: duplicate a row, null a field, shift a 
 ## Related documents
 
 - [Lesson 26](26-python-for-integrations.md) - the previous lesson in the course
+- [Lesson 28](28-llm-app-basics.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Foundations course](../learning-paths/foundations/README.md) - JSON, SQL, and failure lessons with runnable code
