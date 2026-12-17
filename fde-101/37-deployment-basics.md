@@ -13,6 +13,7 @@ Containerize one small service of yours this week - a Dockerfile, a health endpo
 ## Related documents
 
 - [Lesson 36](36-security-basics.md) - the previous lesson in the course
+- [Lesson 38](38-observability.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Deployment section](../deployment/README.md) - the guide's promotion and readiness-review chapters
