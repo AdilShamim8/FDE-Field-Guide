@@ -13,6 +13,7 @@ Take any LLM output you produced this week and write down: what would make this 
 ## Related documents
 
 - [Lesson 32](32-rag.md) - the previous lesson in the course
+- [Lesson 34](34-ground-truth.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
