@@ -13,6 +13,7 @@ Use the investor material for one thing only: demand trajectory for your salary 
 ## Related documents
 
 - [Lesson 16](16-is-it-right-for-you.md) - the previous lesson in the course
+- [Lesson 18](18-agent-engineer-titles.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
