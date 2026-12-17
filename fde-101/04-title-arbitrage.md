@@ -13,6 +13,7 @@ When a recruiter pitches you an FDE role, ask two questions from this lesson: wh
 ## Related documents
 
 - [Lesson 03](03-fde-vs-solutions.md) - the previous lesson in the course
+- [Lesson 05](05-does-ai-change-the-job.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
