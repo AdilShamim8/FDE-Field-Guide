@@ -13,6 +13,7 @@ This guide ships a full interview section with runnable exercises - use these vi
 ## Related documents
 
 - [Lesson 14](14-career-paths-in.md) - the previous lesson in the course
+- [Lesson 16](16-is-it-right-for-you.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
