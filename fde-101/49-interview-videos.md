@@ -13,6 +13,7 @@ Watch one mock, then run the guide's own mock transcript exercises for the same 
 ## Related documents
 
 - [Lesson 48](48-comparison-videos.md) - the previous lesson in the course
+- [Lesson 50](50-deep-dive-videos.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Interview guide](../interviews/README.md) - the full preparation section with runnable exercises
