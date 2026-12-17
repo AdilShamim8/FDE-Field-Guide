@@ -13,6 +13,7 @@ When you search job boards, run five title queries, not one: forward deployed en
 ## Related documents
 
 - [Lesson 17](17-a16z-perspective.md) - the previous lesson in the course
+- [Lesson 19](19-community-pulse.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
