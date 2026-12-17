@@ -13,6 +13,7 @@ Checkpoint: build the smallest thing that touches five of the eight skills - one
 ## Related documents
 
 - [Lesson 43](43-the-anthropic-path.md) - the previous lesson in the course
+- [Lesson 45](45-how-videos-verified.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Roadmap](../ROADMAP.md) - where this checkpoint sits in the guide's stage gates
