@@ -13,6 +13,7 @@ Write the one-paragraph results section now: score, the two worst failures, the 
 ## Related documents
 
 - [Lesson 59](59-capstone-evidence.md) - the previous lesson in the course
+- [Lesson 61](61-capstone-handover.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Troubleshooting](../troubleshooting/README.md) - classifying and diagnosing failures
