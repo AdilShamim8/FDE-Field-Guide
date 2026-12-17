@@ -13,6 +13,7 @@ Quote these numbers with their dates attached, in interviews and in writing. A c
 ## Related documents
 
 - [Lesson 09](09-aws-unit.md) - the previous lesson in the course
+- [Lesson 11](11-palantir-postings.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
