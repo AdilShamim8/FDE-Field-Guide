@@ -1,6 +1,6 @@
 # FDE 101 - a beginner course on the forward deployed engineer role
 
-This course is for anyone who keeps hearing "forward deployed engineer" and cannot tell hype from job description. You get 88 short lessons in four parts: the role and the 2026 market, the core skills with courses that teach them, a verified video catalog, and a capstone that turns reading into a portfolio. Read in order, or land on any lesson from the index.
+This course is for anyone who keeps hearing "forward deployed engineer" and cannot tell hype from job description. You get 77 short lessons in four parts: the role and the 2026 market, the core skills with courses that teach them, a verified video catalog, and a capstone that turns reading into a portfolio. Read in order, or land on any lesson from the index.
 
 Evidence status, reviewed 2026-12-11: every external fact in these lessons was checked against a live source on that date - fetched pages, official job-board APIs, or YouTube's oEmbed API for videos. Durations are approximate, from search-page metadata. Salary and market figures carry their own source and date in the lesson because they change fast. Where a source is secondhand (an analysis described by another publication), the lesson says so. Nothing here is a company insider's claim or a hiring guarantee.
 
