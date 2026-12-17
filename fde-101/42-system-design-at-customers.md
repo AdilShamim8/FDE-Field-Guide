@@ -13,6 +13,7 @@ Take any system you built and write the one-page decision record: what you chose
 ## Related documents
 
 - [Lesson 41](41-empathy-under-constraints.md) - the previous lesson in the course
+- [Lesson 43](43-the-anthropic-path.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [System design](../system-design/README.md) - constrained architecture and decisions
