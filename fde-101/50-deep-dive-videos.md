@@ -13,6 +13,7 @@ Pick one deep dive and write the three operating rules you would steal for your 
 ## Related documents
 
 - [Lesson 49](49-interview-videos.md) - the previous lesson in the course
+- [Lesson 51](51-skill-videos-discovery.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
