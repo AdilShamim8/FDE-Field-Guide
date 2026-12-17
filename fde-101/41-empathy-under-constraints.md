@@ -13,6 +13,7 @@ Pick the most annoying constraint in your current environment and redesign one c
 ## Related documents
 
 - [Lesson 40](40-communication.md) - the previous lesson in the course
+- [Lesson 42](42-system-design-at-customers.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Customer work](../customer/README.md) - lifecycle, requirements, environments, expectations
