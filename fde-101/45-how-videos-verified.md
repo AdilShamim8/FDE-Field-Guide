@@ -13,6 +13,7 @@ Trust the catalog with the same rule you would apply yourself: before you cite a
 ## Related documents
 
 - [Lesson 44](44-part-two-recap.md) - the previous lesson in the course
+- [Lesson 46](46-role-videos.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Awesome list](../AWESOME.md) - the repository's wider resource index
