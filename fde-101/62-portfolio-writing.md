@@ -13,6 +13,7 @@ Draft the page from the capstone's four files - you should be able to write it i
 ## Related documents
 
 - [Lesson 61](61-capstone-handover.md) - the previous lesson in the course
+- [Lesson 63](63-applying.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Portfolio section](../portfolio/README.md) - project selection and evidence presentation
