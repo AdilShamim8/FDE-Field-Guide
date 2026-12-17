@@ -13,6 +13,7 @@ In interviews and on the job, name the loop explicitly. Ask where learnings from
 ## Related documents
 
 - [Lesson 06](06-what-fdes-do-all-week.md) - the previous lesson in the course
+- [Lesson 08](08-openai-fde-principles.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
