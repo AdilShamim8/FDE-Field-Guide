@@ -13,6 +13,7 @@ Do not pick this career for the title; pick it for the skill pair - production e
 ## Related documents
 
 - [Lesson 04](04-title-arbitrage.md) - the previous lesson in the course
+- [Lesson 06](06-what-fdes-do-all-week.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
