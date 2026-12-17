@@ -13,6 +13,7 @@ Run one discovery conversation this week, even informally, using the did-you-do-
 ## Related documents
 
 - [Lesson 22](22-part-one-recap.md) - the previous lesson in the course
+- [Lesson 24](24-scoping.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Discovery and requirements](../skills/02-discovery-and-requirements.md) - the guide's full interview framework
