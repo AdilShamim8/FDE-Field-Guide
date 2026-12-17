@@ -13,6 +13,7 @@ Score yourself one to five on each of the eight skills today, write the eight nu
 ## Related documents
 
 - [Lesson 20](20-supply-gap.md) - the previous lesson in the course
+- [Lesson 22](22-part-one-recap.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
