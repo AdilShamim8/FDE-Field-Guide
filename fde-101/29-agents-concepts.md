@@ -13,6 +13,7 @@ For your next proposed feature, write the workflow as fixed steps first, then ma
 ## Related documents
 
 - [Lesson 28](28-llm-app-basics.md) - the previous lesson in the course
+- [Lesson 30](30-agent-platforms.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
