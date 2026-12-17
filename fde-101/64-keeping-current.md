@@ -13,6 +13,7 @@ Put the routine on your calendar now: one slot weekly, one quarterly. The course
 ## Related documents
 
 - [Lesson 63](63-applying.md) - the previous lesson in the course
+- [Lesson 65](65-part-three-recap.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Awesome list](../AWESOME.md) - the maintained resource index
