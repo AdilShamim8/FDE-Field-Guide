@@ -20,7 +20,7 @@ Take any system you built and write the one-page decision record: what you chose
 
 ## Further reading
 
-- [FDE 101 home](README.md) - the course index
-- [Root guide](../README.md) - the full field guide
+- [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/) - integration and architecture translation in the vendor's own FDE publication, 2026-10-22
+- [Ramp Builders: Forward Deployed Engineering](https://builders.ramp.com/post/forward-deployed-engineering) - practitioner lessons on fitting systems into customer reality, 2025-08-05
 
 Sources for this lesson were verified 2026-12-11; where a figure carries its own date, that date governs.
