@@ -13,6 +13,7 @@ Work through the foundations setup lesson once exactly as written - environment,
 ## Related documents
 
 - [Lesson 25](25-api-basics.md) - the previous lesson in the course
+- [Lesson 27](27-data-plumbing.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Foundations: setup and first run](../learning-paths/foundations/00-setup-and-first-run.md) - the guide's first runnable lesson
