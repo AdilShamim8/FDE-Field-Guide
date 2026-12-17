@@ -13,6 +13,7 @@ Test your tolerance before training for the role: if a week split evenly between
 ## Related documents
 
 - [Lesson 05](05-does-ai-change-the-job.md) - the previous lesson in the course
+- [Lesson 07](07-the-flywheel.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
