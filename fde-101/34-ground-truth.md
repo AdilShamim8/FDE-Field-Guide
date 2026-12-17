@@ -13,6 +13,7 @@ Draft a one-page ground-truth plan for a hypothetical deployment: case source, l
 ## Related documents
 
 - [Lesson 33](33-evaluation-core.md) - the previous lesson in the course
+- [Lesson 35](35-failure-modes.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Expert practicum](../learning-paths/expert-fde-practicum.md) - the guide's holdout and evaluation gates
