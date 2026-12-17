@@ -13,6 +13,7 @@ Do the friend test this week. One reader, one stumble, one fix - repeat until cl
 ## Related documents
 
 - [Lesson 60](60-capstone-run.md) - the previous lesson in the course
+- [Lesson 62](62-portfolio-writing.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Deployment section](../deployment/README.md) - promotion and readiness reviews
