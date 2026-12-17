@@ -13,6 +13,7 @@ Checkpoint: write your own 90-second answer to what is a forward deployed engine
 ## Related documents
 
 - [Lesson 21](21-boomerang-skills.md) - the previous lesson in the course
+- [Lesson 23](23-discovery-basics.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
