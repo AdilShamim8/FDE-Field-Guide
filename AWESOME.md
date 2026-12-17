@@ -48,6 +48,7 @@ Choose the roadmap that fits your timeline and background.
 
 - [24-Week Enterprise FDE Roadmap](learning-paths/24-week-enterprise-fde-roadmap.md) — the complete curriculum sourced from Codebasics FDE Roadmap 2026. Phase 1 (Weeks 1–16): Python and FastAPI, RAG, Agentic AI and MCP, ERP integration, DevOps, LLMOps, System Design. Phase 2 (Weeks 17–24): Problem Discovery, BRD, TDD, Stakeholder Management, UAT, Change Management. Use this if you are starting from scratch or want the full enterprise context
 - [90-Day FDE Transition Roadmap](learning-paths/90-day-fde-roadmap.md) — accelerated 12-week curriculum synthesizing FDE Academy masterclasses. Use this if you already have production engineering experience
+- [FDE 101 Course](fde-101/README.md) — 77 verified beginner lessons in four parts: the role and the 2026 market, the core skill stack, a verified video catalog, and a capstone. Start here if the term is new
 - [Forward Deployed Engineer (FDE) Roadmap — codebasics](https://www.youtube.com/watch?v=uE4HTkDtp48) — the video walkthrough of the 24-week curriculum by Dhaval Patel and Hemanand Vadivel
 
 ### Background-specific paths
