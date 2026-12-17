@@ -13,6 +13,7 @@ Start the four files now - source note, eval set, failure log, runbook - even be
 ## Related documents
 
 - [Lesson 58](58-capstone-design.md) - the previous lesson in the course
+- [Lesson 60](60-capstone-run.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Market dataset README](../job-market/dataset/README.md) - the lineage discipline in practice
