@@ -13,6 +13,7 @@ Build the smallest possible version on documents you actually have: chunk, embed
 ## Related documents
 
 - [Lesson 31](31-mcp.md) - the previous lesson in the course
+- [Lesson 33](33-evaluation-core.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [AI engineering section](../ai/README.md) - the guide's chapters on application patterns and evaluation
