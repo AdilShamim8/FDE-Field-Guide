@@ -13,6 +13,7 @@ Audit one project of yours against the OWASP Top 10 list and write the two worst
 ## Related documents
 
 - [Lesson 35](35-failure-modes.md) - the previous lesson in the course
+- [Lesson 37](37-deployment-basics.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Engineering section](../engineering/README.md) - the guide's security and infrastructure chapters
