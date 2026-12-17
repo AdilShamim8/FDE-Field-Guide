@@ -13,6 +13,7 @@ When you describe this job to someone, lead with the customer boundary: you buil
 ## Related documents
 
 - [Root guide](../README.md) - all fourteen sections of the field guide and where this course sits
+- [Lesson 02](02-dev-versus-delta.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
