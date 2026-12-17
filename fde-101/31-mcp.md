@@ -13,6 +13,7 @@ Read the MCP unit of the Anthropic partner path or complete the DeepLearning.AI 
 ## Related documents
 
 - [Lesson 30](30-agent-platforms.md) - the previous lesson in the course
+- [Lesson 32](32-rag.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
