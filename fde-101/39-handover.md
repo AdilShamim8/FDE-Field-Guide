@@ -13,6 +13,7 @@ Write the two-page runbook for your Lesson 37-38 service: how to start it, how t
 ## Related documents
 
 - [Lesson 38](38-observability.md) - the previous lesson in the course
+- [Lesson 40](40-communication.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 - [Expert practicum](../learning-paths/expert-fde-practicum.md) - the handover acceptance gate
