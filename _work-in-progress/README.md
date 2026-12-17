@@ -31,3 +31,7 @@ International deployment and residency, engagement pricing and margin measuremen
 ## FDE 101 course wave (2026-12-11)
 
 The new [fde-101/](../fde-101/README.md) course adds 77 lessons plus an index, verified against live sources on 2026-12-11 (see the [research note](../research/fde101_review_2026-12-11.md)). Open items: the video catalog should be re-verified before any major reuse; job-posting facts age fastest; the capstone has no automated grader by design.
+
+## Course polish series (2026-12-17)
+
+Follow-up fixes on top of the FDE 101 wave: the [course index](../fde-101/README.md) count corrected to 77, the duplicated sources block removed from lesson 01, lesson 66 reframed as the Part 3 close, lessons 42 and 62 given their intended sources, next-lesson navigation added to every lesson, and the site navigation, entry-point grid, and review date updated to expose the course. Open item: the full Website V2 (PR 03 in the task plan) remains future work; these commits only surface the course within the existing design.
