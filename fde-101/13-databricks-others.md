@@ -13,6 +13,7 @@ The Associate FDE posting is the beginner's proof that companies hire into this 
 ## Related documents
 
 - [Lesson 12](12-openai-anthropic-postings.md) - the previous lesson in the course
+- [Lesson 14](14-career-paths-in.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
