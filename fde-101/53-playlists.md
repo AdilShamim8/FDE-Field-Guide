@@ -13,6 +13,7 @@ Pick exactly one playlist as your parallel track while you finish this course. T
 ## Related documents
 
 - [Lesson 52](52-skill-videos-build.md) - the previous lesson in the course
+- [Lesson 54](54-hn-threads.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
