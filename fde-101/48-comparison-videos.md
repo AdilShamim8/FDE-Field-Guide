@@ -13,6 +13,7 @@ Watch the AgileWoW panel with the Lesson 3 comparison table open. Pause on each 
 ## Related documents
 
 - [Lesson 47](47-market-videos.md) - the previous lesson in the course
+- [Lesson 49](49-interview-videos.md) - the next lesson in the course
 - [FDE 101 home](../fde-101/README.md) - the course index and how the four parts connect
 - [Glossary](../GLOSSARY.md) - plain definitions of the terms this lesson uses
 
