@@ -124,3 +124,8 @@ The engineering patterns documented across this pillar are implemented as fully 
 7. **OWASP Foundation**: *"Top 10 for Large Language Model Applications (2025/2026)"*. Threat vectors, prompt injection defenses, and architectural guardrails.
 8. **Stripe Engineering**: *"Designing Robust APIs with Idempotency"*. The reference standard for `Idempotency-Key` headers, distributed locking, and replay semantics.
 9. **Empirical Job Market Analysis (2026)**: Independent audit of 146 deduplicated FDE job postings showing **90.4% demand for building production systems and 64.0% demand for API integrations**.
+
+
+## Academy additions (2026-12-26)
+
+- [Runnable integrations module](integrations/README.md) - tested, offline implementations of OAuth token management, pagination, idempotent sync, the transactional outbox, the circuit breaker, a CRM-style connector, and an MCP-style tool gateway
