@@ -100,6 +100,9 @@ Read [STYLING.md](STYLING.md). Change a claim only when the supporting artifact 
 - [Expert practicum](learning-paths/expert-fde-practicum.md) - experienced-engineer acceptance gates
 - [Audit](AUDIT.md) - repository findings and remaining production work
 - [Work in progress](_work-in-progress/README.md) - unresolved evidence and implementation gaps
+- [Academy recovery report](research/academy_recovery_2026-12-26.md) - the 2026-12-26 phase-zero baseline and recovery audit
+- [Academy gap register](research/academy_gaps_2026-12-26.md) - verified gaps the academy mission addresses, with acceptance criteria
+- [Academy research ledger](research/academy_research_2026-12-26.md) - dated external-source checks behind the new material
 
 ## Further reading
 
