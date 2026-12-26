@@ -38,6 +38,8 @@ jobs:
           python research/validate_evidence.py
       - name: Check portable local documentation links
         run: python tools/check_links.py
+      - name: Scan tracked files for credential-shaped content
+        run: python tools/scan_secrets.py
       - name: Retain regression report
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
