@@ -56,10 +56,12 @@ ALLOWLIST = [
 
 # Files excluded wholesale: lock files, binaries, this scanner's own test
 # fixtures (which contain detection patterns on purpose - testing a secret
-# scanner requires strings that look like secrets), and template env files.
+# scanner requires strings that look like secrets), template env files, and
+# the discipline chapter that NAMES the shapes it detects (teaching the
+# patterns requires writing them down).
 SKIP_SUFFIX = (".lock", ".png", ".jpg", ".zip", ".gz", ".woff", ".woff2")
 SKIP_PREFIX = ("tools/tests/",)
-SKIP_NAME = (".env.example", "env.example")
+SKIP_NAME = (".env.example", "env.example", "06-secret-management.md")
 
 
 def is_allowlisted(line: str) -> bool:
