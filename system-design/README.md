@@ -36,3 +36,14 @@ Produce a boundary diagram with identity and egress flows, a source lineage mani
 
 - [Google SRE objectives](https://sre.google/sre-book/service-level-objectives/) - workload objectives and measurements
 - [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/) - architectural review guidance
+
+
+## Academy additions (2026-12-26)
+
+- [Domain-driven design](04-domain-driven-design.md) - shared language, bounded contexts, and translation maps for customer estates
+- [API architecture](05-api-architecture.md) - contracts, versioning, pagination, and error taxonomy across boundaries
+- [Event-driven systems](06-event-driven-systems.md) - delivery semantics, the outbox pattern, and when events are the wrong tool
+- [Modular monolith versus microservices](07-modular-monolith-vs-microservices.md) - the honest deployment-shape default and its module rules
+- [RAG architecture](08-rag-architecture.md) - the five decisions: corpus governance, chunking, candidates, grounding, evaluation
+- [Model gateway](09-model-gateway.md) - custody, budget, routing, and audit at one chokepoint
+- [Architecture exercises](exercises/README.md) - three scenarios with worked reference solutions
