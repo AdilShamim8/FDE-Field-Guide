@@ -45,6 +45,16 @@
 .course-reset{border:0;padding:10px 20px;background:none;color:var(--muted);font:10px var(--mono);text-decoration:underline;text-underline-offset:3px}
 .course-reset:hover{color:var(--blue)}
 @media(max-width:760px){.course-head{flex-direction:column;align-items:flex-start}.part-lessons li{grid-template-columns:20px minmax(0,1fr) 22px}.part-lessons a{font-size:13px}}
+    .roi-section{margin-top:25px;border:1px solid var(--line);background:var(--surface);padding:24px}
+.roi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:16px}
+.roi-field label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.roi-field input{width:100%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:13px var(--mono);padding:9px 10px}
+.roi-field input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.roi-output{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.roi-number{font-family:var(--display);font-size:40px;color:var(--blue);line-height:1}
+.roi-caption{font-family:var(--mono);font-size:11px;color:var(--muted);max-width:420px}
+.roi-note{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:760px){.roi-number{font-size:32px}.roi-output{gap:14px}}
     @media(max-width:760px){.header-inner{flex-wrap:wrap;gap:12px;min-height:68px;padding-block:13px}.menu-toggle{display:grid}.nav{width:100%;order:3;border-top:1px solid var(--line);padding-top:14px;justify-content:space-between;gap:10px}.nav.is-collapsed{display:none}.repo-link span{display:none}.header-actions{gap:10px}.hero{padding-top:32px}.hero-meta{margin-bottom:28px}.hero-meta .edition{display:none}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(68px,13vw,100px)}.hero-lead{font-size:22px;max-width:540px}.diagram{max-width:530px;margin-top:12px}.diagram svg{max-height:290px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat{padding:17px 20px}.stat-label{font-size:10px}.section-head{align-items:flex-start;flex-direction:column;gap:15px}section.content-section{padding-block:42px}h2{font-size:43px}.paths{grid-template-columns:1fr}.path-card{padding:23px;gap:12px}.path-card .display{font-size:34px}.curriculum-layout{grid-template-columns:1fr}.progress-card{padding:22px}.progress-card h3{margin-top:10px}.topics{grid-template-columns:repeat(2,minmax(0,1fr))}.field-notes{grid-template-columns:1fr}.resource-grid{grid-template-columns:1fr;gap:27px}.closing{padding:24px;align-items:flex-start;flex-direction:column}.footer-top{flex-direction:column;gap:15px}}
     @media(max-width:440px){.wrap{padding-inline:19px}.brand{font-size:11px;gap:8px}.brand-mark{width:33px;height:33px;font-size:11px}.header-actions{gap:7px}.icon-button{width:32px;height:32px}.hero h1{font-size:65px}.hero-meta{font-size:9px;letter-spacing:.8px}.hero-lead{font-size:20px}.hero-buttons{gap:12px}.button{padding:12px 14px;font-size:11px}.hero-detail{font-size:15px}.stat{padding:15px 12px;gap:10px}.stat-value{font-size:37px}.stat-label{font-size:9px}.lesson{padding:17px 13px;gap:10px;grid-template-columns:35px minmax(0,1fr) 25px}.lesson-title{font-size:12px}.lesson p{font-size:13px}.topics{grid-template-columns:1fr}.topic-card{min-height:150px}.filters{gap:5px}.filter{padding:8px 9px;font-size:9px}.terminal pre{font-size:11px;padding:16px}.terminal-bar{padding-inline:14px}.field-note{padding:23px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.button:hover,.topic-card:hover{transform:none}}
@@ -162,6 +172,28 @@ python3 learning-paths/foundations/code/complaint_pipeline.py</code></pre></div>
         <div class="section-head"><div><span class="eyebrow section-number">04 / Learn from work you can inspect</span><h2 class="display" id="evidence-title">Real inputs. Honest boundaries.</h2><p>Trace where the data came from, read the implementation, and understand what a passing check proves.</p></div></div>
         <div class="field-notes"><article class="field-note"><span class="eyebrow">DATA NOTE / CFPB METADATA</span><h3 class="display">A small, traceable start.</h3><p>The foundation exercise uses five actual complaint metadata records to teach counting, SQL, and repeat imports.</p><ul><li>Received and captured on October 9, 2026</li><li>One selected product category; no narratives</li><li>An ingestion sample, without triage quality labels</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/portfolio/reference-project/evals/real_data/cfpb_metadata_2026-10-09.json">Inspect the retained input ↗</a><div class="note-footer">The exact October 11 query returned zero records at capture time. The retained sample keeps its original dates.</div></article><article class="field-note"><span class="eyebrow">BUILD NOTE / LOCAL REFERENCE</span><h3 class="display">Inspect how the system behaves.</h3><p>Use the ETISE ticket API to practice request validation, replay, policy retrieval, and routing to human review.</p><ul><li>Deterministic rules and authored sample policies</li><li>Caller-supplied roles for local simulation</li><li>Known regression checks, separate from real-data evaluation</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/portfolio/reference-project/README.md">Run and understand the reference ↗</a><div class="note-footer">The reference has no model calls, authenticated tenant identity, or durable dispatch. The expert route covers the work still needed.</div></article></div>
       </section>
+        <section class="content-section" id="roi" aria-labelledby="roi-title">
+          <div class="section-head"><div><span class="eyebrow section-number">Practice / Deployment economics</span><h2 class="display" id="roi-title">Will it pay back?</h2><p>Run the deployment-economics arithmetic with your own numbers. Every input is named, nothing is hidden, and the result is a range because single-point paybacks hide the assumption that dominates them.</p></div><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/customer/07-deployment-economics.md">Read the economics chapter ↗</a></div>
+          <div class="roi-section">
+            <form id="roi-form" aria-describedby="roi-note">
+              <div class="roi-grid">
+                <div class="roi-field"><label for="roi-impl">Implementation cost</label><input id="roi-impl" type="number" min="0" step="1000" value="40000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-run">Monthly run cost</label><input id="roi-run" type="number" min="0" step="100" value="350" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-hours">Maintenance hours / month</label><input id="roi-hours" type="number" min="0" step="1" value="6" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-rate">Loaded hourly rate</label><input id="roi-rate" type="number" min="0" step="5" value="55" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit">Monthly measured benefit</label><input id="roi-benefit" type="number" min="0" step="500" value="5000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit-low">Benefit - low variant</label><input id="roi-benefit-low" type="number" min="0" step="500" value="3000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit-high">Benefit - high variant</label><input id="roi-benefit-high" type="number" min="0" step="500" value="7000" inputmode="numeric"></div>
+              </div>
+              <p class="roi-note" id="roi-note">Defaults are the Meridian case study's scenario inputs. Replace them with your own: the monthly benefit should come from a named ticket-system query, not a feeling.</p>
+            </form>
+            <div class="roi-output">
+              <div><span class="roi-number" id="roi-payback" aria-live="polite">8.5</span><span class="roi-caption"> months - point payback</span></div>
+              <div><span class="roi-number" id="roi-band" aria-live="polite">5.7\u201314.1</span><span class="roi-caption"> months - sensitivity band (benefit low/high)</span></div>
+            </div>
+            <p class="sr-only" id="roi-status" role="status" aria-live="polite"></p>
+          </div>
+        </section>
       <section class="content-section" id="resources" aria-labelledby="resources-title">
         <div class="section-head"><div><span class="eyebrow section-number">05 / Keep useful references close</span><h2 class="display" id="resources-title">Your working bookshelf.</h2><p>Return to a resource when it helps you make a decision, debug a failure, or explain a result.</p></div></div>
         <div class="resource-grid"><div class="resource-group"><h3 class="display">Learn & build</h3><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/learning-paths/beginner-to-fde.md">Beginner to FDE <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/tree/main/interviews/code/">Runnable coding exercises <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/resources/02-reading.md">Books and further reading <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a></div><div class="resource-group"><h3 class="display">Prepare & present</h3><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/interviews/README.md">Interview practice <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/portfolio/03-presenting-projects.md">Present your project <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/learning-paths/foundations/customer-brief-template.md">Customer brief worksheet <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a></div><div class="resource-group"><h3 class="display">Trace & verify</h3><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/job-market/dataset/README.md">Dated market methodology <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/research/source_checks_2026-10-11.json">Source-check ledger <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/AUDIT.md">Findings and delivery limits <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a></div></div>
@@ -302,6 +334,37 @@ python3 learning-paths/foundations/code/complaint_pipeline.py</code></pre></div>
           updateCourseCount(true);
         });
         renderCourse();
+      }
+
+
+      // --- interactive ROI payback calculator ---
+      const roiForm = document.getElementById('roi-form');
+      if (roiForm) {
+        const num = id => parseFloat(document.getElementById(id).value) || 0;
+        function updateRoi(announce) {
+          const impl = num('roi-impl'), run = num('roi-run'), hours = num('roi-hours'),
+                rate = num('roi-rate'), benefit = num('roi-benefit'),
+                low = num('roi-benefit-low'), high = num('roi-benefit-high');
+          const monthlyCost = run + hours * rate;
+          const net = benefit - monthlyCost;
+          const paybackEl = document.getElementById('roi-payback');
+          const bandEl = document.getElementById('roi-band');
+          const fmt = v => (v >= 1000 ? Math.round(v) : Math.round(v * 10) / 10);
+          if (net > 0) {
+            paybackEl.textContent = fmt(impl / net);
+            const lo = Math.min(low, high), hi = Math.max(low, high);
+            const netLo = lo - monthlyCost, netHi = hi - monthlyCost;
+            bandEl.textContent = netLo > 0 && netHi > 0
+              ? fmt(impl / netHi) + '\u2013' + fmt(impl / netLo)
+              : 'unbounded';
+          } else {
+            paybackEl.textContent = '\u221E';
+            bandEl.textContent = 'never';
+          }
+          if (announce) document.getElementById('roi-status').textContent = 'Payback recalculated.';
+        }
+        roiForm.addEventListener('input', () => updateRoi(true));
+        updateRoi(false);
       }
 
 
