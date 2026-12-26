@@ -35,3 +35,19 @@ The new [fde-101/](../fde-101/README.md) course adds 77 lessons plus an index, v
 ## Course polish series (2026-12-17)
 
 Follow-up fixes on top of the FDE 101 wave: the [course index](../fde-101/README.md) count corrected to 77, the duplicated sources block removed from lesson 01, lesson 66 reframed as the Part 3 close, lessons 42 and 62 given their intended sources, next-lesson navigation added to every lesson, and the site navigation, entry-point grid, and review date updated to expose the course. Open item: the full Website V2 (PR 03 in the task plan) remains future work; these commits only surface the course within the existing design.
+
+
+## Academy follow-ups (2026-12-26)
+
+Remaining work the 2026-12-26 mission verified but did not complete:
+
+- Website V2 (unchanged from the previous wave): lesson-level site
+  navigation, site-wide search beyond topic cards (gap I3), and deeper
+  course browsing remain future work; this mission added the 77-lesson
+  progress tracker, the payback calculator, and the tools grid within the
+  existing design.
+- A dedicated Meridian exercise set (gap E2 remainder): scripted failure
+  injections a learner runs against the case-study code, in the format of
+  the incident drill.
+- Production hardening items are unchanged from Required production work
+  above; nothing in the academy mission changes that boundary.

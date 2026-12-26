@@ -52,3 +52,10 @@ The JSON checks validate structure, declarations, and cross-references. They do 
 
 - [Nehal Vyas](https://fde.hinehal.com/blogs/fde-interview-questions) - published preparation guidance
 - [Sundeep Teki](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026) - practitioner guide; not a company scoring policy
+
+
+## Academy additions (2026-12-26)
+
+- [Build versus buy round](20-build-vs-buy-round.md) - the frame, worked prompts, common mistakes, and rubric
+- [Business impact round](21-business-impact-round.md) - defending measurement plans instead of inventing numbers
+- [Interactive mock rounds](simulators/README.md) - a deterministic scenario runner with rubric scoring and expected reasoning

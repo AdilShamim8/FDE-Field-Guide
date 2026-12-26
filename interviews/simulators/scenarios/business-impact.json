@@ -1,0 +1,34 @@
+{
+  "id": "business-impact",
+  "title": "Business impact: what did we get for the money",
+  "prompt": "You delivered a document assistant to a 200-person back office two weeks ago. In the steering meeting the sponsor asks: what did we get for the money? Answer as you would in the meeting.",
+  "steps": [
+    {
+      "id": "baseline",
+      "question": "What is your first move in the meeting?",
+      "expected": "Refuse the invented number and anchor on the baseline: name the ticket-system queries (searches per document, minutes per case) and the pre-delivery window you captured.",
+      "criteria": [
+        {"name": "anchors on measured baseline", "points": 2, "keywords": ["baseline", "before", "ticket system", "queries"]},
+        {"name": "refuses to invent a figure", "points": 2, "keywords": ["measured", "not guess", "data", "evidence", "first measured"]}
+      ]
+    },
+    {
+      "id": "metrics",
+      "question": "Which metrics do you commit to reporting, and how do you keep speed from hiding quality loss?",
+      "expected": "Handle time WITH escalation/citation rates (the attribution rule); adoption as weekly active users among the 200; error or rework counts if tracked. Speed alone rewards guessing.",
+      "criteria": [
+        {"name": "co-reports speed with quality", "points": 2, "keywords": ["escalation", "citation", "quality", "error", "rework"]},
+        {"name": "includes adoption", "points": 2, "keywords": ["adoption", "active users", "usage"]}
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "question": "The sponsor pushes: give me a number now. What do you say?",
+      "expected": "A range with its sensitivity band, the date the first measured comparison lands, and what would falsify the claim - not a confident point estimate.",
+      "criteria": [
+        {"name": "offers a range with basis", "points": 2, "keywords": ["range", "band", "assumption", "sensitivity"]},
+        {"name": "commits to a measurement date", "points": 2, "keywords": ["by the 15th", "date", "two weeks", "next window", "when"]}
+      ]
+    }
+  ]
+}

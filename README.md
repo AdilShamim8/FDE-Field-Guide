@@ -34,16 +34,16 @@ The earlier [market summary](job-market/dataset/fde_market_data.json) is histori
 
 - [Role](role/README.md) - responsibilities and title boundaries
 - [Skills](skills/README.md) - technical and customer-facing competencies
-- [Engineering](engineering/README.md) - prototypes, APIs, pipelines, infrastructure, and security
-- [Customer work](customer/README.md) - discovery, scope, constraints, and expectations
+- [Engineering](engineering/README.md) - prototypes, APIs and integrations, pipelines, infrastructure, security, and secret management
+- [Customer work](customer/README.md) - discovery, templates, requirements, expectations, and deployment economics
 - [AI engineering](ai/README.md) - application patterns, tools, evaluation, and monitoring
 - [Deployment](deployment/README.md) - promotion and readiness reviews
-- [System design](system-design/README.md) - constrained architecture and decisions
+- [System design](system-design/README.md) - constrained architecture, DDD and API contracts, event-driven delivery, RAG and gateways, decision records, and exercises
 - [Troubleshooting](troubleshooting/README.md) - diagnosis and incident response
-- [Case studies](case-studies/README.md) - sourced material and clearly identified design exercises
+- [Case studies](case-studies/README.md) - sourced material, design exercises, and the runnable Meridian deployment
 - [Job market](job-market/README.md) - dated observations and interpretation limits
 - [Learning paths](learning-paths/README.md) - background-specific routes and expert work products
-- [Interviews](interviews/README.md) - preparation, selection signals, rubrics, transcripts, and code
+- [Interviews](interviews/README.md) - preparation, selection signals, rubrics, transcripts, code, and interactive mock rounds
 - [Portfolio](portfolio/README.md) - project selection and evidence presentation
 - [Resources](resources/README.md) - further tools, literature, and communities
 
@@ -100,6 +100,9 @@ Read [STYLING.md](STYLING.md). Change a claim only when the supporting artifact 
 - [Expert practicum](learning-paths/expert-fde-practicum.md) - experienced-engineer acceptance gates
 - [Audit](AUDIT.md) - repository findings and remaining production work
 - [Work in progress](_work-in-progress/README.md) - unresolved evidence and implementation gaps
+- [Academy recovery report](research/academy_recovery_2026-12-26.md) - the 2026-12-26 phase-zero baseline and recovery audit
+- [Academy gap register](research/academy_gaps_2026-12-26.md) - verified gaps the academy mission addresses, with acceptance criteria
+- [Academy research ledger](research/academy_research_2026-12-26.md) - dated external-source checks behind the new material
 
 ## Further reading
 

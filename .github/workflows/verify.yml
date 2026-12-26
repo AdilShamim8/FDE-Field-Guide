@@ -25,9 +25,12 @@ jobs:
           python -m pip install -r portfolio/reference-project/requirements.txt -c portfolio/reference-project/requirements.lock
           python -m pip check
       - name: Exercise runtime failure boundaries
-        run: python -m pytest interviews/code/ portfolio/reference-project/tests/ job-market/dataset/tests/ learning-paths/foundations/code/ research/tests/ -q
+        run: python -m pytest customer/roi/tests/ customer/simulation/tests/ engineering/integrations/tests/ interviews/simulators/tests/ interviews/code/ portfolio/case-study-meridian/meridian/tests/ portfolio/reference-project/tests/ job-market/dataset/tests/ learning-paths/foundations/code/ research/tests/ tools/tests/ -q
       - name: Check known regression contracts
         run: python portfolio/reference-project/evals/run_evals.py --report "$RUNNER_TEMP/etise-regression.json"
+      - name: Run the Meridian golden eval cases
+        run: python -m meridian.evals
+        working-directory: portfolio/case-study-meridian
       - name: Validate fixture declarations and dataset accounting
         run: |
           python portfolio/reference-project/evals/curate_eval_dataset.py
@@ -38,6 +41,8 @@ jobs:
           python research/validate_evidence.py
       - name: Check portable local documentation links
         run: python tools/check_links.py
+      - name: Scan tracked files for credential-shaped content
+        run: python tools/scan_secrets.py
       - name: Retain regression report
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

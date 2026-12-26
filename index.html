@@ -24,6 +24,37 @@
     .field-notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.field-note{border:1px solid var(--line);background:var(--paper);padding:27px}.field-note h3{font-size:34px;color:var(--blue);margin-top:18px}.field-note p{font-size:16px;color:var(--muted);margin-bottom:18px}.field-note ul{padding-left:19px;font-size:14px;color:var(--muted)}.note-footer{border-top:1px solid var(--line);padding-top:17px;font:10px/1.8 var(--mono);color:var(--muted);margin-top:23px}.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.resource-group h3{font-size:29px;color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:0}.resource-group a{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;text-decoration:none;padding:15px 0}.resource-group a:hover{color:var(--blue)}.resource-group .icon{width:13px}.closing{display:flex;justify-content:space-between;gap:30px;align-items:center;background:var(--blue-light);border:1px solid var(--blue);padding:30px 34px;margin-top:38px}.closing h3{font-size:36px;color:var(--blue);margin-bottom:6px}.closing p{font-size:15px;margin:0}.footer{padding-block:28px;font-size:10px;color:var(--muted);line-height:1.9}.footer-top{display:flex;justify-content:space-between;gap:25px}.footer-links{display:flex;flex-wrap:wrap;gap:18px}.footer a{text-decoration:none}.footer a:hover{text-decoration:underline}.footer-credit{border-top:1px solid var(--line);margin-top:20px;padding-top:15px;font-size:9px}.noscript{padding:13px;border:1px solid var(--line);margin:15px 0;background:var(--surface);font-size:14px}
     @media(min-width:1400px){.hero-grid{gap:70px}.hero h1{font-size:98px}}
     @media(max-width:1000px){.wrap{padding-inline:24px}.nav{gap:17px}.hero-grid{gap:26px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.hero h1{font-size:82px}.hero-lead{font-size:21px}.hero-detail{font-size:15px}.diagram{padding:15px}.paths{gap:12px}.path-card{padding:20px}.stat{padding:17px 14px;gap:10px}.stat-label{font-size:9px}.catalog-toolbar{align-items:flex-start;flex-direction:column}.search-box{width:100%;max-width:420px}.curriculum-layout{gap:18px}.resource-grid{gap:22px}}
+    .course-progress{border:1px solid var(--line);background:var(--paper);margin-top:25px}
+.course-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.course-head h3{margin:0;font-size:22px}
+.course-summary{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.course-bar{flex:1;min-width:150px;display:flex;align-items:center;gap:10px}
+.course-parts{padding:6px 20px 18px}
+.part-toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;border:0;background:none;padding:11px 0;font-family:var(--mono);font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--blue);border-bottom:1px solid var(--line)}
+.part-toggle:hover{text-decoration:underline}
+.part-toggle .part-count{color:var(--muted)}
+.part-lessons{list-style:none;margin:0;padding:0 0 8px}
+.part-lessons li{display:grid;grid-template-columns:24px minmax(0,1fr) 26px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.part-lessons li:last-child{border-bottom:0}
+.part-lessons a{font-size:14px;text-decoration:none;color:var(--ink)}
+.part-lessons a:hover{color:var(--blue);text-decoration:underline}
+.part-lessons .lesson-no{font-family:var(--mono);font-size:10px;color:var(--muted)}
+.part-lessons input{appearance:none;width:17px;height:17px;margin:0;border:1px solid var(--muted);background:var(--paper);cursor:pointer;display:grid;place-content:center}
+.part-lessons input:checked{background:var(--blue);border-color:var(--blue)}
+.part-lessons input:checked::before{content:"";width:6px;height:3px;border-left:2px solid var(--paper);border-bottom:2px solid var(--paper);transform:rotate(-45deg) translateY(-1px)}
+.course-reset{border:0;padding:10px 20px;background:none;color:var(--muted);font:10px var(--mono);text-decoration:underline;text-underline-offset:3px}
+.course-reset:hover{color:var(--blue)}
+@media(max-width:760px){.course-head{flex-direction:column;align-items:flex-start}.part-lessons li{grid-template-columns:20px minmax(0,1fr) 22px}.part-lessons a{font-size:13px}}
+    .roi-section{margin-top:25px;border:1px solid var(--line);background:var(--surface);padding:24px}
+.roi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:16px}
+.roi-field label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.roi-field input{width:100%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:13px var(--mono);padding:9px 10px}
+.roi-field input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.roi-output{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.roi-number{font-family:var(--display);font-size:40px;color:var(--blue);line-height:1}
+.roi-caption{font-family:var(--mono);font-size:11px;color:var(--muted);max-width:420px}
+.roi-note{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:760px){.roi-number{font-size:32px}.roi-output{gap:14px}}
     @media(max-width:760px){.header-inner{flex-wrap:wrap;gap:12px;min-height:68px;padding-block:13px}.menu-toggle{display:grid}.nav{width:100%;order:3;border-top:1px solid var(--line);padding-top:14px;justify-content:space-between;gap:10px}.nav.is-collapsed{display:none}.repo-link span{display:none}.header-actions{gap:10px}.hero{padding-top:32px}.hero-meta{margin-bottom:28px}.hero-meta .edition{display:none}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(68px,13vw,100px)}.hero-lead{font-size:22px;max-width:540px}.diagram{max-width:530px;margin-top:12px}.diagram svg{max-height:290px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat{padding:17px 20px}.stat-label{font-size:10px}.section-head{align-items:flex-start;flex-direction:column;gap:15px}section.content-section{padding-block:42px}h2{font-size:43px}.paths{grid-template-columns:1fr}.path-card{padding:23px;gap:12px}.path-card .display{font-size:34px}.curriculum-layout{grid-template-columns:1fr}.progress-card{padding:22px}.progress-card h3{margin-top:10px}.topics{grid-template-columns:repeat(2,minmax(0,1fr))}.field-notes{grid-template-columns:1fr}.resource-grid{grid-template-columns:1fr;gap:27px}.closing{padding:24px;align-items:flex-start;flex-direction:column}.footer-top{flex-direction:column;gap:15px}}
     @media(max-width:440px){.wrap{padding-inline:19px}.brand{font-size:11px;gap:8px}.brand-mark{width:33px;height:33px;font-size:11px}.header-actions{gap:7px}.icon-button{width:32px;height:32px}.hero h1{font-size:65px}.hero-meta{font-size:9px;letter-spacing:.8px}.hero-lead{font-size:20px}.hero-buttons{gap:12px}.button{padding:12px 14px;font-size:11px}.hero-detail{font-size:15px}.stat{padding:15px 12px;gap:10px}.stat-value{font-size:37px}.stat-label{font-size:9px}.lesson{padding:17px 13px;gap:10px;grid-template-columns:35px minmax(0,1fr) 25px}.lesson-title{font-size:12px}.lesson p{font-size:13px}.topics{grid-template-columns:1fr}.topic-card{min-height:150px}.filters{gap:5px}.filter{padding:8px 9px;font-size:9px}.terminal pre{font-size:11px;padding:16px}.terminal-bar{padding-inline:14px}.field-note{padding:23px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.button:hover,.topic-card:hover{transform:none}}
@@ -45,7 +76,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#main" aria-label="FDE Field Guide home"><span class="brand-mark" aria-hidden="true">FDE</span>FIELD GUIDE</a>
       <nav class="nav" id="main-nav" aria-label="Main navigation">
-        <a href="#foundations">Start learning</a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/fde-101/README.md">FDE 101</a><a href="#catalog">Curriculum</a><a href="#paths">Learning paths</a><a href="#resources">Resources</a>
+        <a href="#foundations">Start learning</a><a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/fde-101/README.md">FDE 101</a><a href="#catalog">Curriculum</a><a href="#paths">Learning paths</a><a href="#roi">Payback tool</a><a href="#tools">Tools</a><a href="#resources">Resources</a>
       </nav>
       <div class="header-actions">
         <a class="repo-link" href="https://github.com/AdilShamim8/FDE-Field-Guide" aria-label="FDE Field Guide on GitHub"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg><span>GitHub</span></a>
@@ -92,6 +123,15 @@
           <article class="path-card"><span class="tag">Deepen / experienced</span><h3 class="display">From code to ownership.</h3><p>Demonstrate independent evaluation, authenticated authority, recovery, and the economics of operating a system.</p><ul><li>Acceptance gates with retained evidence</li><li>Failure and recovery exercises</li><li>A handover another person can follow</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/learning-paths/expert-fde-practicum.md">Explore the expert practicum →</a></article>
           <article class="path-card course-card"><span class="tag">Course / 77 lessons</span><h3 class="display">FDE 101: the complete beginner course.</h3><p>Four parts in 77 short lessons: the role and the 2026 market with verified numbers, the core skill stack with free teachers, a verified video catalog, and a capstone that turns reading into a portfolio piece.</p><ul><li>Every external fact checked against a live source on 2026-12-11</li><li>Starts from zero - no prior FDE knowledge assumed</li><li>Closes with a capstone you can show a hiring manager</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/fde-101/README.md">Open the course on GitHub →</a></article>
         </div>
+        <section class="course-progress" id="course-progress" aria-labelledby="course-progress-title" hidden>
+          <div class="course-head">
+            <h3 class="display" id="course-progress-title">Course progress - 77 lessons</h3>
+            <div class="course-bar"><progress id="course-progress-bar" value="0" max="77" aria-label="Course progress"></progress><span class="course-summary" id="course-progress-count">0 / 77 practiced</span></div>
+            <p class="sr-only" id="course-progress-status" role="status" aria-live="polite"></p>
+          </div>
+          <div class="course-parts" id="course-parts"></div>
+          <button class="course-reset" type="button" id="course-progress-reset" hidden>Reset course progress</button>
+        </section>
         <div class="terminal"><div class="terminal-bar"><span>YOUR FIRST RUN / PYTHON 3.12</span><button class="copy-button" id="copy-command" type="button" hidden>Copy</button></div><pre><code id="quickstart">git clone https://github.com/AdilShamim8/FDE-Field-Guide.git
 cd FDE-Field-Guide
 python3 learning-paths/foundations/code/complaint_pipeline.py</code></pre></div>
@@ -131,6 +171,48 @@ python3 learning-paths/foundations/code/complaint_pipeline.py</code></pre></div>
       <section class="content-section" id="evidence" aria-labelledby="evidence-title">
         <div class="section-head"><div><span class="eyebrow section-number">04 / Learn from work you can inspect</span><h2 class="display" id="evidence-title">Real inputs. Honest boundaries.</h2><p>Trace where the data came from, read the implementation, and understand what a passing check proves.</p></div></div>
         <div class="field-notes"><article class="field-note"><span class="eyebrow">DATA NOTE / CFPB METADATA</span><h3 class="display">A small, traceable start.</h3><p>The foundation exercise uses five actual complaint metadata records to teach counting, SQL, and repeat imports.</p><ul><li>Received and captured on October 9, 2026</li><li>One selected product category; no narratives</li><li>An ingestion sample, without triage quality labels</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/portfolio/reference-project/evals/real_data/cfpb_metadata_2026-10-09.json">Inspect the retained input ↗</a><div class="note-footer">The exact October 11 query returned zero records at capture time. The retained sample keeps its original dates.</div></article><article class="field-note"><span class="eyebrow">BUILD NOTE / LOCAL REFERENCE</span><h3 class="display">Inspect how the system behaves.</h3><p>Use the ETISE ticket API to practice request validation, replay, policy retrieval, and routing to human review.</p><ul><li>Deterministic rules and authored sample policies</li><li>Caller-supplied roles for local simulation</li><li>Known regression checks, separate from real-data evaluation</li></ul><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/portfolio/reference-project/README.md">Run and understand the reference ↗</a><div class="note-footer">The reference has no model calls, authenticated tenant identity, or durable dispatch. The expert route covers the work still needed.</div></article></div>
+      </section>
+        <section class="content-section" id="roi" aria-labelledby="roi-title">
+          <div class="section-head"><div><span class="eyebrow section-number">Practice / Deployment economics</span><h2 class="display" id="roi-title">Will it pay back?</h2><p>Run the deployment-economics arithmetic with your own numbers. Every input is named, nothing is hidden, and the result is a range because single-point paybacks hide the assumption that dominates them.</p></div><a class="small-link" href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/customer/07-deployment-economics.md">Read the economics chapter ↗</a></div>
+          <div class="roi-section">
+            <form id="roi-form" aria-describedby="roi-note">
+              <div class="roi-grid">
+                <div class="roi-field"><label for="roi-impl">Implementation cost</label><input id="roi-impl" type="number" min="0" step="1000" value="40000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-run">Monthly run cost</label><input id="roi-run" type="number" min="0" step="100" value="350" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-hours">Maintenance hours / month</label><input id="roi-hours" type="number" min="0" step="1" value="6" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-rate">Loaded hourly rate</label><input id="roi-rate" type="number" min="0" step="5" value="55" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit">Monthly measured benefit</label><input id="roi-benefit" type="number" min="0" step="500" value="5000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit-low">Benefit - low variant</label><input id="roi-benefit-low" type="number" min="0" step="500" value="3000" inputmode="numeric"></div>
+                <div class="roi-field"><label for="roi-benefit-high">Benefit - high variant</label><input id="roi-benefit-high" type="number" min="0" step="500" value="7000" inputmode="numeric"></div>
+              </div>
+              <p class="roi-note" id="roi-note">Defaults are the Meridian case study's scenario inputs. Replace them with your own: the monthly benefit should come from a named ticket-system query, not a feeling.</p>
+            </form>
+            <div class="roi-output">
+              <div><span class="roi-number" id="roi-payback" aria-live="polite">8.5</span><span class="roi-caption"> months - point payback</span></div>
+              <div><span class="roi-number" id="roi-band" aria-live="polite">5.7\u201314.1</span><span class="roi-caption"> months - sensitivity band (benefit low/high)</span></div>
+            </div>
+            <p class="sr-only" id="roi-status" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+      <section class="content-section" id="tools" aria-labelledby="tools-title">
+        <div class="section-head"><div><span class="eyebrow section-number">Practice / Runnable tools</span><h2 class="display" id="tools-title">Tools you can run today.</h2><p>Everything here is deterministic, offline, and tested in CI. No keys, no cloud accounts, no model calls.</p></div></div>
+        <div class="resource-grid">
+          <div class="resource-group"><h3 class="display">Practice the craft</h3>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/tree/main/customer/simulation">Discovery call simulation <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/tree/main/interviews/simulators">Interactive mock rounds <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/customer/roi/roi_calculator.py">Sourced-input ROI calculator <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+          </div>
+          <div class="resource-group"><h3 class="display">Read a full deployment</h3>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/case-studies/06-enterprise-meridian-assistant.md">The Meridian case study <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/tree/main/case-studies/meridian-docs">All 20 lifecycle documents <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/case-studies/meridian-docs/demo.md">Run the assistant demo <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+          </div>
+          <div class="resource-group"><h3 class="display">Integration patterns</h3>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/tree/main/engineering/integrations">Tested integration modules <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/engineering/integrations/MCP_GATEWAY.md">The MCP-style tool gateway <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+            <a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/system-design/exercises/README.md">Architecture exercises with solutions <svg class="icon" aria-hidden="true"><use href="#external-icon"/></svg></a>
+          </div>
+        </div>
       </section>
       <section class="content-section" id="resources" aria-labelledby="resources-title">
         <div class="section-head"><div><span class="eyebrow section-number">05 / Keep useful references close</span><h2 class="display" id="resources-title">Your working bookshelf.</h2><p>Return to a resource when it helps you make a decision, debug a failure, or explain a result.</p></div></div>
@@ -190,6 +272,121 @@ python3 learning-paths/foundations/code/complaint_pipeline.py</code></pre></div>
       reset.hidden = false;
       reset.addEventListener('click', () => { practiced.clear(); write(keys.practice, '[]'); updatePractice(true); });
       updatePractice();
+      const LESSON_SLUGS = { 1:'what-is-an-fde',2:'dev-versus-delta',3:'fde-vs-solutions',4:'title-arbitrage',5:'does-ai-change-the-job',6:'what-fdes-do-all-week',7:'the-flywheel',8:'openai-fde-principles',9:'aws-unit',10:'market-numbers',11:'palantir-postings',12:'openai-anthropic-postings',13:'databricks-others',14:'career-paths-in',15:'interview-overview',16:'is-it-right-for-you',17:'a16z-perspective',18:'agent-engineer-titles',19:'community-pulse',20:'supply-gap',21:'boomerang-skills',22:'part-one-recap',23:'discovery-basics',24:'scoping',25:'api-basics',26:'python-for-integrations',27:'data-plumbing',28:'llm-app-basics',29:'agents-concepts',30:'agent-platforms',31:'mcp',32:'rag',33:'evaluation-core',34:'ground-truth',35:'failure-modes',36:'security-basics',37:'deployment-basics',38:'observability',39:'handover',40:'communication',41:'empathy-under-constraints',42:'system-design-at-customers',43:'the-anthropic-path',44:'part-two-recap',45:'how-videos-verified',46:'role-videos',47:'market-videos',48:'comparison-videos',49:'interview-videos',50:'deep-dive-videos',51:'skill-videos-discovery',52:'skill-videos-build',53:'playlists',54:'hn-threads',55:'websites-role',56:'websites-learning',57:'why-real-data',58:'capstone-design',59:'capstone-evidence',60:'capstone-run',61:'capstone-handover',62:'portfolio-writing',63:'applying',64:'keeping-current',65:'part-three-recap',66:'course-close',67:'aws-unit-detail',68:'microsoft-frontier',69:'deployment-gap',70:'anthropic-applied-ai',71:'bootcamp-model',72:'what-companies-ask',73:'salary-ladder',74:'contract-vs-hire',75:'robotics-and-agents',76:'fde-vs-ai-engineer',77:'history-deep' };
+
+
+      // --- FDE 101 course progress tracker (77 lessons, 4 parts) ---
+      const COURSE_PARTS = [
+        { id: 'p1', label: 'Part 1 - The role and the market', range: [1, 22] },
+        { id: 'p2', label: 'Part 2 - The core skill stack', range: [23, 44] },
+        { id: 'p3', label: 'Part 3 - The catalog and the capstone', range: [45, 66] },
+        { id: 'p4', label: 'Part 4 - The 2026 landscape in depth', range: [67, 77] }
+      ];
+      const LESSON_TITLES = { 1:'What is an FDE',2:'Dev versus Delta',3:'FDE versus solutions engineer',4:'Title arbitrage',5:'Does AI change the job',6:'What FDEs do all week',7:'The flywheel',8:'OpenAI FDE principles',9:'The AWS unit',10:'Market numbers',11:'Palantir postings',12:'OpenAI and Anthropic postings',13:'Databricks and others',14:'Career paths in',15:'Interview overview',16:'Is it right for you',17:'The a16z perspective',18:'Agent engineer titles',19:'Community pulse',20:'The supply gap',21:'Boomerang skills',22:'Part 1 recap',23:'Discovery basics',24:'Scoping',25:'API basics',26:'Python for integrations',27:'Data plumbing',28:'LLM app basics',29:'Agents concepts',30:'Agent platforms',31:'MCP',32:'RAG',33:'Evaluation core',34:'Ground truth',35:'Failure modes',36:'Security basics',37:'Deployment basics',38:'Observability',39:'Handover',40:'Communication',41:'Empathy under constraints',42:'System design at customers',43:'The Anthropic path',44:'Part 2 recap',45:'How videos are verified',46:'Role videos',47:'Market videos',48:'Comparison videos',49:'Interview videos',50:'Deep dive videos',51:'Skill videos - discovery',52:'Skill videos - build',53:'Playlists',54:'HN threads',55:'Websites - the role',56:'Websites - learning',57:'Why real data',58:'Capstone design',59:'Capstone evidence',60:'Capstone run',61:'Capstone handover',62:'Portfolio writing',63:'Applying',64:'Keeping current',65:'Part 3 recap',66:'Course close',67:'AWS unit in detail',68:'Microsoft Frontier',69:'The deployment gap',70:'Anthropic Applied AI',71:'The bootcamp model',72:'What companies ask',73:'The salary ladder',74:'Contract versus hire',75:'Robotics and agents',76:'FDE versus AI engineer',77:'The full history' };
+      const courseSection = document.getElementById('course-progress');
+      if (courseSection && window.localStorage) {
+        const courseKey = 'fde-field-guide:course:v1';
+        let courseDone;
+        try { courseDone = new Set(JSON.parse(localStorage.getItem(courseKey) || '[]')); } catch { courseDone = new Set(); }
+        const partsHost = document.getElementById('course-parts');
+        const courseCount = document.getElementById('course-progress-count');
+        const courseBar = document.getElementById('course-progress-bar');
+        const courseStatus = document.getElementById('course-progress-status');
+        const courseReset = document.getElementById('course-progress-reset');
+        courseSection.hidden = false;
+        courseReset.hidden = false;
+        function lessonFile(n) { return String(n).padStart(2, '0') + '-' + LESSON_SLUGS[n]; }
+        function renderCourse() {
+          partsHost.textContent = '';
+          COURSE_PARTS.forEach(part => {
+            const doneInPart = part.range[1] - part.range[0] + 1;
+            const toggle = document.createElement('button');
+            toggle.type = 'button';
+            toggle.className = 'part-toggle';
+            toggle.setAttribute('aria-expanded', 'false');
+            const partKey = 'course-' + part.id;
+            toggle.innerHTML = '<span>' + part.label + ' <span class="part-count" data-part-count="' + part.id + '"></span></span><span aria-hidden="true">+</span>';
+            const list = document.createElement('ul');
+            list.className = 'part-lessons';
+            list.id = 'course-list-' + part.id;
+            list.hidden = true;
+            for (let n = part.range[0]; n <= part.range[1]; n++) {
+              const li = document.createElement('li');
+              const label = 'Lesson ' + String(n).padStart(2, '0') + ', ' + LESSON_TITLES[n];
+              li.innerHTML = '<span class="lesson-no">' + String(n).padStart(2, '0') + '</span>' +
+                '<a href="https://github.com/AdilShamim8/FDE-Field-Guide/blob/main/fde-101/' + lessonFile(n) + '.md">' + LESSON_TITLES[n] + ' ↗</a>' +
+                '<label class="practice-label"><input type="checkbox" data-lesson="' + n + '" aria-label="Mark ' + label + ' as practiced"' + (courseDone.has(String(n)) ? ' checked' : '') + '><span class="sr-only">Mark practiced</span></label>';
+              list.appendChild(li);
+            }
+            toggle.addEventListener('click', () => {
+              const open = toggle.getAttribute('aria-expanded') === 'true';
+              toggle.setAttribute('aria-expanded', String(!open));
+              list.hidden = open;
+              toggle.querySelector('span:last-child').textContent = open ? '+' : '\u2212';
+            });
+            partsHost.appendChild(toggle);
+            partsHost.appendChild(list);
+          });
+          partsHost.querySelectorAll('input[data-lesson]').forEach(box => box.addEventListener('change', () => {
+            if (box.checked) courseDone.add(box.dataset.lesson); else courseDone.delete(box.dataset.lesson);
+            try { localStorage.setItem(courseKey, JSON.stringify([...courseDone])); } catch {}
+            updateCourseCount(true);
+          }));
+          updateCourseCount(false);
+        }
+        function updateCourseCount(announce) {
+          const total = 77;
+          partsHost.querySelectorAll('[data-part-count]').forEach(spanEl => {
+            const part = COURSE_PARTS.find(p => 'course-' + p.id === 'course-' + p.id && spanEl.dataset.partCount === p.id);
+            let done = 0;
+            for (let n = part.range[0]; n <= part.range[1]; n++) if (courseDone.has(String(n))) done++;
+            spanEl.textContent = done + '/' + (part.range[1] - part.range[0] + 1);
+          });
+          courseCount.textContent = courseDone.size + ' / ' + total + ' practiced';
+          courseBar.value = courseDone.size;
+          courseBar.textContent = courseDone.size + ' of ' + total + ' lessons practiced';
+          if (announce) courseStatus.textContent = courseDone.size + ' of ' + total + ' lessons marked as practiced.';
+        }
+        courseReset.addEventListener('click', () => {
+          courseDone.clear();
+          try { localStorage.setItem(courseKey, '[]'); } catch {}
+          renderCourse();
+          updateCourseCount(true);
+        });
+        renderCourse();
+      }
+
+
+      // --- interactive ROI payback calculator ---
+      const roiForm = document.getElementById('roi-form');
+      if (roiForm) {
+        const num = id => parseFloat(document.getElementById(id).value) || 0;
+        function updateRoi(announce) {
+          const impl = num('roi-impl'), run = num('roi-run'), hours = num('roi-hours'),
+                rate = num('roi-rate'), benefit = num('roi-benefit'),
+                low = num('roi-benefit-low'), high = num('roi-benefit-high');
+          const monthlyCost = run + hours * rate;
+          const net = benefit - monthlyCost;
+          const paybackEl = document.getElementById('roi-payback');
+          const bandEl = document.getElementById('roi-band');
+          const fmt = v => (v >= 1000 ? Math.round(v) : Math.round(v * 10) / 10);
+          if (net > 0) {
+            paybackEl.textContent = fmt(impl / net);
+            const lo = Math.min(low, high), hi = Math.max(low, high);
+            const netLo = lo - monthlyCost, netHi = hi - monthlyCost;
+            bandEl.textContent = netLo > 0 && netHi > 0
+              ? fmt(impl / netHi) + '\u2013' + fmt(impl / netLo)
+              : 'unbounded';
+          } else {
+            paybackEl.textContent = '\u221E';
+            bandEl.textContent = 'never';
+          }
+          if (announce) document.getElementById('roi-status').textContent = 'Payback recalculated.';
+        }
+        roiForm.addEventListener('input', () => updateRoi(true));
+        updateRoi(false);
+      }
+
 
       const search = document.getElementById('topic-search');
       const filters = [...document.querySelectorAll('.filter')];
