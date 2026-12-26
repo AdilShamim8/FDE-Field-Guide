@@ -114,3 +114,9 @@ frameworks within this repository:
 - [When not to use AI](05-when-not-to-use-ai.md) - the four disqualifiers and the downgrade conversation
 - [The requested feature and the underlying problem](06-request-vs-problem.md) - the five-question ladder with worked examples
 - [Discovery call simulation](simulation/README.md) - a deterministic drill for the fact ladder, runnable offline
+
+
+## Academy economics additions (2026-12-26)
+
+- [Deployment economics](07-deployment-economics.md) - the four cost lines, the benefit lines that survive scrutiny, and the three honesty rules
+- [ROI tools](roi/README.md) - the sourced-input calculator with sensitivity bands, plus the business-case and customer-report templates

@@ -12,6 +12,8 @@ goes in it. Fill them during the work, not afterwards from memory.
 - [Architecture decision record template](architecture-decision-record-template.md) - one significant decision, its context, and its rejected alternatives
 - [Implementation plan template](implementation-plan-template.md) - milestones, dependencies, and verification checkpoints
 - [Customer handover package template](handover-package-template.md) - the checklist an operating team signs to accept the system
+- [Business case template](business-case-template.md) - the build/no-build decision document with sourced costs and benefits
+- [Customer impact report template](customer-impact-report-template.md) - measured results and projections, never blended
 
 Templates are teaching material with worked sections, not records of a specific
 engagement. Anything a learner fills in inherits the evidence discipline of
