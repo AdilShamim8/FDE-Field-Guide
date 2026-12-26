@@ -28,6 +28,9 @@ jobs:
         run: python -m pytest customer/roi/tests/ customer/simulation/tests/ engineering/integrations/tests/ interviews/simulators/tests/ interviews/code/ portfolio/case-study-meridian/meridian/tests/ portfolio/reference-project/tests/ job-market/dataset/tests/ learning-paths/foundations/code/ research/tests/ tools/tests/ -q
       - name: Check known regression contracts
         run: python portfolio/reference-project/evals/run_evals.py --report "$RUNNER_TEMP/etise-regression.json"
+      - name: Run the Meridian golden eval cases
+        run: python -m meridian.evals
+        working-directory: portfolio/case-study-meridian
       - name: Validate fixture declarations and dataset accounting
         run: |
           python portfolio/reference-project/evals/curate_eval_dataset.py
