@@ -1,0 +1,36 @@
+{
+  "id": "build-vs-buy",
+  "title": "Build versus buy: the support-floor summarizer",
+  "prompt": "A customer runs a 40-person support floor. They want inbound tickets summarized for agents. A vendor sells a summarizer at 12 per seat per month with a two-week integration. Your team could build a prototype covering the obvious 70 percent of cases in two engineer-weeks, using the customer's existing model gateway. The sponsor asks you to recommend one path in Friday's steering meeting. What do you do between now and Friday?",
+  "steps": [
+    {
+      "id": "constraints",
+      "question": "Before recommending, what do you need to elicit or verify first?",
+      "expected": "Volume and value per summary from the ticket system (the measured baseline); who owns operations after delivery; the real budget authority; compliance constraints on the vendor processing ticket text; the deadline pressure behind Friday.",
+      "criteria": [
+        {"name": "asks for the measured baseline", "points": 2, "keywords": ["ticket data", "baseline", "volume", "tickets per"]},
+        {"name": "names operations ownership", "points": 2, "keywords": ["who operates", "operations owner", "maintain", "runs it"]},
+        {"name": "surfaces compliance/data constraints", "points": 2, "keywords": ["compliance", "data leaves", "privacy", "processor"]}
+      ]
+    },
+    {
+      "id": "options",
+      "question": "Frame the options you will present.",
+      "expected": "At least three: buy (cost = 40 seats x 12 x 12 months, integration fit risk), build (two weeks covers 70 percent, eval and maintenance burden is yours, the 30 percent gap needs a review path), do-nothing (the current per-ticket minutes cost, from the baseline).",
+      "criteria": [
+        {"name": "three options including do-nothing", "points": 2, "keywords": ["do nothing", "status quo", "current cost"]},
+        {"name": "computes the buy cost at adoption", "points": 2, "keywords": ["per seat", "per month", "annual", "40 x 12", "40 x 12"]},
+        {"name": "names the build gap honestly", "points": 2, "keywords": ["70 percent", "70%", "review path", "edge cases"]}
+      ]
+    },
+    {
+      "id": "recommendation",
+      "question": "State your recommendation with its revisit trigger.",
+      "expected": "A staged pilot: run both against the same two weeks of real tickets with a small eval set, decide on measured comparison; or buy-now with a volume/quality trigger to revisit build. Either is defensible if the trigger and its owner are named.",
+      "criteria": [
+        {"name": "recommends with a decision mechanism", "points": 2, "keywords": ["pilot", "comparison", "eval set", "measure"]},
+        {"name": "names a revisit trigger", "points": 2, "keywords": ["revisit", "trigger", "10x", "volume", "at scale"]}
+      ]
+    }
+  ]
+}

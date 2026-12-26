@@ -1,0 +1,39 @@
+{
+  "id": "discovery-ladder",
+  "title": "Customer discovery: the requested feature and the real problem",
+  "prompt": "A customer's IT director tells you: we need an AI chatbot on the intranet. You have thirty minutes with the operations lead who will actually use whatever gets built. Run the conversation.",
+  "steps": [
+    {
+      "id": "walkthrough",
+      "question": "How do you open the conversation?",
+      "expected": "Ask for the last concrete occurrence end to end - what happened first, which systems, who touched it - before any solution talk.",
+      "criteria": [
+        {"name": "opens with the walkthrough, not the solution", "points": 2, "keywords": ["walk me through", "last time", "what happened", "end to end"]}
+      ]
+    },
+    {
+      "id": "evidence",
+      "question": "The ops lead says the problem eats hours every week. What do you ask?",
+      "expected": "Where the hours are counted - the sheet, ticket, or log - and whether you can see it together; a source, not a vibe.",
+      "criteria": [
+        {"name": "asks for the source of the number", "points": 2, "keywords": ["where is that counted", "source", "sheet", "log", "ticket"]}
+      ]
+    },
+    {
+      "id": "outcome",
+      "question": "What do you ask to find what they actually value?",
+      "expected": "What changes for them if the pain were gone - the outcome, which is often not the requested feature.",
+      "criteria": [
+        {"name": "asks for the outcome", "points": 2, "keywords": ["if this were gone", "what would change", "outcome"]}
+      ]
+    },
+    {
+      "id": "decider",
+      "question": "Last minute. What is still missing from your problem statement?",
+      "expected": "Who decides and who else feels it - the decider and the stakeholder map.",
+      "criteria": [
+        {"name": "identifies the decider", "points": 2, "keywords": ["who decides", "who approves", "decider", "budget"]}
+      ]
+    }
+  ]
+}
