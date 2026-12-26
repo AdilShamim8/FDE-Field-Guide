@@ -129,3 +129,10 @@ The engineering patterns documented across this pillar are implemented as fully 
 ## Academy additions (2026-12-26)
 
 - [Runnable integrations module](integrations/README.md) - tested, offline implementations of OAuth token management, pagination, idempotent sync, the transactional outbox, the circuit breaker, a CRM-style connector, and an MCP-style tool gateway
+
+
+## Academy security additions (2026-12-26)
+
+- [Secret management discipline](06-secret-management.md) - what counts as a secret, what this repo does instead, and the CI guard
+- [Secret scanner](../tools/scan_secrets.py) - the credential-pattern gate that runs on every push
+- [Restricted-content disclosure drill](../troubleshooting/05-incident-drill-restricted-disclosure.md) - a tabletop incident exercise built on the case study's audit trail
