@@ -24,3 +24,8 @@ The [reference service](../portfolio/reference-project/src/api/server.py) exerci
 
 - [Google SRE](https://sre.google/sre-book/table-of-contents/) - reliability and operational review practices
 - [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) - risk-management guidance, not project certification
+
+
+## The Meridian flagship case study (added 2026-12-26)
+
+- [The Meridian assistant: a complete enterprise deployment case study](06-enterprise-meridian-assistant.md) - a fully synthetic, fully runnable engagement: 20 lifecycle documents, a deterministic grounded assistant with scope filtering, tool gating, and a tamper-evident audit trail, 36 tests, and 10 golden eval cases. No real customer, no measured outcomes, no model calls.
