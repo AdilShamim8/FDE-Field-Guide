@@ -10,6 +10,7 @@ Run as a script to regenerate the JSON fixtures used by the docs:
     python3 -m meridian.synthetic_data --out data/meridian_corpus.json
 """
 
+import copy
 import json
 import random
 from typing import Any, Dict, List
@@ -142,6 +143,10 @@ def build_shipments(rng: random.Random, customers: List[Dict[str, Any]]) -> List
 
 def build_corpus() -> Dict[str, Any]:
     """The full deterministic corpus used by the assistant, tests, and evals."""
+    # Deep-copy the module document templates: callers may mutate their corpus
+    # (tests inject sections on purpose), and a shared mutable corpus would leak
+    # that mutation into every later build_corpus() call in the same process.
+    documents = copy.deepcopy(POLICY_DOCUMENTS)
     rng = random.Random(SEED)
     customers = build_customers(rng)
     return {
@@ -151,7 +156,7 @@ def build_corpus() -> Dict[str, Any]:
             "seed": SEED,
             "note": "All records are authored teaching material, not observations of a real business.",
         },
-        "documents": POLICY_DOCUMENTS,
+        "documents": documents,
         "customers": customers,
         "shipments": build_shipments(rng, customers),
     }
