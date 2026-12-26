@@ -94,3 +94,35 @@ Production deployment still needs authenticated tenant identity, durable storage
 - [Upstream market extraction audit](https://github.com/alexeygrigorev/ai-engineering-field-guide/blob/ed590319553252e2b8275486597b144ac55a4f3c/job-market/_internal/eval/README.md) - measurement drift, unsupported labels, and holdout limits; accessed 2026-10-09
 - [OpenAI Evals](https://github.com/openai/evals/tree/8eac7a7de5215c907fbddc30efdaf316913eccdd) - evaluation framework and data practices; repository accessed 2026-10-09
 - [OWASP GenAI LLM Top 10](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/tree/9253e38ade58e959b531c0c5c9a4842272c9cd0e) - current security project identified through OWASP's maintained entry point on 2026-10-09; threat details require review against the pinned release
+
+
+## Academy mission addendum, 2026-12-26
+
+The 2026-12-26 mission added substantial executable teaching material: the
+integrations module, the Meridian case study, security tests, the ROI
+calculator, interview simulators, and the website tools. Verification scope
+and standing limits:
+
+- All new Python is offline and deterministic with injected fakes; tests run
+  in CI on every push. No new code contacts an external service, holds a
+  credential, or calls a model.
+- The Meridian case study is synthetic end to end: the company, corpus,
+  customers, and figures are authored teaching material, labeled as such in
+  every file. Its evals are regression contracts on that corpus, not
+  real-world quality claims.
+- The security test pack proves control shapes (scope filtering, tool
+  gating, audit chaining) against simulated roles. The production boundary
+  is unchanged: no authenticated tenant identity, no durable storage, no
+  multi-worker state. A green security test here means the boundary holds in
+  the teaching implementation, nothing more.
+- The secret scanner is a teaching-grade pattern gate, not a professional
+  scanner; it replaces nothing, it adds a tripwire.
+- The ROI calculator does arithmetic over user-supplied inputs and makes no
+  prediction; the site calculator is the same arithmetic in the browser.
+- The site features were validated in a headless browser (tracker
+  interaction, calculator updates, section presence, no console errors);
+  screen-reader and full keyboard validation remain manual follow-ups.
+
+Open items carried in the [gap register](research/academy_gaps_2026-12-26.md):
+site search extension (I3) and a dedicated Meridian exercise set (E2's
+remainder), both folded into the Website V2 and case-study follow-up work.
