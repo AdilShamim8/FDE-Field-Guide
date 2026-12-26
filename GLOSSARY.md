@@ -27,6 +27,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | TDD | Technical design document: the contracts, components, data flows, and failure behavior needed to implement the requirements. | Define payload fields, validation rules, and the response to a failed write. |
 | UAT | User acceptance testing: intended users check whether the delivered workflow meets agreed needs. | Record actual user feedback and acceptance; a peer role-play remains practice. |
 | ADR | Architecture decision record: a decision, its context, considered alternatives, and consequences. | Explain why a deterministic lookup was chosen instead of a generator. |
+| Idempotency key | A client-supplied unique value attached to a request so the server can recognize and safely ignore retries of the same operation. | A sync job retries a POST after a timeout; the server returns the stored result instead of creating a duplicate. |
+| HMAC | Hash-based message authentication code: mixes a shared secret with the message so the receiver can verify integrity and sender authenticity. | A webhook receiver recomputes the signature and rejects payloads signed with the wrong secret. |
+| Watermark column | A monotonic column used to fetch only rows that changed since the last synchronization run. | Sync from the source's updated-at column; a clock-skew window keeps late updates from being missed. |
+| Offset pagination | Fetching pages by row offset, simple but unstable when rows are inserted or deleted mid-crawl. | Fine for static reference data; wrong for a live queue where page boundaries shift. |
+| Cursor pagination | Fetching pages by a stable ordering key so insertions cannot shift earlier pages. | Page a feed by the last-seen cursor token instead of by row number. |
 
 ## Software and integration
 
@@ -51,6 +56,11 @@ For terminal commands, Python environments, and your first project, use the shor
 | Sidecar | A helper process deployed alongside the main service to handle a cross-cutting concern. | A proxy sidecar that enforces timeouts so the main code cannot forget them. |
 | Circuit breaker | A client that stops calling a failing dependency after an error threshold and probes for recovery. | Open the breaker on the flaky vendor API so the queue drains instead of stacking latency. |
 | API gateway | A front door that routes, authenticates, and rate-limits calls to backend services. | Reuse the customer's existing gateway rather than shipping a second entry point into their estate. |
+| Model gateway | A service boundary that routes inference requests to model providers while enforcing budgets, limits, and fallback routing. | Keep provider keys out of application code and centralize cost and safety controls in one place. |
+| Outbox pattern | Writing events to a table in the same transaction as the business change, then relaying them to the broker. | Prevents the commit that succeeds while the published event is lost. |
+| Modular monolith | A single deployable application with strictly separated internal modules and explicit interfaces. | Recommended first shape inside one customer environment; extraction stays an option, not a default. |
+| Bounded context | A boundary inside which a term has one meaning and one consistent model. | Account means different things in CRM and billing; translating between contexts is the integration work. |
+| Domain-driven design | Organizing software around the business domain: shared language, bounded contexts, and aggregates enforcing consistency. | Name modules after the customer's own words for their work, not after database tables. |
 
 ## AI and retrieval
 
@@ -133,6 +143,8 @@ For terminal commands, Python environments, and your first project, use the shor
 | PRR | Production readiness review: a gate that verifies operational, security, and quality checks before launch. | Waivers expire; a waived item reverts to open work on its date. |
 | RACI | A responsibility map labeling who is responsible, accountable, consulted, and informed. | Name one accountable person per decision; two means none. |
 | ETISE | The deterministic teaching service in this repository's reference project. | Has no LLM, embeddings, or authentication; its scores are regression checks, not quality claims. |
+| Payback period | The time an investment takes to recover its cost from the value it generates. | Computed from implementation plus run cost against measured savings, with assumptions stated. |
+| Sensitivity band | The range of an output when an uncertain input varies across its plausible range. | An ROI claim quoting one number without a band hides the assumption that dominates it. |
 
 ## How to use the terms
 
