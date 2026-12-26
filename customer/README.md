@@ -105,3 +105,12 @@ frameworks within this repository:
 5. **Chris Voss**: *Never Split the Difference: Negotiating As If Your Life Depended On It* (HarperBusiness, 2016). Tactical empathy, calibrated questions, and non-adversarial boundary setting.
 6. **Google Site Reliability Engineering**: *Managing Incidents* & *Communication Protocols During Outages*. [sre.google/sre-book/managing-incidents](https://sre.google/sre-book/managing-incidents/)
 7. **Consumer Financial Protection Bureau (CFPB)**: *Consumer Complaint Public Database & REST API*. [consumerfinance.gov/data-research/consumer-complaints](https://www.consumerfinance.gov/data-research/consumer-complaints/)
+
+
+## Academy additions (2026-12-26)
+
+- [Discovery interview template](templates/discovery-interview-template.md) - prepare and write up a first discovery conversation
+- [Problem statement, requirements, discovery report, proposal, ADR, plan, handover templates](templates/README.md) - the written deliverables of an engagement as copyable files
+- [When not to use AI](05-when-not-to-use-ai.md) - the four disqualifiers and the downgrade conversation
+- [The requested feature and the underlying problem](06-request-vs-problem.md) - the five-question ladder with worked examples
+- [Discovery call simulation](simulation/README.md) - a deterministic drill for the fact ladder, runnable offline
