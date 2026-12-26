@@ -67,8 +67,9 @@ source .venv/bin/activate
 python -m pip install -r portfolio/reference-project/requirements.txt \
   -c portfolio/reference-project/requirements.lock
 python -m pip check
-python -m pytest interviews/code/ portfolio/reference-project/tests/ job-market/dataset/tests/ learning-paths/foundations/code/ research/tests/ -v
+python -m pytest customer/roi/tests/ customer/simulation/tests/ engineering/integrations/tests/ interviews/simulators/tests/ interviews/code/ portfolio/case-study-meridian/meridian/tests/ portfolio/reference-project/tests/ job-market/dataset/tests/ learning-paths/foundations/code/ research/tests/ tools/tests/ -v
 python portfolio/reference-project/evals/run_evals.py --report /tmp/etise-regression.json
+cd portfolio/case-study-meridian && python -m meridian.evals && cd ../..
 python portfolio/reference-project/evals/curate_eval_dataset.py
 python interviews/dataset/validate_dataset.py
 python interviews/dataset/ten_pass_verification.py
